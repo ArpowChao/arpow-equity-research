@@ -1,0 +1,170 @@
+{
+  "ticker": "SG",
+  "asOf": "2026-11-30",
+  "priceDate": "2026-11-27",
+  "price": 11.39,
+  "discount": 0.15,
+  "tax": 0.22,
+  "sources": {
+    "filing": "https://www.sec.gov/Archives/edgar/data/1477815/000162828026071243/sg-20260927.htm",
+    "release": "https://www.sec.gov/Archives/edgar/data/1477815/000162828026071064/q326sweetgreenearningsrele.htm",
+    "call": "https://stockanalysis.com/stocks/sg/transcripts/726785-q3-2026/",
+    "price": "https://stockanalysis.com/stocks/sg/history/"
+  },
+  "actual": {
+    "revenue": 176.0,
+    "restaurantMargin": 0.104,
+    "comps": -0.064,
+    "eps": -0.26,
+    "ocf": -28.457,
+    "ppe": 33.755,
+    "intangibles": 5.257,
+    "cash": 119.791,
+    "nominalWonder": 86.429,
+    "shares": 119.211532
+  },
+  "cases": {
+    "悲觀": [
+      {
+        "year": 2027,
+        "revenue": 685,
+        "restaurantMargin": 0.1,
+        "corporateBurden": 0.24,
+        "operatingIncome": -95.89999999999999,
+        "eps": -0.7796747967479674,
+        "pe": null,
+        "salesMultiple": 0.35,
+        "remainingNetCash": 55,
+        "wonderValue": 30,
+        "shares": 123,
+        "yearEnd": 2.6402439024390243,
+        "pv": 2.295864262990456
+      },
+      {
+        "year": 2028,
+        "revenue": 695,
+        "restaurantMargin": 0.11,
+        "corporateBurden": 0.23,
+        "operatingIncome": -83.4,
+        "eps": -0.6515625,
+        "pe": null,
+        "salesMultiple": 0.33,
+        "remainingNetCash": 20,
+        "wonderValue": 25,
+        "shares": 128,
+        "yearEnd": 2.143359375,
+        "pv": 1.6206876181474483
+      },
+      {
+        "year": 2029,
+        "revenue": 710,
+        "restaurantMargin": 0.12,
+        "corporateBurden": 0.22,
+        "operatingIncome": -71.0,
+        "eps": -0.5259259259259259,
+        "pe": null,
+        "salesMultiple": 0.32,
+        "remainingNetCash": -15,
+        "wonderValue": 20,
+        "shares": 135,
+        "yearEnd": 1.7200000000000002,
+        "pv": 1.13092791978302
+      }
+    ],
+    "基準": [
+      {
+        "year": 2027,
+        "revenue": 735,
+        "restaurantMargin": 0.14,
+        "corporateBurden": 0.23,
+        "operatingIncome": -66.14999999999999,
+        "eps": -0.5378048780487804,
+        "pe": null,
+        "salesMultiple": 0.7,
+        "remainingNetCash": 70,
+        "wonderValue": 45,
+        "shares": 123,
+        "yearEnd": 5.117886178861789,
+        "pv": 4.450335807705904
+      },
+      {
+        "year": 2028,
+        "revenue": 790,
+        "restaurantMargin": 0.17,
+        "corporateBurden": 0.195,
+        "operatingIncome": -19.749999999999996,
+        "eps": -0.15799999999999997,
+        "pe": null,
+        "salesMultiple": 0.85,
+        "remainingNetCash": 55,
+        "wonderValue": 45,
+        "shares": 125,
+        "yearEnd": 6.172,
+        "pv": 4.6669187145557665
+      },
+      {
+        "year": 2029,
+        "revenue": 850,
+        "restaurantMargin": 0.18,
+        "corporateBurden": 0.15,
+        "operatingIncome": 25.5,
+        "eps": 0.155390625,
+        "pe": 73.2991452991453,
+        "salesMultiple": 1.05,
+        "remainingNetCash": 45,
+        "wonderValue": 45,
+        "shares": 128,
+        "yearEnd": 7.67578125,
+        "pv": 5.046950768472097
+      }
+    ],
+    "樂觀": [
+      {
+        "year": 2027,
+        "revenue": 775,
+        "restaurantMargin": 0.17,
+        "corporateBurden": 0.21,
+        "operatingIncome": -30.999999999999986,
+        "eps": -0.2520325203252031,
+        "pe": null,
+        "salesMultiple": 1.05,
+        "remainingNetCash": 85,
+        "wonderValue": 70,
+        "shares": 123,
+        "yearEnd": 7.876016260162602,
+        "pv": 6.848709791445741
+      },
+      {
+        "year": 2028,
+        "revenue": 875,
+        "restaurantMargin": 0.2,
+        "corporateBurden": 0.17,
+        "operatingIncome": 26.25,
+        "eps": 0.1638,
+        "pe": 69.53601953601954,
+        "salesMultiple": 1.65,
+        "remainingNetCash": 85,
+        "wonderValue": 70,
+        "shares": 125,
+        "yearEnd": 12.79,
+        "pv": 9.671077504725899
+      },
+      {
+        "year": 2029,
+        "revenue": 1000,
+        "restaurantMargin": 0.22,
+        "corporateBurden": 0.14,
+        "operatingIncome": 79.99999999999999,
+        "eps": 0.4913385826771653,
+        "pe": 23.181570512820517,
+        "salesMultiple": 2.25,
+        "remainingNetCash": 90,
+        "wonderValue": 70,
+        "shares": 127,
+        "yearEnd": 18.976377952755904,
+        "pv": 12.477276536701508
+      }
+    ]
+  },
+  "breakEvenRevenueMultiple": 2.502722447058823
+}

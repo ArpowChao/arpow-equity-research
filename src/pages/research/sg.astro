@@ -1,0 +1,35 @@
+---
+import d from '../../data/sg-2026-11-30.json';
+import Base from '../../layouts/Base.astro';
+import AnalysisSteps from '../../components/AnalysisSteps.astro';
+const f=(n:number)=>`$${n.toFixed(2)}`;
+const pct=(n:number)=>`${(n*100).toFixed(1)}%`;
+const b=d.cases['基準'][2]!;
+---
+<Base title="SG｜Sweetgreen 三年 EPS、本益比與合理價格">
+<main class="shell section">
+<div class="eyebrow">NYSE: SG · {d.asOf} · {d.priceDate} 美東正規盤 {f(d.price)}（非即時）</div>
+<h1>Sweetgreen：新店撐住收入，老店能否止跌才決定轉機</h1>
+<p><b>2029 基準情境價 {f(b.yearEnd)}；折回研究日 {f(b.pv)}／股。</b> {f(d.price)} 接近樂觀情境現值，並非基準價格。</p>
+<div class="grid engines">
+<article class="card"><h3>Same-Store Sales（同店銷售）</h3><p>沙拉與碗餐在門店和數位通路出售。先看訂單數及回購頻率，而非只看提價；新店拉高總收入但同店下滑，不能當成需求修復。</p></article>
+<article class="card"><h3>Restaurant-Level Margin（餐廳層級利潤率）</h3><p>扣食材、人力及店面成本後看單店能留下多少。這不是集團營益率；總部、開店成本與折舊仍要扣。</p></article>
+<article class="card"><h3>Infinite Kitchen（自動化廚房）</h3><p>先驗證長期可節省的人工、維護和開店投資回收。已售出的 Spyce 不再按自有硬體成長估值；Wonder 未上市股權不是現金。</p></article>
+</div>
+<AnalysisSteps compact />
+<h2>2026 年第三季：問題是交易量，不是門店不夠多</h2>
+<ul>
+<li>Revenue（營收）1.76 億美元，近乎持平；Same-Store Sales（同店銷售）−6.4%，約 −9.0% 來自交易量與組合、＋2.6% 來自價格。餐廳層級利潤率 10.4%，去年同期 13.3%；GAAP EPS（會計準則每股盈餘）−$0.26。</li>
+<li>同店銷售：2023 全年約 ＋4%、2024 ＋6%、2025 −7.9%、2026 第三季 −6.4%；2026 全年指引 −7.6% 至 −7.8%。衰退幅度收窄不等同已恢復成長。</li>
+<li>前 39 週 Operating Cash Flow（營運現金流）−2,846 萬，購置固定資產 3,376 萬、無形資產 526 萬；廣義 Free Cash Flow（簡式自由現金流）−6,747 萬。期末現金約 1.198 億；Wonder 股權初始確認值 8,643 萬，不列現金。</li>
+<li>2026 全年公司指引：同店 −7.6% 至 −7.8%，餐廳利潤率 11.2% 至 11.4%，調整後 EBITDA 虧損 1,500–1,700 萬。這不是集團淨損或現金消耗指引。</li>
+</ul>
+<h2 id="three-year">2027–2029：EPS、本益比與條件價格</h2>
+<p>金額、股數均以百萬計。營業損益＝營收 ×（餐廳利潤率 − 集團費用率）；正利潤扣 22% 假設稅再除股數。報價 {f(d.price)} ÷ 未來 EPS 得到 P/E（本益比）；虧損不適用。年底情境價＝（營收 × 租金扣後營運對應之 EV/Revenue 倍數 ＋ 剩餘淨現金 ＋ Wonder 股權情境價）÷ 稀釋股數；租金已在營運成本，不再重複扣營運租賃。未加入利息收益或 Wonder 未實現損益至 EPS。情境倍數並非同業平均，價格不是保證。</p>
+<div class="grid engines">{Object.entries(d.cases).map(([label, rows])=><article class="card"><h3>{label}</h3>{rows.map(r=><p><b>{r.year}：</b>{r.revenue} ×（{pct(r.restaurantMargin)} − {pct(r.corporateBurden)}）{r.operatingIncome>0?' × 78%':''} ÷ {r.shares} ＝ EPS {f(r.eps)}；P/E {r.pe===null?'不適用':r.pe.toFixed(1)+' 倍'}。年底價＝（{r.revenue} × {r.salesMultiple} ＋ {r.remainingNetCash} ＋ {r.wonderValue}）÷ {r.shares}＝<b>{f(r.yearEnd)}</b>；現值 {f(r.pv)}。</p>)}</article>)}</div>
+<p><b>市場價格隱含：</b>其他基準假設不動，{f(d.price)} 相當於願付約 {d.breakEvenRevenueMultiple.toFixed(2)} 倍 2029 營收，而模型只給 1.05 倍。若 2029 基準 EPS 只給 22 倍，純盈餘交叉檢查折現約 {f(b.eps*22/1.15**3)}（不把資產再加一次）。營收倍數基準 {f(b.pv)} 已包含對持續改善的預期，不是由當年獲利單獨支撐。</p>
+<p>上修：同店交易量止跌、餐廳利潤率跨過中雙位數、營運現金流與資本支出缺口同步收窄。下修：折扣只帶來短暫流量、開店維持高現金消耗或融資稀釋。</p>
+<h2>來源</h2><ul><li><a href={d.sources.filing}>SEC 季報：財表、資產出售及承諾</a></li><li><a href={d.sources.release}>公司財報與指引</a></li><li><a href={d.sources.call}>電話會議逐字稿（未驗證完整錄音）</a></li><li><a href={d.sources.price}>歷史正規盤行情</a></li></ul>
+</main>
+</Base>
+<style>.engines{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}.engines .card{min-width:0;padding:14px 18px;overflow-wrap:anywhere}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.12}a{color:var(--blue)}</style>

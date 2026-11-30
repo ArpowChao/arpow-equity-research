@@ -1,4 +1,5 @@
 ---
+import sg from "../data/sg-2026-11-30.json";
 import enph from "../data/enph-2026-11-30.json";
 import Signal from "../components/Signal.astro";
 import Base from '../layouts/Base.astro';
@@ -66,6 +67,13 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
           <span class="open">{vm.activeModel ? "開啟三情境、計算步驟與原研究 →" : vm.olderModel ? "有較新申報，估值仍為舊快照 →" : "開啟完整研究 →"}</span>
         </a>
       })}
+      <a class="report card" id="card-sg" href={`${base}research/sg/`}>
+        <div class="report-top"><span class="ticker mono">SG</span><span class="pill">11 月 30 日三年模型</span></div>
+        <h3>Sweetgreen｜健康快餐</h3>
+        <p>比較價 {money(sg.price)}（{sg.priceDate} 正規盤）；2029 基準 EPS ${sg.cases['基準'][2]!.eps.toFixed(2)}，年底價 {money(sg.cases['基準'][2]!.yearEnd)}、折現 {money(sg.cases['基準'][2]!.pv)}。</p>
+        <p>基準折現算式：（850 × 1.05 ＋ 45 ＋ 45）÷ 128 ÷ 1.15³ ≈ $5.05。</p>
+        <span class="open">查看同店銷售、現金消耗與三年估值 →</span>
+      </a>
       <a class="report card" id="card-enph" href={`${base}research/enph/`}>
          <div class="report-top"><span class="ticker mono">ENPH</span><span class="pill">11 月 30 日三年模型</span></div>
          <h3>Enphase｜住宅太陽能與儲能</h3>
