@@ -1,0 +1,31 @@
+---
+import d from '../data/laes-2026-11-30.json';
+const h=d.half;
+const money=(n:number)=>`$${n.toFixed(2)}`;
+const base=d.scenarios.find(x=>x.label==='基準')!;
+---
+<section class="shell section" id="laes-review" data-laes-refresh>
+ <div class="eyebrow">NASDAQ: LAES · {d.asOf} 專項研究</div>
+ <h2>有資金研發，但要等後量子產品開始持續出貨</h2>
+ <p>比較價為 {d.quoteDate} 美東正規盤收盤 <b>{money(d.price)}</b>；11 月 27 日盤後 {money(d.afterHours)}；{d.premarketAt} 盤前 {money(d.premarket)}。兩者另列，不混入收盤比較。11 月 25 日公告預計 12 月 2 日巴黎第二掛牌，沿用既有普通股，不募資，也不增加營收。</p>
+ <div class="engines">
+  <article class="card"><h3>安全晶片與憑證</h3><p>賣裝置驗證用晶片，也收數位憑證及管理服務費。看續約與出貨是否一起增長；只靠單次出貨或客戶集中是警訊。</p></article>
+  <article class="card"><h3>IC’Alps 客製晶片</h3><p>先收設計費，量產後再賣晶片。上半年收入 250.4 萬美元，量產僅 0.4 萬；看設計案是否真的進量產，並分開收購併表與有機成長。</p></article>
+  <article class="card"><h3>後量子安全晶片</h3><p>QS7001／QVault 是未來選擇權。9 月底有 42 家潛在客戶與夥伴在評估，不是 42 張訂單；先看認證，再看量產、毛利、收現。</p></article>
+ </div>
+ <h3>從財報讀到現金</h3>
+ <p>2026 上半年 Revenue（營收）{h.revenue.toFixed(3)} 百萬美元；Gross Profit（毛利）{h.grossProfit.toFixed(3)} 百萬，毛利率 {(100*h.grossProfit/h.revenue).toFixed(1)}%。Operating Loss（營業虧損）32.162 百萬，Net Loss（淨損）27.789 百萬。股權薪酬 {h.sbc.toFixed(2)} 百萬；虧損不能簡化為一次性會計項目。</p>
+ <p>Operating Cash Flow（營運現金流）{h.ocf} − Capital Expenditures（資本支出）{h.capex} ＝ Free Cash Flow（簡式自由現金流）<b>{(h.ocf-h.capex).toFixed(3)} 百萬美元</b>，不含收購和策略投資。9 月底約 463 百萬現金含受限制現金；前三季 16.3 百萬營收是初值，全年 27–36 百萬是公司指引，回推第四季須達 10.7–19.7 百萬；這是需要驗證的交付門檻。</p>
+ <p>RPO（剩餘履約義務）截至 6 月底約 3.585 百萬，其中 2027 年預估認列 0.230 百萬。公司另列超過 200 百萬商機，期間與定義不同，不能當成已簽訂單。</p>
+ <h3>股數、收購與治理</h3>
+ <p>6 月底普通股 223.431 百萬，加 F 股按五倍經濟權益換算合計 230.930 百萬等值股；這不是 11 月底精確股數。預付權證已行使，不重加；約 60.827 百萬份 E 類權證履約價 5.50 美元，未假設在本模型價位行使。F 股持有約 49.99% 投票權。QuintessenceLabs 是非約束性意向、預期用現金加股票，不列已完成收購；Quantisimo 交易未當成可直接加回的現金。</p>
+ <h3>三情境與額外壓力測試｜不是正式合理價</h3>
+ <p>每股價值＝（2027 年假設營收 × EV/Revenue（企業價值／營收倍數）＋情境剩餘淨現金）÷ 未來稀釋股數。金額和股數均以百萬計。情境剩餘淨現金已假設扣除受限、營運消耗及資本配置的影響，並非公司披露的可動用淨現金。倍數是模型假設，不是可比交易均值。</p>
+ <div class="scenarios" aria-label="LAES 情境價值比較圖">
+ {d.scenarios.map(x=><div class="card"><b>{x.label} {money(x.value)}</b><div aria-hidden="true" class="bar" style={`--fill:${100*x.value/3.5}%`}></div><p>（{x.revenue} × {x.multiple} ＋ {x.cash}）÷ {x.shares}</p><p>{x.condition}</p></div>)}
+ </div>
+ <p>基準較收盤高 {((base.value/d.price-1)*100).toFixed(1)}%，較週五盤後高 {((base.value/d.afterHours-1)*100).toFixed(1)}%，但比週一該筆盤前報價低 {((1-base.value/d.premarket)*100).toFixed(1)}%。基準打七折為 {money(base.value*.7)}，只是示意安全邊際門檻；悲觀情境低於上述報價。舊比較頁基準約 1.14 美元；兩者差異主要來自新設的剩餘現金、收入與稀釋假設，並非基本面已證實改善到此程度。</p>
+ <h3>原始資料與行情</h3>
+ <ul>{['半年財報及附註','九個月初值及全年指引','巴黎掛牌 6-K','QuintessenceLabs 意向書','正規盤及盤前行情','Quantisimo 合併文件','11 月 27 日盤後行情'].map((s,i)=><li><a href={d.sources[i]}>{s} ↗</a></li>)}</ul>
+</section>
+<style>.engines,.scenarios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}.card{min-width:0;padding:14px 16px;overflow-wrap:anywhere}.card p{margin:.4em 0}.bar{height:6px;margin:8px 0;background:linear-gradient(to right,#216e60 var(--fill),#e1ece8 var(--fill));border-radius:4px}a{color:var(--blue)}</style>

@@ -1,0 +1,82 @@
+{
+  "ticker": "LAES",
+  "asOf": "2026-11-30",
+  "quoteDate": "2026-11-27",
+  "price": 1.37,
+  "afterHours": 1.7,
+  "half": {
+    "revenue": 11.151,
+    "grossProfit": 5.408,
+    "operatingLoss": -32.162,
+    "netLoss": -27.789,
+    "ocf": -23.731,
+    "capex": 1.518,
+    "sbc": 3.97,
+    "semis": 8.603,
+    "semisPrior": 4.825,
+    "asic": 2.504,
+    "asicProduction": 0.004,
+    "rpo": 3.585,
+    "rpo2027": 0.23,
+    "ordinary": 223.430764,
+    "fShares": 1.4998,
+    "fEquivalence": 5,
+    "classEWarrants": 60.82726,
+    "classEStrike": 5.5
+  },
+  "preliminary": {
+    "revenue": 16.3,
+    "cashIncludingRestricted": 463,
+    "guideLow": 27,
+    "guideHigh": 36
+  },
+  "scenarios": [
+    {
+      "label": "壓力",
+      "revenue": 20,
+      "multiple": 1,
+      "cash": 200,
+      "shares": 285,
+      "condition": "認證延後，併購與研發消耗現金，股數增加",
+      "value": 0.7719298245614035
+    },
+    {
+      "label": "悲觀",
+      "revenue": 26,
+      "multiple": 1.5,
+      "cash": 250,
+      "shares": 265,
+      "condition": "客戶測試未轉為量產，現金部署持續",
+      "value": 1.090566037735849
+    },
+    {
+      "label": "基準",
+      "revenue": 45,
+      "multiple": 4,
+      "cash": 330,
+      "shares": 250,
+      "condition": "既有晶片與憑證續增，部分後量子訂單開始交付",
+      "value": 2.04
+    },
+    {
+      "label": "樂觀",
+      "revenue": 70,
+      "multiple": 6,
+      "cash": 390,
+      "shares": 245,
+      "condition": "後量子晶片與客製晶片放量，毛利改善，稀釋較少",
+      "value": 3.306122448979592
+    }
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1951222/000121390026099027/ea030520701ex99-2.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1951222/000121390026110120/ea030885901ex99-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1951222/000121390026124218/ea0313614-6k_sealsq.htm",
+    "https://www.sec.gov/Archives/edgar/data/1951222/000121390026122291/ea031281901ex99-1.htm",
+    "https://stockanalysis.com/stocks/laes/",
+    "https://www.sec.gov/Archives/edgar/data/1951222/000121390026109266/ea0308039-6k_sealsq.htm",
+    "https://public.com/stocks/laes/after-hours"
+  ],
+  "premarket": 2.1,
+  "premarketAt": "2026-11-30 06:48 EST"
+}

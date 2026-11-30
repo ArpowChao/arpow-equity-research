@@ -2,6 +2,7 @@
 import Signal from "../components/Signal.astro";
 import Base from '../layouts/Base.astro';
 import reports from '../data/reports.generated.json';
+import laes from "../data/laes-2026-11-30.json";
 import FilingEvidence from "../components/FilingEvidence.astro";
 import BaseWork from "../components/BaseWork.astro";
 import { activeModel, money, naturalProse, gapLabel, gapFormula, snapshotGap } from '../data/learning';
@@ -47,6 +48,7 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
           </div>
           <h3>{r.ticker === "DIS" ? "迪士尼" : r.ticker === "IONQ" ? "IonQ｜量子運算" : r.company}</h3>
           <FilingEvidence ticker={r.ticker} compact />
+          {r.ticker === "LAES" && <p data-laes-refresh><b>{laes.asOf} 新增專項敏感度：</b>基準 ${laes.scenarios[2]!.value.toFixed(2)}／股，對照 {laes.quoteDate} 收盤 ${laes.price.toFixed(2)}。下列舊試算是 11 月 20 日指定快照，非同一次估值。</p>}
           {!vm.historic && <p><b>{r.asOf} 研究摘要：</b>{naturalProse(vm.buysideV2 ? vm.buysideV2.verdict.oneLiner : r.thesis)}</p>}
           <div class="report-numbers">
             <div class="live-cell"><small>最近可得行情 <b data-card-status>讀取中</b></small><strong data-card-live-price>—</strong><small data-card-quote-time></small><em data-card-live-gap>正在取得行情…</em></div>
