@@ -1,0 +1,149 @@
+{
+  "ticker": "ENPH",
+  "date": "2026-11-30",
+  "priceDate": "2026-11-27",
+  "price": 21.69,
+  "tax": 0.22,
+  "discount": 0.13,
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000102/enph-20260930.htm",
+    "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-third-quarter-2026/",
+    "https://investor.enphase.com/static-files/933e08fb-16ec-4899-916c-58ce3b1e388e",
+    "https://newsroom.enphase.com/index.php/stock-information",
+    "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000030/annualreport2025.pdf"
+  ],
+  "cases": {
+    "悲觀": [
+      {
+        "year": 2027,
+        "revenue": 950,
+        "coreMargin": 0.205,
+        "credit": 150,
+        "opex": 365,
+        "shares": 134,
+        "multiple": 12,
+        "ebit": -20.25,
+        "eps": -0.15111940298507462,
+        "pe": null,
+        "value": null,
+        "pv": null
+      },
+      {
+        "year": 2028,
+        "revenue": 1000,
+        "coreMargin": 0.215,
+        "credit": 145,
+        "opex": 370,
+        "shares": 135,
+        "multiple": 13,
+        "ebit": -10.0,
+        "eps": -0.07407407407407407,
+        "pe": null,
+        "value": null,
+        "pv": null
+      },
+      {
+        "year": 2029,
+        "revenue": 1080,
+        "coreMargin": 0.23,
+        "credit": 145,
+        "opex": 380,
+        "shares": 136,
+        "multiple": 14,
+        "ebit": 13.399999999999977,
+        "eps": 0.07685294117647046,
+        "pe": 282.2273249138926,
+        "value": 1.0759411764705864,
+        "pv": 0.7456812069541947
+      }
+    ],
+    "基準": [
+      {
+        "year": 2027,
+        "revenue": 1100,
+        "coreMargin": 0.23,
+        "credit": 190,
+        "opex": 380,
+        "shares": 134,
+        "multiple": 18,
+        "ebit": 63.0,
+        "eps": 0.3667164179104478,
+        "pe": 59.146520146520146,
+        "value": 6.60089552238806,
+        "pv": 5.84150046229032
+      },
+      {
+        "year": 2028,
+        "revenue": 1280,
+        "coreMargin": 0.25,
+        "credit": 195,
+        "opex": 393,
+        "shares": 135,
+        "multiple": 19,
+        "ebit": 122.0,
+        "eps": 0.7048888888888889,
+        "pe": 30.77080706179067,
+        "value": 13.392888888888889,
+        "pv": 10.488596514127098
+      },
+      {
+        "year": 2029,
+        "revenue": 1480,
+        "coreMargin": 0.27,
+        "credit": 200,
+        "opex": 410,
+        "shares": 136,
+        "multiple": 20,
+        "ebit": 189.60000000000002,
+        "eps": 1.0874117647058825,
+        "pe": 19.946445959104185,
+        "value": 21.74823529411765,
+        "pv": 15.072617999841745
+      }
+    ],
+    "樂觀": [
+      {
+        "year": 2027,
+        "revenue": 1280,
+        "coreMargin": 0.26,
+        "credit": 220,
+        "opex": 395,
+        "shares": 134,
+        "multiple": 21,
+        "ebit": 157.79999999999995,
+        "eps": 0.9185373134328356,
+        "pe": 23.61362971629132,
+        "value": 19.28928358208955,
+        "pv": 17.07016246202615
+      },
+      {
+        "year": 2028,
+        "revenue": 1590,
+        "coreMargin": 0.29,
+        "credit": 240,
+        "opex": 420,
+        "shares": 135,
+        "multiple": 23,
+        "ebit": 281.0999999999999,
+        "eps": 1.6241333333333328,
+        "pe": 13.35481487562598,
+        "value": 37.35506666666665,
+        "pv": 29.25449656720703
+      },
+      {
+        "year": 2029,
+        "revenue": 1850,
+        "coreMargin": 0.31,
+        "credit": 245,
+        "opex": 450,
+        "shares": 136,
+        "multiple": 24,
+        "ebit": 368.5,
+        "eps": 2.113455882352941,
+        "pe": 10.262811815050622,
+        "value": 50.722941176470584,
+        "pv": 35.15354261355495
+      }
+    ]
+  }
+}

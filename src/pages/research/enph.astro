@@ -1,0 +1,32 @@
+---
+import d from '../../data/enph-2026-11-30.json';
+import Base from '../../layouts/Base.astro';
+import AnalysisSteps from '../../components/AnalysisSteps.astro';
+const f=(n:number|null)=>n===null?'不適用':`$${n.toFixed(2)}`;
+---
+<Base title="ENPH｜Enphase Energy 三年 EPS 與情境估值">
+<main class="shell section">
+<div class="eyebrow">NASDAQ: ENPH · {d.date} · 行情基準 {d.priceDate} 美東正規盤 {f(d.price)}</div>
+<h1>Enphase：要看的不是太陽能題材，是需求能不能撐起扣抵免後的毛利</h1>
+<p><b>基準現值 {f(d.cases['基準'][2]!.pv)}／股。</b> 歷史比較價 {f(d.price)} 已等於基準的 2029 年底價，卻不是當前的基準價。這不是即時估值。</p>
+<div class="engines">
+ <article class="card"><h3>Microinverters（微型逆變器）</h3><p>把每片屋頂太陽能板的直流電轉成交流電。先盯安裝商實際銷售和通路去庫存；拉貨不等同終端需求。</p></article>
+ <article class="card"><h3>Home Batteries（住宅電池）</h3><p>將日間發電搬到晚間使用。看電池出貨與搭配率能否提高收入，並觀察促銷後毛利。</p></article>
+ <article class="card"><h3>Manufacturing Credits（製造抵免）</h3><p>美國合格產量能取得抵免，但抵免不是產品本身的定價能力。分開看合格產量、抵免出售折讓和收現。</p></article>
+</div>
+<AnalysisSteps compact />
+<h2>2026 年第三季：兩個口徑別混著看</h2>
+<ul>
+ <li>Revenue（營收）2.933 億美元，去年同期 4.057 億，年減約 27.7%；GAAP EPS（會計準則每股盈餘）$0.24，公司調整後 $0.65，不是同一口徑。</li>
+ <li>GAAP 毛利 1.271 億，減已認列製造抵免 5,861.5 萬，方向性毛利約 6,850 萬、毛利率 23.4%，而非報告 43.3%。公司自訂口徑公告：調整後毛利率 47.9%，扣淨抵免後約 25.0%。</li>
+ <li>第三季 Operating Cash Flow（營運現金流）8,750 萬，CapEx（資本支出）942 萬，FCF（簡式自由現金流）約 7,808 萬；不可用它假設每季都能同幅收抵免現金。期末現金及有價證券約 15.1 億美元；2028 可轉債本金約 5.75 億，簡式差額約 9.35 億，不是同時可分配現金，也不再疊加到本益比估值。</li>
+ <li>第四季營收指引 2.20–2.60 億，含約 2,500 萬安全港出貨；調整後毛利率 40%–43% 含抵免，扣淨抵免 37%–42%。營收及扣抵免毛利率若取中值、再扣約 1.45 億會計準則營業費用，約虧 5,020 萬；這是混合口徑壓力測試，不是公司損益指引。</li>
+</ul>
+<h2 id="three-year">2027–2029：EPS（每股盈餘）、P/E（本益比）、年底價與現值</h2>
+<p>金額與股數以百萬計。營業利益＝營收 × 扣抵免毛利率 ＋ 製造抵免 − 營業費用；正數扣 22% 假設稅率，再除稀釋股數。營業費用含股權薪酬。不估非營業項目，不把估算稱為 GAAP EPS。P/E 以固定 {f(d.price)} 相除；負盈餘不用 P/E 推價格。年底價＝EPS × 假設倍數；現值按年折現 13%，不加中途分配。倍數反映轉型風險及抵免未必永續，並非同業均值。</p>
+<div class="engines">{Object.entries(d.cases).map(([label, rows])=><article class="card"><h3>{label}</h3>{rows.map(r=><p><b>{r.year}</b>：({r.revenue} × {Math.round(r.coreMargin*1000)/10}% ＋ {r.credit} − {r.opex}){r.ebit>0?' × 78%':''} ÷ {r.shares} ＝ EPS {f(r.eps)}。P/E {r.pe===null?'不適用':r.pe.toFixed(1)+' 倍'}；年底 {r.value===null?'P/E 法不適用':`${f(r.value)}（${r.multiple} 倍）`}；折現 {f(r.pv)}。</p>)}</article>)}</div>
+<p><b>逆推市場定價：</b>若維持 20 倍、13% 折現、1.36 億股、27% 扣抵免毛利率及 2 億抵免，{f(d.price)} 大致要求 2029 營收 17.88 億而不是基準 14.80 億。改善訊號：扣抵免毛利上升且通路終端銷售改善；失效條件：銷量靠促銷支撐、成本回落遲滯、抵免資格／現金化縮水。</p>
+<h2>來源</h2><ul>{['SEC 季報與附註','第三季財報與第四季指引','財報簡報','公司行情歷史','2025 年報'].map((s,i)=><li><a href={d.sources[i]}>{s}</a></li>)}</ul>
+</main>
+</Base>
+<style>.engines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:14px}.engines .card{min-width:0;padding:14px 18px;overflow-wrap:anywhere}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.12}a{color:var(--blue)}</style>
