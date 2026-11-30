@@ -1,0 +1,145 @@
+{
+  "quoteReference": 2.1,
+  "quoteLabel": "2026-11-30 06:48 美東盤前舊快照，非即時",
+  "reportedEPS": {
+    "2025": -0.24,
+    "2026H1": -0.13,
+    "2025H1": -0.17
+  },
+  "tax": 0.2,
+  "scenarios": {
+    "悲觀": [
+      {
+        "year": 2027,
+        "revenue": 26,
+        "gross": 0.45,
+        "opex": 70,
+        "multiple": 1.5,
+        "cash": 250,
+        "shares": 265,
+        "op": -58.3,
+        "eps": -0.22,
+        "value": 1.090566037735849,
+        "pe": null,
+        "presentValue": 0.9242085065558043
+      },
+      {
+        "year": 2028,
+        "revenue": 32,
+        "gross": 0.46,
+        "opex": 70,
+        "multiple": 1.5,
+        "cash": 190,
+        "shares": 280,
+        "op": -55.28,
+        "eps": -0.19742857142857143,
+        "value": 0.85,
+        "pe": null,
+        "presentValue": 0.6104567652973284
+      },
+      {
+        "year": 2029,
+        "revenue": 40,
+        "gross": 0.47,
+        "opex": 72,
+        "multiple": 1.5,
+        "cash": 135,
+        "shares": 300,
+        "op": -53.2,
+        "eps": -0.17733333333333334,
+        "value": 0.65,
+        "pe": null,
+        "presentValue": 0.39561006724153885
+      }
+    ],
+    "基準": [
+      {
+        "year": 2027,
+        "revenue": 45,
+        "gross": 0.52,
+        "opex": 72,
+        "multiple": 4,
+        "cash": 330,
+        "shares": 250,
+        "op": -48.599999999999994,
+        "eps": -0.1944,
+        "value": 2.04,
+        "pe": null,
+        "presentValue": 1.728813559322034
+      },
+      {
+        "year": 2028,
+        "revenue": 70,
+        "gross": 0.56,
+        "opex": 72,
+        "multiple": 3.5,
+        "cash": 285,
+        "shares": 260,
+        "op": -32.8,
+        "eps": -0.12615384615384614,
+        "value": 2.0384615384615383,
+        "pe": null,
+        "presentValue": 1.463991337590878
+      },
+      {
+        "year": 2029,
+        "revenue": 105,
+        "gross": 0.59,
+        "opex": 74,
+        "multiple": 3,
+        "cash": 255,
+        "shares": 270,
+        "op": -12.050000000000004,
+        "eps": -0.044629629629629644,
+        "value": 2.111111111111111,
+        "pe": null,
+        "presentValue": 1.2848873978785023
+      }
+    ],
+    "樂觀": [
+      {
+        "year": 2027,
+        "revenue": 70,
+        "gross": 0.55,
+        "opex": 72,
+        "multiple": 6,
+        "cash": 390,
+        "shares": 245,
+        "op": -33.5,
+        "eps": -0.13673469387755102,
+        "value": 3.306122448979592,
+        "pe": null,
+        "presentValue": 2.8017986855759256
+      },
+      {
+        "year": 2028,
+        "revenue": 115,
+        "gross": 0.6,
+        "opex": 77,
+        "multiple": 5,
+        "cash": 365,
+        "shares": 255,
+        "op": -8.0,
+        "eps": -0.03137254901960784,
+        "value": 3.6862745098039214,
+        "pe": null,
+        "presentValue": 2.647424956768114
+      },
+      {
+        "year": 2029,
+        "revenue": 180,
+        "gross": 0.62,
+        "opex": 82,
+        "multiple": 4.5,
+        "cash": 355,
+        "shares": 270,
+        "op": 29.599999999999994,
+        "eps": 0.08770370370370369,
+        "value": 4.314814814814815,
+        "pe": 23.94425675675676,
+        "presentValue": 2.626129506190272
+      }
+    ]
+  },
+  "discountRate": 0.18
+}

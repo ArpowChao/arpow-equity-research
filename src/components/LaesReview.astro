@@ -1,4 +1,5 @@
 ---
+import horizon from '../data/laes-three-year.json';
 import d from '../data/laes-2026-11-30.json';
 const h=d.half;
 const money=(n:number)=>`$${n.toFixed(2)}`;
@@ -25,6 +26,11 @@ const base=d.scenarios.find(x=>x.label==='基準')!;
  {d.scenarios.map(x=><div class="card"><b>{x.label} {money(x.value)}</b><div aria-hidden="true" class="bar" style={`--fill:${100*x.value/3.5}%`}></div><p>（{x.revenue} × {x.multiple} ＋ {x.cash}）÷ {x.shares}</p><p>{x.condition}</p></div>)}
  </div>
  <p>基準較收盤高 {((base.value/d.price-1)*100).toFixed(1)}%，較週五盤後高 {((base.value/d.afterHours-1)*100).toFixed(1)}%，但比週一該筆盤前報價低 {((1-base.value/d.premarket)*100).toFixed(1)}%。基準打七折為 {money(base.value*.7)}，只是示意安全邊際門檻；悲觀情境低於上述報價。舊比較頁基準約 1.14 美元；兩者差異主要來自新設的剩餘現金、收入與稀釋假設，並非基本面已證實改善到此程度。</p>
+ <h3 id="three-year" data-laes-three-year>2027–2029：EPS、本益比與每年條件估值</h3>
+ <p>實績：2025 年稀釋 EPS（每股盈餘）−$0.24，2026 上半年 −$0.13，去年同期 −$0.17。虧損仍擴大，不能把每股虧損縮小解讀成本業轉好。<a href="https://www.sec.gov/Archives/edgar/data/1951222/000110465926037706/laes-20251231x20f.htm">2025 年年報</a> · <a href={d.sources[0]}>2026 半年報</a></p>
+ <p>以下是自行建模，不是公司指引。價格是各年度情境價，不是今天的三個目標價。現金已包含各年度假設消耗與部署，不等於披露餘額，亦不另扣相同現金消耗。EPS 以營業利益推估，排除非營業項目，盈利時假設 20% 稅率、虧損不認列稅盾；不是預測公認會計原則 EPS。P/E（本益比）固定用舊盤前快照 $2.10 除以推估 EPS，虧損時不適用。倍數不是同業中位數。</p>
+ {Object.entries(horizon.scenarios).map(([label,rows])=><div class="card" style="margin:10px 0"><h4>{label}</h4>{rows.map(r=><p><b>{r.year}：</b>Revenue（營收）{r.revenue} × Gross Margin（毛利率）{Math.round(r.gross*100)}% − Operating Expenses（營業費用）{r.opex} ＝ Operating Income（營業損益）{r.op.toFixed(2)} 百萬美元；{r.op>0?'乘 80% 稅後，再':''}除以 {r.shares} 百萬股，EPS <b>{money(r.eps)}</b>，P/E {r.pe===null?'不適用':r.pe.toFixed(1)+' 倍'}。情境價＝（{r.revenue} × {r.multiple} ＋ {r.cash} 剩餘淨現金）÷ {r.shares} ＝ <b>{money(r.value)}</b>。</p>)}</div>)}
+ <p>2029 基準損平營收＝74 ÷ 59% ≈ 125.4 百萬美元，高於基準營收 105 百萬。把 2029 年底每股價值按假設 18% 折三年，今天的終值現值：{Object.entries(horizon.scenarios).map(([label,rows])=>`${label} ${money(rows[2]!.presentValue)}`).join("、")}。不假設中途分配；這與 2027 短期錨點是兩種視角，不能相加。</p>
  <h3>原始資料與行情</h3>
  <ul>{['半年財報及附註','九個月初值及全年指引','巴黎掛牌 6-K','QuintessenceLabs 意向書','正規盤及盤前行情','Quantisimo 合併文件','11 月 27 日盤後行情'].map((s,i)=><li><a href={d.sources[i]}>{s} ↗</a></li>)}</ul>
 </section>
