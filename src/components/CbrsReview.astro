@@ -1,0 +1,22 @@
+---
+import d from '../data/cbrs-2026-11-30.json';
+const f=(n:number)=>n.toFixed(2), h=d.observed, end=d.cases['基準'][2]!;
+const net=h.cash+h.shortInvestments-h.openAiLoan;
+---
+<section class="shell section" id="cbrs-review" data-cbrs-refresh>
+ <div class="eyebrow">{d.asOf} · 固定行情基準 {d.quoteDate} 美東收盤 ${f(d.price)}</div>
+ <h2>CBRS：算力需求已顯現，股東現金回報還未證明</h2>
+ <p>硬體端出售整套晶圓級加速系統；雲端端出租算力給客戶做推論。硬體看出貨與毛利；雲端看機房上電、驗收、收款與每單位算力盈利。Oracle 通路可擴大分銷，但不能在正式部署前當成認列收入。</p>
+ <ul>
+ <li>第三季 Revenue（營收）2.108 億美元，年增 55%；Core Revenue（公司定義核心營收）2.309 億，其中 Cloud and Other Services（雲端及其他服務）1.449 億、年增 272%。GAAP EPS（會計準則每股盈餘）−$0.67；核心淨利為正，但核心營業仍虧 3,311 萬美元。股權薪酬 1.551 億、客戶認股權證攤銷 3,642 萬；核心口徑不是股東淨利。</li>
+ <li>前九月 Operating Cash Flow（營運現金流）−3.889 億，Capital Expenditures（資本支出）10.461 億；簡式 Free Cash Flow（自由現金流）{f((h.operatingCashFlow9m-h.capex9m)*10)} 億。OpenAI 借款可用服務額度抵銷，認列收入不一定等額收現。</li>
+ <li>RPO（剩餘履約義務）261 億美元，約 33% 預計在截至 2028 年 9 月的頭 24 個月認列；含部分代墊款、高度集中，且交付可改期。OpenAI／MBZUAI 占該季營收 34%／38%。9 月底未起租機房合約的未折現租金約 85 億美元，不是當期債務到期額。</li>
+ <li>同時點淨現金簡估 {f(net*10)} 億美元＝現金＋短期投資−OpenAI 借款；排除受限現金，不含營運租賃負債。11 月 5 日 A/B/N 類普通股合計 2.430 億；9 月底另披露 7,233 萬股潛在稀釋證券，非已發行股，各情境不假設全部立即行使。</li>
+ </ul>
+ <h3>2027–2029：逐年 EPS、本益比與年底估值</h3>
+ <p>營收、可用淨現金及股數以十億計。EPS（每股盈餘）＝營收 × 模型營益率 ×（盈利時扣 21% 稅）÷ 未來稀釋股數；不預測 GAAP EPS、不加利息收益，模型營益率含經常性營運、租金和折舊，股權稀釋反映在股數。P/E（本益比）＝${f(d.price)} ÷ EPS；負盈餘不適用。年底情境價＝（營收 × EV/Revenue（企業價值／營收）＋部署後剩餘淨現金）÷ 稀釋股數。估值倍數、剩餘現金和折現率都是情境假設，不是公司指引或同業均值。</p>
+ <div class="scenarios" aria-label="三年估值情境">{Object.entries(d.cases).map(([name,rows])=><article class="card"><h4>{name}</h4>{rows.map(r=><p><b>{r.year}：</b>營收 {r.revenue} × 營益率 {(r.margin*100).toFixed(1)}%；EPS ${f(r.eps)}；P/E {r.pe===null?'不適用':r.pe.toFixed(1)+' 倍'}。年底價（{r.revenue} × {r.multiple} ＋ {r.remainingNetCash}）÷ {r.shares} ＝ <b>${f(r.yearEnd)}</b>；折現 ${f(r.pv)}。</p>)}<div class="bar" aria-hidden="true" style={`--fill:${rows[2]!.pv/120*100}%`}></div></article>)}</div>
+ <p>按年折現 17%，2029 年底基準折回約 <b>${f(end.pv)}</b>。假設剩餘淨現金 30 億、3.30 億股與 4 倍營收，要支撐 ${f(d.price)}，倒算 2029 營收需約 {f((d.price*1.17**3*.33-3)/4)} 十億美元。季度財報先看 2026 年第四季核心營收能否達公司指引 3.1–3.3 億，再看 2027 部署能否支撐管理層所稱營收約三倍，以及現金流能否改善；若驗收延後或要增資，應下修。</p>
+ <p><a href={d.sources[0]}>SEC 季報</a> · <a href={d.sources[1]}>公司財報與指引</a> · <a href={d.sources[2]}>行情歷史</a></p>
+</section>
+<style>.scenarios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.card{min-width:0;padding:12px 16px;overflow-wrap:anywhere}.bar{height:7px;border-radius:4px;background:linear-gradient(to right,#246b58 var(--fill),#e3ecea var(--fill))}a{color:var(--blue)}</style>

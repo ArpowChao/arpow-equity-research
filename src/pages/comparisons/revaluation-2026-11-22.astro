@@ -14,6 +14,7 @@ const pending = batch.scope.filter(t => !batch.models.some(m => m.ticker === t))
 <main class="shell section">
   <div class="eyebrow">重估版本 · {batch.asOf}</div>
   <h1>新財報重估追蹤</h1>
+<p><a href={`${base}research/cbrs/#cbrs-review`}>CBRS 11 月 30 日三年模型 ↗</a>（獨立版本，不混入本批歷史數字）</p>
   <p><a href={`${base}research/laes/#laes-review`}>LAES 11 月 30 日獨立敏感度 ↗</a>（不計入本批完成數）</p>
   <AnalysisSteps compact />
   <p><strong>{batch.models.length}／{batch.scope.length} 檔已重跑三情境。</strong> 股價統一以 {batch.marketAsOf} 美股正規盤收盤比較。原研究保留歷史；下列為條件式模型，非買賣建議。</p>

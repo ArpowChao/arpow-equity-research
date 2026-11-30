@@ -1,0 +1,143 @@
+{
+  "ticker": "CBRS",
+  "asOf": "2026-11-30",
+  "quoteDate": "2026-11-27",
+  "price": 94.24,
+  "discount": 0.17,
+  "tax": 0.21,
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm",
+    "https://stockanalysis.com/stocks/cbrs/history/"
+  ],
+  "observed": {
+    "gaapRevenue": 0.210809,
+    "coreRevenue": 0.230873,
+    "coreCloudRevenue": 0.144914,
+    "gaapEps": -0.67,
+    "operatingCashFlow9m": -0.388894,
+    "capex9m": 1.046059,
+    "cash": 3.074752,
+    "shortInvestments": 4.286026,
+    "restrictedCash": 0.444042,
+    "openAiLoan": 0.829082,
+    "outstanding": 0.243003364,
+    "potentialDilution": 0.072326
+  },
+  "cases": {
+    "悲觀": [
+      {
+        "year": 2027,
+        "revenue": 1.9,
+        "margin": -0.08,
+        "multiple": 2.5,
+        "remainingNetCash": 3.6,
+        "shares": 0.32,
+        "eps": -0.475,
+        "pe": null,
+        "yearEnd": 26.09375,
+        "pv": 22.30235042735043
+      },
+      {
+        "year": 2028,
+        "revenue": 2.8,
+        "margin": -0.025,
+        "multiple": 2.2,
+        "remainingNetCash": 2.2,
+        "shares": 0.335,
+        "eps": -0.20895522388059698,
+        "pe": null,
+        "yearEnd": 24.95522388059701,
+        "pv": 18.23012921367303
+      },
+      {
+        "year": 2029,
+        "revenue": 3.8,
+        "margin": 0.02,
+        "multiple": 2,
+        "remainingNetCash": 1.5,
+        "shares": 0.35,
+        "eps": 0.17154285714285716,
+        "pe": 549.3670886075948,
+        "yearEnd": 26.0,
+        "pv": 16.233634467252703
+      }
+    ],
+    "基準": [
+      {
+        "year": 2027,
+        "revenue": 2.8,
+        "margin": 0.04,
+        "multiple": 5,
+        "remainingNetCash": 4.5,
+        "shares": 0.31,
+        "eps": 0.28541935483870967,
+        "pe": 330.18083182640146,
+        "yearEnd": 59.67741935483871,
+        "pv": 51.00634132892198
+      },
+      {
+        "year": 2028,
+        "revenue": 4.6,
+        "margin": 0.11,
+        "multiple": 4.5,
+        "remainingNetCash": 3.5,
+        "shares": 0.32,
+        "eps": 1.2491875000000001,
+        "pe": 75.44103667383798,
+        "yearEnd": 75.625,
+        "pv": 55.245087296369356
+      },
+      {
+        "year": 2029,
+        "revenue": 6.6,
+        "margin": 0.17,
+        "multiple": 4,
+        "remainingNetCash": 3,
+        "shares": 0.33,
+        "eps": 2.6860000000000004,
+        "pe": 35.08562918838421,
+        "yearEnd": 89.09090909090908,
+        "pv": 55.62574048219457
+      }
+    ],
+    "樂觀": [
+      {
+        "year": 2027,
+        "revenue": 3.4,
+        "margin": 0.1,
+        "multiple": 7,
+        "remainingNetCash": 5.5,
+        "shares": 0.31,
+        "eps": 0.8664516129032258,
+        "pe": 108.76545048399106,
+        "yearEnd": 94.51612903225806,
+        "pv": 80.78301626688724
+      },
+      {
+        "year": 2028,
+        "revenue": 6.5,
+        "margin": 0.18,
+        "multiple": 6.5,
+        "remainingNetCash": 4.8,
+        "shares": 0.32,
+        "eps": 2.8884374999999998,
+        "pe": 32.62663637347182,
+        "yearEnd": 147.03125,
+        "pv": 107.4083205493462
+      },
+      {
+        "year": 2029,
+        "revenue": 9.5,
+        "margin": 0.23,
+        "multiple": 6,
+        "remainingNetCash": 4.5,
+        "shares": 0.335,
+        "eps": 5.152686567164179,
+        "pe": 18.28948816730875,
+        "yearEnd": 183.58208955223878,
+        "pv": 114.62325140482677
+      }
+    ]
+  }
+}

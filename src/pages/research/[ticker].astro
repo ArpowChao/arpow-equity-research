@@ -1,6 +1,7 @@
 ---
 import Signal from "../../components/Signal.astro";
 import LaesReview from "../../components/LaesReview.astro";
+import CbrsReview from "../../components/CbrsReview.astro";
 import FilingEvidence from "../../components/FilingEvidence.astro";
 import BaseWork from "../../components/BaseWork.astro";
 import BuySideBrief from "../../components/BuySideBrief.astro";
@@ -72,6 +73,7 @@ const dualCompareRows = (() => {
     </div>
     <div class="quote-column">
       {report.ticker === "LAES" && <p><a class="link" href="#laes-review">11 月 30 日新研究與敏感度 ↓</a> · 下列是歷史試算</p>}
+      {report.ticker === "CBRS" && <p><a class="link" href="#cbrs-review">11 月 30 日三年模型 ↓</a> · 下列為歷史試算</p>}
       <ModelSummary ticker={report.ticker} />
       {vm.olderModel && vm.activeModel?.kind !== "revalued" && vm.latestFiling && (
         <div class="card" style="padding:16px">
@@ -104,6 +106,7 @@ const dualCompareRows = (() => {
   </section>
 
   {report.ticker === "LAES" && <LaesReview />}
+  {report.ticker === "CBRS" && <CbrsReview />}
   <section class="shell scenario-strip">
     <div class="scenario bear"><span>悲觀</span><strong>${report.snapshot.bear.toFixed(2)}</strong></div>
     <div class="scenario base"><span>{vm.scenarioBaseLabel}</span><strong>${report.snapshot.base.toFixed(2)}</strong></div>
