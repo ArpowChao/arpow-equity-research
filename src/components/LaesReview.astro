@@ -1,4 +1,5 @@
 ---
+import ti from "../data/laes-ti-2026-12-10.json";
 import horizon from '../data/laes-three-year.json';
 import d from '../data/laes-2026-11-30.json';
 const h=d.half;
@@ -6,6 +7,17 @@ const money=(n:number)=>`$${n.toFixed(2)}`;
 const base=d.scenarios.find(x=>x.label==='基準')!;
 ---
 <section class="shell section" id="laes-review" data-laes-refresh>
+ <section id="ti-update" data-laes-ti-update>
+ <div class="eyebrow">2026-12-10 · 德州儀器合約更新</div>
+ <h2>德州儀器已簽約，不等於承諾買 5,000 萬美元</h2>
+ <p>2026-12-09 正規盤 $3.06，不採未核實的盤前／夜盤行情。四份協議涵蓋採購、授權、開發及附函。公司估七年最多約 5,000 萬美元，取決於採購量、里程碑等；原則上無最低採購量，且在有限的最低承諾期間之外，TI 可依約便利終止。技術授權本身免逐筆權利金，但另有固定授權費（簽約應付 20%，其餘依里程碑）；採購協議則另有以 TI 產品銷售計算的權利金。兩者不同。</p>
+ <h3>2027–2029：只重算 TI 消息的增量敏感度</h3>
+ <p>沿用 11 月底各情境的剩餘淨現金、稀釋股數和倍數。假設以下 TI 營收是舊情境之外的增量；若原已包含於商機，不能重複相加。未成交收購不入主模型，未核實期後可動用現金，不當成實值。這是情境，不是指引。</p>
+ <div class="scenarios">{Object.entries(ti.cases).map(([label,rows])=><article class="card"><h4>{label}</h4>{rows.map(r=><p><b>{r.year}</b>：Revenue（營收）{r.priorRevenue}＋TI {r.tiRevenue}＝{r.revenue} 百萬美元；營業損益 {r.priorOp.toFixed(2)}＋{r.tiRevenue} × {r.tiMargin*100}%−{r.developmentCost}＝{r.op.toFixed(2)} 百萬美元；盈利時扣假設稅率 20%，再除 {r.shares} 百萬股。EPS（每股盈餘）{money(r.eps)}；P/E（本益比）{r.pe===null?'不適用':r.pe.toFixed(1)+' 倍（以 $3.06）'}。年底情境價（{r.revenue} × {r.multiple}＋{r.remainingCash}）÷ {r.shares}＝<b>{money(r.value)}</b>；按 18% 折現 {money(r.pv)}。</p>)}</article>)}</div>
+ <p>若用基準 3 倍營收、2.55 億剩餘淨現金、2.70 億股、18% 折現倒推，$3.06 要求 2029 營收約 {ti.impliedRevenue['3.06']!.toFixed(0)} 百萬美元，對比新版基準 111 百萬。這是固定倍數下的敏感度，不是市場共識。</p>
+ <p>獨立現金敏感度：假設七年均勻認列完 5,000 萬、40% 增量營業利益率、20% 稅、18% 折現與 2.70 億股，且稅後利益全變現，約 {money(ti.tiCashPV)}／股，未加續單終值；此數字不與上方重估加總。上市文件列 11-27 普通股 2.246 億，含 F 股經濟權益約 2.321 億股；價外權證未假設立即行使。QuintessenceLabs 仍為非約束性意向，若僅扣 5,500 萬現金並以 $3.06 假設發 4,750 萬股票、暫不加標的價值與業績，基準現值約 {money(ti.loiStress)}，只作成本壓測，非成交估值。</p>
+ <p><a href={ti.sources.sec}>TI 6-K 原文</a> · <a href={ti.sources.shares}>巴黎上市股數文件</a> · <a href={ti.sources.loi}>收購意向更新</a> · <a href={ti.sources.quote}>行情來源</a></p>
+ </section>
  <div class="eyebrow">NASDAQ: LAES · {d.asOf} 專項研究</div>
  <h2>有資金研發，但要等後量子產品開始持續出貨</h2>
  <p>比較價為 {d.quoteDate} 美東正規盤收盤 <b>{money(d.price)}</b>；11 月 27 日盤後 {money(d.afterHours)}；{d.premarketAt} 盤前 {money(d.premarket)}。兩者另列，不混入收盤比較。11 月 25 日公告預計 12 月 2 日巴黎第二掛牌，沿用既有普通股，不募資，也不增加營收。</p>
