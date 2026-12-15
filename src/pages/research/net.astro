@@ -1,0 +1,37 @@
+---
+import d from '../../data/net-2026-12-15.json';
+import Base from '../../layouts/Base.astro';
+import AnalysisSteps from '../../components/AnalysisSteps.astro';
+const usd=(n:number|null)=>n===null?'不適用':`$${n.toFixed(2)}`;
+const pct=(n:number)=>`${(n*100).toFixed(1)}%`;
+const b=d.cases['基準'][2]!;
+const names:Record<string,string>={agreement:'SEC 重大合約',guidance:'公司指引更新',filing:'SEC 季報',results:'公司財報',quote:'正規盤行情'};
+---
+<Base title="NET｜Cloudflare 三年 EPS、本益比與估值">
+<div class="shell section net">
+<div class="eyebrow">NYSE: NET · {d.date} 美東正規盤 {usd(d.price)}（非即時）</div>
+<h1>Cloudflare：大單增加收入能見度，但前期資本支出上升</h1>
+<p><b>2029 年底條件價 {usd(b.value)}；以 13% 折現，基準 {usd(b.pv)}／股。</b> 12 月 15 日收盤比模型的樂觀現值更高；這是情境敏感度，不是價格上下限。</p>
+<div class="engines">
+<article class="card"><h3>Application Services（網站與應用保護）</h3><p>替網站防攻擊、加速與管理流量，向企業收訂閱費。看客戶擴大採用、續約和每客戶收入，不只看流量成長。</p></article>
+<article class="card"><h3>Zero Trust（零信任存取）</h3><p>替企業管理員工存取內部服務與上網安全。看跨產品採購、付費席次和新客戶部署，避免把大單都當成已認列營收。</p></article>
+<article class="card"><h3>Workers and AI Infrastructure（邊緣運算與 AI 基礎設施）</h3><p>賣執行程式、儲存、推論與網路服務。看用量轉收入後的毛利、機房啟用與現金回收；不能把單一專案經濟外推到全平台。</p></article>
+</div>
+<AnalysisSteps compact />
+<h2>先拆新合約，再看季報</h2>
+<ul>
+<li>12 月 10 日簽署、12 月 14 日申報：公司預計自 2026-12-31 至 2034-06-30 最少取得約 86 億美元收入，仍受合約終止條款影響。時點與季度收入認列不能用簡單年平均推定，也不與 9 月 RPO 直接相加。</li>
+<li>同一份更新：2026 年 12 月預計增加約 1.5–2.0 億美元專案網路資本支出；第四季自由現金流仍預期為正，但低於第三季。管理層也預期 2027 年自由現金流受到投入影響，主要收入從 2027 下半年才開始認列。</li>
+<li>第三季 Revenue（營收）6.769 億美元，年增 30%；GAAP Operating Loss（會計準則營業虧損）3,181 萬美元，調整後營業利益 1.011 億美元並非同一口徑。股權薪酬 1.257 億，約占營收 18.6%；資本化的股權薪酬不宜只憑損益表單行估計完全稀釋。</li>
+<li>第三季 Free Cash Flow（公司報告自由現金流）7,540 萬美元；簡式橋接為營運現金流 1.615 億扣購置固定資產 7,468 萬及資本化軟體 1,149 萬。扣股權薪酬是僅供觀察的經濟交叉檢查，不另與每股估值雙扣。現金及有價證券 43.17 億，減可轉債面額 32.94 億，約 10.22 億；未扣未來專案投入。</li>
+<li>10 月 22 日 A 股 323,205,947 與 B 股 35,186,308，合計 358,392,255 基本流通股；另有股權獎酬與可轉債。各情境用未來經濟稀釋股數，不用季度虧損時的會計稀釋股數，也不把轉股和還本同時扣除。</li>
+</ul>
+<h2 id="three-year">2027–2029：EPS（每股盈餘）、P/E（本益比）與條件估值</h2>
+<p>收入及營業利潤用十億美元，股數用百萬股。營業利益＝（原業務收入＋此合約收入）× 含股權薪酬與折舊的假設營益率。盈利時扣假設稅率 22%，不估算非營業收益，不稱為 GAAP EPS。市場隱含 P/E 固定用 {usd(d.price)} 除以各年 EPS；模型倍數是另一回事。年底價＝EPS × 情境本益比，現值按 13% 年折現，不假設期間分配。三年價不是加總項。</p>
+<div class="engines">{Object.entries(d.cases).map(([name,rows])=><article class="card"><h3>{name}</h3>{rows.map(r=><p><b>{r.year}：</b>（{r.core}＋{r.deal}）× {pct(r.margin)} × {r.op>0?'78% × ':''}1,000 ÷ {r.shares}＝EPS <b>{usd(r.eps)}</b>。市場 P/E {r.marketPe===null?'不適用':r.marketPe.toFixed(1)+' 倍'}；模型給 {r.pe} 倍，年底價 {usd(r.value)}、折現 {usd(r.pv)}。</p>)}</article>)}</div>
+<p><b>合理區間：</b>維持 2029 基準營運、45–65 倍情境本益比，現值 {usd(d.rangeValues[0]!)}–{usd(d.rangeValues[1]!)}；基準打八折為 {usd(d.discountEntry)}，只是研究用折讓。2029 基準 FCF 率 22%，約 16.83 億美元，對 4.06 億股按 $343.54 計算的市值，遠期自由現金流殖利率約 {pct(d.fcfYield)}，尚未折回。若其他假設不變，$343.54 要求 2029 年收入 {d.impliedRevenue.toFixed(2)} 十億美元，或營益率 {pct(d.impliedMargin)}。在基準 7.65 十億收入下，兩者相距甚遠。</p>
+<p><b>驗證點：</b>追 2027 下半年啟用與認列、專案現金回收，以及用戶成長能否抵銷股權稀釋。合約能墊高收入底氣，若毛利稀釋或投資超支，不應機械提高倍數。</p>
+<h2>原始資料與行情</h2><ul>{Object.entries(d.sources).map(([k,url])=><li><a href={url}>{names[k]}</a></li>)}</ul>
+</div>
+</Base>
+<style>.net{max-width:1150px}.engines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}.card{min-width:0;padding:13px 17px;overflow-wrap:anywhere}h1{font-size:clamp(2rem,5vw,3.9rem);line-height:1.14}a{color:var(--blue)}</style>
