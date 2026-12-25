@@ -9,7 +9,8 @@ const pct=(n:number)=>`${(n*100).toFixed(1)}%`;
 const b=d.cases['基準'][2]!;
 ---
 <Base title="SG｜Sweetgreen 三年 EPS、本益比與合理價格">
-<div class="shell" style="padding-top:24px"><Trend ticker={'SG'} /><Reverse ticker={'SG'} /><p class="muted">以下保留原研究，數字與假設以當時的日期為準。</p></div>
+<div class="shell" style="padding-top:24px"><Trend ticker={'SG'} /><Reverse ticker={'SG'} /><p class="muted">以下為封存舊研究，含未驗證的模型假設，不代表已申報獲利或市場共識。</p></div>
+<details class="shell"><summary>展開封存研究（非現行估值）</summary>
 <main class="shell section">
 <div class="eyebrow">NYSE: SG · {d.asOf} · {d.priceDate} 美東正規盤 {f(d.price)}（非即時）</div>
 <h1>Sweetgreen：新店撐住收入，老店能否止跌才決定轉機</h1>
@@ -34,5 +35,5 @@ const b=d.cases['基準'][2]!;
 <p>上修：同店交易量止跌、餐廳利潤率跨過中雙位數、營運現金流與資本支出缺口同步收窄。下修：折扣只帶來短暫流量、開店維持高現金消耗或融資稀釋。</p>
 <h2>來源</h2><ul><li><a href={d.sources.filing}>SEC 季報：財表、資產出售及承諾</a></li><li><a href={d.sources.release}>公司財報與指引</a></li><li><a href={d.sources.call}>電話會議逐字稿（未驗證完整錄音）</a></li><li><a href={d.sources.price}>歷史正規盤行情</a></li></ul>
 </main>
-</Base>
+</details></Base>
 <style>.engines{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}.engines .card{min-width:0;padding:14px 18px;overflow-wrap:anywhere}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.12}a{color:var(--blue)}</style>

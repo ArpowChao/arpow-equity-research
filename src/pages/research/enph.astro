@@ -7,7 +7,8 @@ import AnalysisSteps from '../../components/AnalysisSteps.astro';
 const f=(n:number|null)=>n===null?'不適用':`$${n.toFixed(2)}`;
 ---
 <Base title="ENPH｜Enphase Energy 三年 EPS 與情境估值">
-<div class="shell" style="padding-top:24px"><Trend ticker={'ENPH'} /><Reverse ticker={'ENPH'} /><p class="muted">以下保留原研究，數字與假設以當時的日期為準。</p></div>
+<div class="shell" style="padding-top:24px"><Trend ticker={'ENPH'} /><Reverse ticker={'ENPH'} /><p class="muted">以下為封存舊研究，含未驗證的模型假設，不代表已申報獲利或市場共識。</p></div>
+<details class="shell"><summary>展開封存研究（非現行估值）</summary>
 <main class="shell section">
 <div class="eyebrow">NASDAQ: ENPH · {d.date} · 行情基準 {d.priceDate} 美東正規盤 {f(d.price)}</div>
 <h1>Enphase：要看的不是太陽能題材，是需求能不能撐起扣抵免後的毛利</h1>
@@ -31,5 +32,5 @@ const f=(n:number|null)=>n===null?'不適用':`$${n.toFixed(2)}`;
 <p><b>逆推市場定價：</b>若維持 20 倍、13% 折現、1.36 億股、27% 扣抵免毛利率及 2 億抵免，{f(d.price)} 大致要求 2029 營收 17.88 億而不是基準 14.80 億。改善訊號：扣抵免毛利上升且通路終端銷售改善；失效條件：銷量靠促銷支撐、成本回落遲滯、抵免資格／現金化縮水。</p>
 <h2>來源</h2><ul>{['SEC 季報與附註','第三季財報與第四季指引','財報簡報','公司行情歷史','2025 年報'].map((s,i)=><li><a href={d.sources[i]}>{s}</a></li>)}</ul>
 </main>
-</Base>
+</details></Base>
 <style>.engines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:14px}.engines .card{min-width:0;padding:14px 18px;overflow-wrap:anywhere}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.12}a{color:var(--blue)}</style>

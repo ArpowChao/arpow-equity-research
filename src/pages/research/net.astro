@@ -10,7 +10,8 @@ const b=d.cases['基準'][2]!;
 const names:Record<string,string>={agreement:'SEC 重大合約',guidance:'公司指引更新',filing:'SEC 季報',results:'公司財報',quote:'正規盤行情'};
 ---
 <Base title="NET｜Cloudflare 三年 EPS、本益比與估值">
-<div class="shell" style="padding-top:24px"><Trend ticker={'NET'} /><Reverse ticker={'NET'} /><p class="muted">以下保留原研究，數字與假設以當時的日期為準。</p></div>
+<div class="shell" style="padding-top:24px"><Trend ticker={'NET'} /><Reverse ticker={'NET'} /><p class="muted">以下為封存舊研究，含未驗證的模型假設，不代表已申報獲利或市場共識。</p></div>
+<details class="shell"><summary>展開封存研究（非現行估值）</summary>
 <div class="shell section net">
 <div class="eyebrow">NYSE: NET · {d.date} 美東正規盤 {usd(d.price)}（非即時）</div>
 <h1>Cloudflare：大單增加收入能見度，但前期資本支出上升</h1>
@@ -36,5 +37,5 @@ const names:Record<string,string>={agreement:'SEC 重大合約',guidance:'公司
 <p><b>驗證點：</b>追 2027 下半年啟用與認列、專案現金回收，以及用戶成長能否抵銷股權稀釋。合約能墊高收入底氣，若毛利稀釋或投資超支，不應機械提高倍數。</p>
 <h2>原始資料與行情</h2><ul>{Object.entries(d.sources).map(([k,url])=><li><a href={url}>{names[k]}</a></li>)}</ul>
 </div>
-</Base>
+</details></Base>
 <style>.net{max-width:1150px}.engines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}.card{min-width:0;padding:13px 17px;overflow-wrap:anywhere}h1{font-size:clamp(2rem,5vw,3.9rem);line-height:1.14}a{color:var(--blue)}</style>

@@ -1,420 +1,306 @@
 [
   {
-    "t": "SMCI",
+    "t": "AMD",
     "group": 0,
-    "why": "檢查低毛利訂單、應收與庫存是否轉成現金。",
-    "price": 27.68,
-    "filing": "2026-11-06 10-Q",
+    "price": 481.1,
+    "filing": "2026-11-04 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": 18.847431285157462
+    "cyber": false
   },
   {
-    "t": "NVDA",
+    "t": "AMZN",
     "group": 0,
-    "why": "12 月新季報待重估，先看毛利率與應收帳款。",
-    "price": 141.83,
-    "filing": "2026-12-09 10-Q",
+    "price": 274.21,
+    "filing": "2026-10-30 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": 13.399258093666365
+    "cyber": false
+  },
+  {
+    "t": "APP",
+    "group": 0,
+    "price": 505.65,
+    "filing": "2026-11-04 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "ARM",
+    "group": 0,
+    "price": 184.79,
+    "filing": "2026-12-23 6-K",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "ATEN",
+    "group": 0,
+    "price": 46.05,
+    "filing": "2026-11-06 10-Q",
+    "name": "A10 Networks",
+    "cyber": false
+  },
+  {
+    "t": "DIS",
+    "group": 0,
+    "price": 136.27,
+    "filing": "2026-11-17 10-K",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "ENPH",
+    "group": 0,
+    "price": 21.76,
+    "filing": "2026-10-27 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "FSLR",
+    "group": 0,
+    "price": 149.78,
+    "filing": "2026-10-29 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "FTNT",
+    "group": 0,
+    "price": 202.14,
+    "filing": "2026-10-30 10-Q",
+    "name": "Fortinet",
+    "cyber": true
+  },
+  {
+    "t": "GOOGL",
+    "group": 0,
+    "price": 292.91,
+    "filing": "2026-10-29 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "INTC",
+    "group": 0,
+    "price": 57.07,
+    "filing": "2026-10-30 10-Q",
+    "name": "",
+    "cyber": false
   },
   {
     "t": "LULU",
     "group": 0,
-    "why": "12 月新季報待重估，先確認北美同店銷售與庫存。",
     "price": 96.18,
     "filing": "2026-12-08 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": 13.07427491821781
+    "cyber": false
   },
   {
     "t": "MSFT",
-    "group": 1,
-    "why": "雲端與訂閱收入可支撐獲利，先確認 AI 投資回收與自由現金流。",
+    "group": 0,
     "price": 466.63,
     "filing": "2026-10-28 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": 1.406481676330881
+    "cyber": false
+  },
+  {
+    "t": "MU",
+    "group": 0,
+    "price": 760.19,
+    "filing": "2026-12-18 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "NVDA",
+    "group": 0,
+    "price": 141.83,
+    "filing": "2026-12-09 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "PANW",
+    "group": 0,
+    "price": 500.95,
+    "filing": "2026-11-19 10-Q",
+    "name": "Palo Alto Networks",
+    "cyber": true
+  },
+  {
+    "t": "PLTR",
+    "group": 0,
+    "price": 208.16,
+    "filing": "2026-11-03 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "QLYS",
+    "group": 0,
+    "price": 237.87,
+    "filing": "2026-11-09 10-Q",
+    "name": "Qualys",
+    "cyber": true
+  },
+  {
+    "t": "RPD",
+    "group": 0,
+    "price": 21.83,
+    "filing": "2026-11-04 10-Q",
+    "name": "Rapid7",
+    "cyber": true
+  },
+  {
+    "t": "SMCI",
+    "group": 0,
+    "price": 27.68,
+    "filing": "2026-11-06 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "SNDK",
+    "group": 0,
+    "price": 87.46,
+    "filing": "2026-10-30 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "SNPS",
+    "group": 0,
+    "price": 425.73,
+    "filing": "2026-12-17 10-K",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "SPCX",
+    "group": 0,
+    "price": 155.15,
+    "filing": "2026-10-22 10-Q",
+    "name": "",
+    "cyber": false
+  },
+  {
+    "t": "TENB",
+    "group": 0,
+    "price": 56.62,
+    "filing": "2026-11-03 10-Q",
+    "name": "Tenable",
+    "cyber": true
   },
   {
     "t": "CBRS",
     "group": 1,
-    "why": "客戶集中且需持續投入資本。",
     "price": 131.31,
     "filing": "2026-11-12 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
+    "cyber": false
   },
   {
     "t": "CRWD",
     "group": 1,
-    "why": "整合與換股稀釋風險，不能只看訂閱成長。",
     "price": 259.64,
     "filing": "2026-11-23 10-Q",
     "name": "CrowdStrike",
-    "cyber": true,
-    "pv": 98.46,
-    "score": null
+    "cyber": true
   },
   {
     "t": "FISV",
     "group": 1,
-    "why": "等支付業務恢復成長與現金轉換改善。",
     "price": 50.65,
     "filing": "2026-11-04 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
+    "cyber": false
   },
   {
     "t": "IONQ",
     "group": 1,
-    "why": "商業化與稀釋風險高，遠期營收假設敏感。",
     "price": 31.02,
     "filing": "2026-11-05 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
-  },
-  {
-    "t": "LAES",
-    "group": 1,
-    "why": "12 月有新申報，先核對合約認列與股數稀釋。",
-    "price": 2.36,
-    "filing": "2026-12-18 6-K",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
+    "cyber": false
   },
   {
     "t": "MP",
     "group": 1,
-    "why": "產能爬坡與稀土價格都需配合。",
     "price": 41.56,
     "filing": "2026-11-06 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
+    "cyber": false
   },
   {
     "t": "NET",
     "group": 1,
-    "why": "大單需要前期設備支出，估值容錯空間小。",
     "price": 396.92,
     "filing": "2026-11-05 10-Q",
     "name": "Cloudflare",
-    "cyber": true,
-    "pv": 140.67,
-    "score": null
+    "cyber": true
   },
   {
     "t": "OUST",
     "group": 1,
-    "why": "等出貨成長轉成正現金流。",
     "price": 28.91,
     "filing": "2026-11-03 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
+    "cyber": false
   },
   {
     "t": "QBTS",
     "group": 1,
-    "why": "遠期商業化假設對營收倍數高度敏感。",
     "price": 9.18,
     "filing": "2026-11-16 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
+    "cyber": false
   },
   {
     "t": "RBRK",
     "group": 1,
-    "why": "訂閱成長快，等待轉盈與稀釋改善。",
     "price": 142.82,
     "filing": "2026-12-02 10-Q",
     "name": "Rubrik",
-    "cyber": true,
-    "pv": 84.46,
-    "score": null
+    "cyber": true
   },
   {
     "t": "S",
     "group": 1,
-    "why": "股權薪酬高，轉盈路徑仍待驗證。",
     "price": 34.57,
     "filing": "2026-12-04 10-Q",
     "name": "SentinelOne",
-    "cyber": true,
-    "pv": 19.72,
-    "score": null
+    "cyber": true
   },
   {
     "t": "SG",
     "group": 1,
-    "why": "同店銷售與現金消耗尚需改善。",
     "price": 12.28,
     "filing": "2026-11-06 10-Q",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
-  },
-  {
-    "t": "SPCX",
-    "group": 1,
-    "why": "高資本需求，需驗證每股現金流。",
-    "price": 155.15,
-    "filing": "2026-10-22 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
+    "cyber": false
   },
   {
     "t": "UAMY",
     "group": 1,
-    "why": "產量與完全稀釋股數的不確定性高。",
     "price": 2.74,
     "filing": "2026-11-17 8-K",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": null
+    "cyber": false
   },
   {
     "t": "ZS",
     "group": 1,
-    "why": "換股交易未完成，須跟 CRWD 一起看。",
     "price": 289.42,
     "filing": "2026-12-02 10-Q",
     "name": "Zscaler",
-    "cyber": true,
-    "pv": 210.22,
-    "score": null
+    "cyber": true
   },
   {
-    "t": "GOOGL",
+    "t": "LAES",
     "group": 2,
-    "why": "等搜尋變現與 AI 資本支出能同時改善現金流。",
-    "price": 292.91,
-    "filing": "2026-10-29 10-Q",
+    "price": 2.36,
+    "filing": "2026-12-18 6-K",
     "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -12.876593903923673
-  },
-  {
-    "t": "APP",
-    "group": 2,
-    "why": "追蹤廣告投資回報與平台政策變動。",
-    "price": 505.65,
-    "filing": "2026-11-04 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -14.236023197902679
-  },
-  {
-    "t": "AMZN",
-    "group": 2,
-    "why": "觀察雲端獲利能否追上資料中心支出。",
-    "price": 274.21,
-    "filing": "2026-10-30 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -14.711306562339221
-  },
-  {
-    "t": "QLYS",
-    "group": 2,
-    "why": "利潤率高，等估值回落或每戶加購加速。",
-    "price": 237.87,
-    "filing": "2026-11-09 10-Q",
-    "name": "Qualys",
-    "cyber": true,
-    "pv": 190.95,
-    "score": -21.031590137247
-  },
-  {
-    "t": "FSLR",
-    "group": 2,
-    "why": "追蹤訂單履約、稅抵收現與政策風險。",
-    "price": 149.78,
-    "filing": "2026-10-29 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -22.646613847854344
-  },
-  {
-    "t": "DIS",
-    "group": 2,
-    "why": "看串流利潤是否能抵銷傳統電視壓力。",
-    "price": 136.27,
-    "filing": "2026-11-17 10-K",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -24.67368908350887
-  },
-  {
-    "t": "MU",
-    "group": 2,
-    "why": "新季報待重估，不用記憶體高峰獲利推算長期價值。",
-    "price": 760.19,
-    "filing": "2026-12-18 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -25.241360166819696
-  },
-  {
-    "t": "FTNT",
-    "group": 2,
-    "why": "成長與獲利兼具，等設備換機轉為服務續約，避免追價。",
-    "price": 202.14,
-    "filing": "2026-10-30 10-Q",
-    "name": "Fortinet",
-    "cyber": true,
-    "pv": 151.94,
-    "score": -26.616797446084604
-  },
-  {
-    "t": "SNDK",
-    "group": 2,
-    "why": "以拆股後口徑重看 NAND 中週期利潤。",
-    "price": 87.46,
-    "filing": "2026-10-30 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -27.37283414625674
-  },
-  {
-    "t": "SNPS",
-    "group": 2,
-    "why": "12 月新年報待重估，確認併購整合與負債。",
-    "price": 425.73,
-    "filing": "2026-12-17 10-K",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -27.555051000928458
-  },
-  {
-    "t": "ENPH",
-    "group": 2,
-    "why": "住宅太陽能復甦與製造抵免仍有變數。",
-    "price": 21.76,
-    "filing": "2026-10-27 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -28.112323512791534
-  },
-  {
-    "t": "AMD",
-    "group": 2,
-    "why": "舊模型需要更強的資料中心獲利才能支撐股價。",
-    "price": 481.1,
-    "filing": "2026-11-04 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -36.91950397116258
-  },
-  {
-    "t": "TENB",
-    "group": 2,
-    "why": "看曝險管理擴購能否提高營業利益率。",
-    "price": 56.62,
-    "filing": "2026-11-03 10-Q",
-    "name": "Tenable",
-    "cyber": true,
-    "pv": 42.78,
-    "score": -40.443184807271145
-  },
-  {
-    "t": "RPD",
-    "group": 2,
-    "why": "客戶增加但每戶收入下降，先等續約止跌。",
-    "price": 21.83,
-    "filing": "2026-11-04 10-Q",
-    "name": "Rapid7",
-    "cyber": true,
-    "pv": 19.09,
-    "score": -48.26477448977742
-  },
-  {
-    "t": "ATEN",
-    "group": 2,
-    "why": "只有產業初篩，未建個股估值。",
-    "price": 46.05,
-    "filing": "2026-11-06 10-Q",
-    "name": "A10 Networks",
-    "cyber": false,
-    "pv": null,
-    "score": -51.611968815511894
-  },
-  {
-    "t": "ARM",
-    "group": 2,
-    "why": "12 月有新申報，重新核對授權與權利金收入。",
-    "price": 184.79,
-    "filing": "2026-12-23 6-K",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -54.14826501405688
-  },
-  {
-    "t": "PLTR",
-    "group": 2,
-    "why": "高倍數要求長期維持高速成長。",
-    "price": 208.16,
-    "filing": "2026-11-03 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -57.17877922972118
-  },
-  {
-    "t": "INTC",
-    "group": 2,
-    "why": "舊估值落後申報，觀察晶圓代工虧損與設備支出。",
-    "price": 57.07,
-    "filing": "2026-10-30 10-Q",
-    "name": "",
-    "cyber": false,
-    "pv": null,
-    "score": -60.17655424326975
-  },
-  {
-    "t": "PANW",
-    "group": 2,
-    "why": "獲利含稅務利益，需先拆解併購成長。",
-    "price": 500.95,
-    "filing": "2026-11-19 10-Q",
-    "name": "Palo Alto Networks",
-    "cyber": true,
-    "pv": 183.97,
-    "score": -75.24970059349394
+    "cyber": false
   }
 ]

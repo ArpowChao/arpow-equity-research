@@ -2,11 +2,11 @@
 import Forward from './Forward.astro';
 import History from './History.astro';
 import data from '../data/trend.json';
-import rank from '../data/all-priority.json';
+
 interface Props {ticker:string;mini?:boolean}
 const {ticker,mini=false}=Astro.props;
 type Row={start:string;end:string;rev:number;op:number;gp:number|null;ni:number|null;src:string[];calc:Record<string,number[]>;tags:Record<string,string>};
-const stock=data[ticker as keyof typeof data];const rows=stock.rows as Row[];const year=stock.annual;const info=rank.find(x=>x.t===ticker)!;
+const stock=data[ticker as keyof typeof data];const rows=stock.rows as Row[];const year=stock.annual;
 const last=rows.at(-1)!;const days=(x:string,y:string)=>(Date.parse(x)-Date.parse(y))/86400000;
 const prior=(r:Row)=>rows.find(o=>Math.abs(days(r.end,o.end)-365)<15);
 const old=prior(last)!;const margin=(x:Row)=>100*x.op/x.rev;const growth=(x:Row,y:Row)=>100*(x.rev/y.rev-1);const delta=margin(last)-margin(old);const yoy=growth(last,old);
@@ -42,7 +42,7 @@ return <figure><figcaption>{name}<small>{unit}</small></figcaption><svg viewBox=
 </details>
 <h3>③ 文字　{title}</h3>
 <div>{last.op<0?'本期營業仍虧損。':''}每 100 美元營收對應的營業損益，由 {fmt(margin(old))} 美元變成 {fmt(margin(last))} 美元。{delta>0?'再查改善是否來自持續的毛利或費用效率。':'先查成本、費用和一次性損失，再判斷是否持續。'}</div>
-<div class="watch"><b>下一步：</b>{info.why}</div>
+
 <small>截至 2026-12-24 的 SEC 標準欄位，未調整併購、減損或季節性。此處為營運比較，不是估值更新。</small>
 {mini&&<a class="more" href={`${base}/trends/${ticker.toLowerCase()}/`}>查看完整圖表與估值試算 →</a>}
 </div>
