@@ -10,15 +10,14 @@ import cbrs from "../data/cbrs-2026-11-30.json";
 import FilingEvidence from "../components/FilingEvidence.astro";
 import BaseWork from "../components/BaseWork.astro";
 import { activeModel, money, naturalProse, gapLabel, gapFormula, snapshotGap } from '../data/learning';
-import { pinnedTickers, resolveReportViewModel } from '../lib/report-resolver';
+import { resolveReportViewModel } from '../lib/report-resolver';
 import AnalysisSteps from '../components/AnalysisSteps.astro';
 import { methods } from '../data/methods';
 
-const priority = (t: string) => {
-  const idx = pinnedTickers.indexOf(t);
-  return idx >= 0 ? idx : pinnedTickers.length;
-};
-const sorted = [...reports].sort((a, b) => priority(a.ticker) - priority(b.ticker) || b.asOf.localeCompare(a.asOf));
+import ranking from '../data/all-priority.json';
+const labels=['比較適合買','待觀察','不適合買'];
+const colors=['#096749','#855100','#a12c26'];
+const sizes=labels.map((_,i)=>ranking.filter(x=>x.group===i).length);
 const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 ---
 <Base title="Arpow 個股研究簿">
@@ -27,7 +26,7 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
       <div class="eyebrow">證據 → 試算 → 買方判斷</div>
       <h1>把每一次分析，<br><span>變成可追溯的研究資產。</span></h1>
       <p>從 SEC 原始財報出發，結合故事線 Setup、分部加減帳、現價逆推定價與含 4 年 FCF 雙殺壓測，所有算式與假設完全公開。</p>
-      <p><a class="link" href={`${base}learn/`}>新手從這裡開始：用一份財報練習 ↗</a>　<a class="link" href="#stock-cards">直接看首頁卡片 ↓</a>　<a class="link" href={`${base}methodology/buyside-v2-playbook`}>v2 買方五模組標準 ↗</a></p>
+      <p><a class="link" href={`${base}learn/`}>新手從這裡開始：用一份財報練習 ↗</a>　<a class="link" href="#stock-cards">全站分類與個股卡片 ↓</a>　<a class="link" href={`${base}methodology/buyside-v2-playbook`}>v2 買方五模組標準 ↗</a></p>
     </div>
     <aside class="hero-ledger card" aria-label="研究流程">
       <div class="ledger-row"><span>01</span><b>故事線與證據</b><small>Setup 擁擠度／SEC／IR</small></div>
@@ -37,9 +36,18 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
   </section>
 
   <section class="shell section" id="stock-cards">
-    <div class="section-head"><div><div class="eyebrow">不必先點進個股頁</div><h2>個股卡片｜先看數字，再看怎麼算</h2></div><p>每張卡直接列基準計算。行情以實際成交時間為準；估值按標示版本固定。{gapLabel}＝{gapFormula}。綠色表示基準高於快照股價，紅色表示低於；符號：× 乘、÷ 除、＋ 加、− 減、＝ 等於、≈ 約等於；$ 表示美元。</p></div>
+    <h2>全站投資分類｜{ranking.length} 家公司</h2>
+    <p>2026 年 12 月 24 日美股收盤，美元。按既有研究的獲利品質、估值風險與資料完整度排序，組內優先研究的排前面。綠色表示相對優先，不是已到買點。舊估值未全面重算，分類不隨即時報價變動。</p>
+    <div class="picker" role="group" aria-label="篩選個股"><button aria-pressed="true" data-pick="all">全部 {ranking.length}</button>{labels.map((l,i)=><button style={`--tone:${colors[i]}`} data-pick={i} aria-pressed="false">{l} {sizes[i]}</button>)}</div>
+    <p><a class="link" href={`${base}data/priority-20261224.csv`}>下載全站分類與收盤來源</a>　<a class="link" href={`${base}comparisons/cyber10-20261225/`}>資安十股最新比較</a></p>
+    <details><summary>怎麼看分類與舊估值？</summary><p>上方分類帶列出同日收盤與篩選理由。下方各卡保留原研究日期的試算；若有新申報先待查，不將舊模型直接當成今日合理價。申報日期來自 SEC 索引，6-K 不一定是財報。{gapLabel}＝{gapFormula}，綠色正值、紅色負值。× 乘、÷ 除、≈ 約等於。併購排除名單不列為候選。</p></details>
+    <nav class="quick" aria-label="跳至公司">{ranking.map(x=><a data-tier={x.group} href={`#rank-${x.t}`} style={`color:${colors[x.group]}`}>{x.t}</a>)}</nav>
     <div class="reports grid" data-live-grid data-endpoint={`${base}data/live-quotes.json`}>
-      {sorted.map((r) => {
+      {ranking.map((x,j)=><>
+      {(j===0 || ranking[j-1]?.group!==x.group) && <h2 class="group-title" data-tier={x.group} style={`color:${colors[x.group]}`}>{labels[x.group]} · {sizes[x.group]} 家</h2>}
+      <div class="ranked" data-tier={x.group} data-company={x.t} id={`rank-${x.t}`} style={`--tone:${colors[x.group]}`}>
+      <div class="reason"><b>{j+1} · {labels[x.group]} ｜ {x.t}</b><b>12/24　${x.price.toFixed(2)}</b><span>{x.why}</span><small>申報索引 {x.filing}</small>{x.cyber && <a href={`${base}comparisons/cyber10-20261225/#${x.t}`}>12/25 資安比較 ↗</a>}</div>
+      {reports.filter(r=>r.ticker===x.t).map((r) => {
         const vm = resolveReportViewModel(r);
         const comparison = snapshotGap(vm.activeModel?.cases[1]?.value ?? r.snapshot.baseFairValue, vm.activeModel?.price ?? r.snapshot.price);
         return <a class="report card" id={`card-${r.ticker.toLowerCase()}`} href={`${base}research/${r.ticker.toLowerCase()}/`} data-live-card data-min-observed-at={(r.priceMeta as {observedAtUtc?:string}|undefined)?.observedAtUtc} data-ticker={r.ticker} data-pre-split={vm.preSplit ? "true" : undefined} data-older-model={vm.historic ? "true" : undefined}>
@@ -68,28 +76,28 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
           <span class="open">{vm.activeModel ? "開啟三情境、計算步驟與原研究 →" : vm.olderModel ? "有較新申報，估值仍為舊快照 →" : "開啟完整研究 →"}</span>
         </a>
       })}
-      <a class="report card" id="card-net" href={`${base}research/net/`}>
+      {x.t==="NET" &&       <a class="report card" id="card-net" href={`${base}research/net/`}>
         <div class="report-top"><span class="ticker mono">NET</span><span class="pill">12 月 15 日三年研究</span></div>
         <h3>Cloudflare｜網路資安與邊緣運算</h3>
         <p>快照 {money(net.price)}；2029 年基準 EPS ${net.cases['基準'][2]!.eps.toFixed(2)}；年底 {money(net.cases['基準'][2]!.value!)}、折現 {money(net.cases['基準'][2]!.pv!)}。</p>
         <p>基準算式：（76.5 億營收 × 23.5% 營益率 × 78% 稅後比例 ÷ 4.06 億股）× 55 倍 ÷ 1.13³ ≈ $131.65。</p>
         <span class="open">看大單認列、資本支出、現金流與三年算式 →</span>
-      </a>
-      <a class="report card" id="card-sg" href={`${base}research/sg/`}>
+      </a>}
+      {x.t==="SG" &&       <a class="report card" id="card-sg" href={`${base}research/sg/`}>
         <div class="report-top"><span class="ticker mono">SG</span><span class="pill">11 月 30 日三年模型</span></div>
         <h3>Sweetgreen｜健康快餐</h3>
         <p>比較價 {money(sg.price)}（{sg.priceDate} 正規盤）；2029 基準 EPS ${sg.cases['基準'][2]!.eps.toFixed(2)}，年底價 {money(sg.cases['基準'][2]!.yearEnd)}、折現 {money(sg.cases['基準'][2]!.pv)}。</p>
         <p>基準折現算式：（850 × 1.05 ＋ 45 ＋ 45）÷ 128 ÷ 1.15³ ≈ $5.05。</p>
         <span class="open">查看同店銷售、現金消耗與三年估值 →</span>
-      </a>
-      <a class="report card" id="card-enph" href={`${base}research/enph/`}>
+      </a>}
+      {x.t==="ENPH" &&       <a class="report card" id="card-enph" href={`${base}research/enph/`}>
          <div class="report-top"><span class="ticker mono">ENPH</span><span class="pill">11 月 30 日三年模型</span></div>
          <h3>Enphase｜住宅太陽能與儲能</h3>
          <p>歷史比較價 {money(enph.price)}（{enph.priceDate} 正規盤）；2029 基準 EPS ${enph.cases['基準'][2]!.eps.toFixed(2)}，年底價 {money(enph.cases['基準'][2]!.value!)}，折現 {money(enph.cases['基準'][2]!.pv!)}。</p>
          <p>基準折現算式：$1.087 × 20 倍 ÷ 1.13³ ≈ $15.07。</p>
          <span class="open">查看逐年 EPS、P/E、製造抵免與來源 →</span>
-      </a>
-      {(() => {
+      </a>}
+      {x.t==="ZS" && (() => {
         const zs = activeModel('ZS')!;
         return <a class="report card" data-active-model="ZS" data-zs-live-card data-ticker="ZS" href={`${base}research/zs/`}>
           <div class="report-top"><span class="ticker mono">ZS</span><span class="pill">{zs.label} · {zs.date}</span></div>
@@ -104,7 +112,15 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
           <BaseWork ticker="ZS" /><span class="open">開啟三情境、輸入來源與風險 →</span>
         </a>;
       })()}
+      {!reports.some(r=>r.ticker===x.t) && !['NET','SG','ENPH','ZS'].includes(x.t) && <a class="report card" href={x.cyber?`${base}comparisons/cyber10-20261225/#${x.t}`:`${base}sectors/cybersecurity-2026-11-01/#aten`}><div class="ticker mono">{x.t}</div><h3>{x.name}</h3><p>{x.pv!==null?`12/25 資安比較｜基準現值 ${money(x.pv)}。以 12/24 正規盤收盤為比較價。`:'產業初篩，尚無三情境估值。'}</p><span class="open">開啟研究 →</span></a>}
+      </div></>)}
     </div>
+    <script>
+      document.querySelectorAll<HTMLButtonElement>('[data-pick]').forEach(btn=>btn.addEventListener('click',()=>{
+        document.querySelectorAll('[data-pick]').forEach(el=>el.setAttribute('aria-pressed',String(el===btn)));
+        document.querySelectorAll<HTMLElement>('[data-tier]').forEach(el=>el.hidden=btn.dataset.pick!=='all' && el.dataset.tier!==btn.dataset.pick);
+      }));
+    </script>
   </section>
   <section class="shell section" aria-label="進階閱讀">
     <p style="background:#edf4ff;border-left:4px solid #2762be;padding:14px 20px;line-height:1.65"><strong>基本面新證據已核對：</strong>全站個股的最新 SEC 申報與標準化財務欄位，請看 <a href={`${base}fundamentals/`}>全站基本面核對 ↗</a>。原研究估值仍屬各自標示日期的快照，未因新行情自動重算。</p>
@@ -178,6 +194,8 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
     </div>
   </section>
   <style>
+    [data-tier][hidden]{display:none!important}.picker,.quick{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.picker button,.quick a{font:600 15px system-ui;border:1px solid currentColor;background:white;color:var(--tone,#17324e);border-radius:7px;padding:9px 13px;cursor:pointer;text-decoration:none}.picker button[aria-pressed=true]{background:var(--tone,#17324e);color:white}.quick a{font-size:14px;padding:5px 9px}.group-title{grid-column:1/-1;margin:22px 0 0}.ranked{min-width:0;display:flex;flex-direction:column;scroll-margin-top:100px}.ranked:target{outline:3px solid var(--tone)}.ranked .report{display:block;flex:1;border-radius:0 0 14px 14px}.reason{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:15px 20px;color:var(--tone);border-top:4px solid currentColor;background:color-mix(in srgb,var(--tone) 7%,white);border-radius:14px 14px 0 0}.reason span{width:100%;color:#1f3546}.reason a,.reason small{font-size:13px;color:#355572}
+
     .hero{padding-top:78px;padding-bottom:58px;display:grid;grid-template-columns:1.35fr .65fr;align-items:end;gap:70px}.hero h1 span{color:var(--blue)}.hero p{max-width:650px;font-size:19px;color:var(--muted)}.hero-ledger{padding:12px 20px}.ledger-row{display:grid;grid-template-columns:34px 1fr;gap:2px 10px;padding:17px 0;border-bottom:1px solid var(--line)}.ledger-row:last-child{border:0}.ledger-row span{grid-row:1/3;color:var(--blue);font:600 12px 'IBM Plex Mono'}.ledger-row small{color:var(--muted)}.reports{grid-template-columns:repeat(2,1fr)}.report{padding:24px;text-decoration:none;transition:.2s transform,.2s box-shadow}.report:hover{transform:translateY(-3px);box-shadow:0 20px 45px rgba(20,32,43,.11)}.report-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.top-pills{display:flex;gap:6px;flex-wrap:wrap;justify-content:end}.v2-pill{background:#0b6949;color:#fff}.ticker{font-size:27px;font-weight:600}.report h3{font-size:23px;margin:18px 0 8px}.report p{color:var(--muted);min-height:76px}.report-numbers{display:grid;grid-template-columns:repeat(3,1fr);padding:17px 0;margin:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.report-numbers div+div{border-left:1px solid var(--line);padding-left:16px}.report-numbers small{display:block;color:var(--muted);font-size:11px}.report-numbers strong{display:block;font:600 18px 'IBM Plex Mono';margin-top:5px}.report-numbers em{display:block;margin-top:3px;color:var(--muted);font:500 10px 'IBM Plex Mono';font-style:normal}.report .card-gap{min-height:0;margin:8px 0;color:#254e88}.card-cases{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.87rem}.card-cases b{white-space:nowrap}.report{min-width:0}.report-numbers .live-cell strong{color:var(--blue)}[data-card-status]{margin-left:4px;padding:2px 5px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font:600 9px 'IBM Plex Mono'}.report[data-live-state='error'] .live-cell strong{color:var(--muted)}.open{color:var(--blue);font-weight:600;font-size:14px}.method-wrap{background:#101b2a;color:#edf4ff;margin-top:30px}.method-wrap .section-head p{color:#9fb0c5}.methods{grid-template-columns:repeat(2,1fr)}.method{display:grid;grid-template-columns:42px 1fr 20px;gap:14px;text-decoration:none;border-top:1px solid #2a3a4d;padding:24px 4px}.method>span,.method>b{color:#6ea2ff}.method h3{margin:0 0 6px}.method p{margin:0;color:#9fb0c5}@media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px;padding-top:48px}.reports,.methods{grid-template-columns:1fr}.report p{min-height:auto}}@media(max-width:480px){.report-numbers{grid-template-columns:1fr}.report-numbers div+div{border-left:0;border-top:1px solid var(--line);padding:10px 0 0;margin-top:10px}}
   </style>
 </Base>

@@ -56,7 +56,13 @@ print(f"verified {len(paths)} routes, {len(selection['rows'])} model summaries a
 
 for t in [r["ticker"] for r in reports]+["ZS"]:
     assert f'data-base-work="{t}"' in html[""], t
-assert html[""].index('data-ticker="IONQ"') < html[""].index('data-ticker="AMD"')
+# Global tiers supersede the old pinned ticker order. Verify coverage and exact order.
+priority = json.loads((root / 'src/data/all-priority.json').read_text())
+expected = {p.name.upper() for p in (root/'dist/research').iterdir() if p.is_dir()}
+expected.update(c['ticker'] for c in json.loads((root/'src/data/cybersecurity-2026-11-01.json').read_text())['companies'])
+order = re.findall(r'data-company="([A-Z]+)"', html[''])
+assert order == [r['t'] for r in priority] and len(order) == len(expected) and set(order) == expected
+assert [r['group'] for r in priority] == sorted(r['group'] for r in priority) and {r['group'] for r in priority} == {0,1,2}
 
 filings = data("fundamentals.generated")["items"]
 for i in filings:
