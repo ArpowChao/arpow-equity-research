@@ -1,0 +1,47 @@
+---
+import data from '../data/trend.json';
+import rank from '../data/all-priority.json';
+interface Props {ticker:string;mini?:boolean}
+const {ticker,mini=false}=Astro.props;
+type Row={start:string;end:string;rev:number;op:number;gp:number|null;ni:number|null;src:string[];calc:Record<string,number[]>;tags:Record<string,string>};
+const stock=data[ticker as keyof typeof data];const rows=stock.rows as Row[];const year=stock.annual;const info=rank.find(x=>x.t===ticker)!;
+const last=rows.at(-1)!;const days=(x:string,y:string)=>(Date.parse(x)-Date.parse(y))/86400000;
+const prior=(r:Row)=>rows.find(o=>Math.abs(days(r.end,o.end)-365)<15);
+const old=prior(last)!;const margin=(x:Row)=>100*x.op/x.rev;const growth=(x:Row,y:Row)=>100*(x.rev/y.rev-1);const delta=margin(last)-margin(old);const yoy=growth(last,old);
+const fmt=(n:number|null,k=2)=>n===null?'—':n.toLocaleString('en-US',{maximumFractionDigits:k,minimumFractionDigits:k});const sign=(n:number)=>(n>0?'+':'')+fmt(n);const tone=(n:number)=>n>0?'up':n<0?'down':'';
+const charts=[{name:'Revenue（營收）',unit:'百萬美元',values:rows.map(r=>r.rev),change:sign(yoy)+'%',diff:yoy},{name:'Operating Margin（營業利益率）',unit:'%',values:rows.map(margin),change:sign(delta)+' 個百分點',diff:delta}];
+const title=yoy>0?(delta>0?'營收成長，營業利益率也提高':'營收成長，但營業利益率未跟上'):(delta>0?'營收未成長，營業利益率改善':'營收與營業利益率都未改善');
+const fields:Record<string,string>={rev:'營收',gp:'毛利',op:'營業利益',ni:'淨利'};
+
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');const digits=last.rev<100?6:3;
+---
+<div class:list={['trends',{mini}]} data-trend={ticker}>
+<header><b>{ticker} · {year?'年度':'單季'}實績</b><small>截至 {last.end} ｜ 美元</small></header>
+<h3>① 圖　營收與獲利有沒有同步？</h3>
+<div class="charts">{charts.map(({name,values,unit,diff,change},k)=>{
+const hi=Math.max(0,...values),lo=Math.min(0,...values);const y=(v:number)=>30+101*(hi-v)/(hi-lo||1);const xs=rows.map(r=>34+302*days(r.end,rows[0]!.end)/days(last.end,rows[0]!.end));
+return <figure><figcaption>{name}<small>{unit}</small></figcaption><svg viewBox="0 0 370 167" role="img" aria-label={`${ticker} ${name} ${values.map(x=>fmt(x)).join('，')}`}>
+<line x1="4" x2="364" y1={y(0)} y2={y(0)} stroke="#a9b9cb"/>
+{values.map((v,j)=>{const a=xs[j]!;const b=y(v);const prev=rows[j-1];const connected=prev&&days(rows[j]!.start,prev.end)===1;const label=j===0||j===values.length-1||j===rows.indexOf(old);const c=k?(v<0?'#ad382d':'#006f61'):(j===values.length-1?'#1457ab':'#92b8e4');return <g><title>{rows[j]!.end} · {fmt(v)} {unit}</title>{k===0?<rect x={a-13} y={b} width="26" height={y(0)-b} rx="3" fill={c}/>:<>{connected&&<line x1={xs[j-1]} y1={y(values[j-1]!)} x2={a} y2={b} stroke="#52768a" stroke-width="2.5"/>}<circle cx={a} cy={b} r="5" fill={c}/></>}{label&&<><text x={a} y={b-10}>{fmt(v,k?1:Math.abs(v)<100?2:0)}{k?'%':''}</text><text x={a} y="154">{year?rows[j]!.end.slice(0,4):rows[j]!.end.slice(2,7).replace('-','/')}</text></>}</g>})}</svg><div>較去年同期 <b class={tone(diff)}>{change}</b></div></figure>})}</div>
+{(year||rows.length<8)&&<small>{year?'僅有完整年度序列，未將半年或初值充當單季。':'可用季度不連續，空缺不補零，折線不跨缺季。'}</small>}
+<h3>② 表　先核對數字，再代入公式</h3>
+<table><thead><tr><th>百萬美元</th><th>{old.end.slice(0,7)}</th><th>{last.end.slice(0,7)}</th></tr></thead><tbody>
+{[['Revenue（營收）',old.rev,last.rev],['Operating Income（營業利益）',old.op,last.op],['Operating Margin（營益率）',margin(old),margin(last)]].map(([l,a,b],j)=><tr><th>{l}</th><td>{fmt(Number(a))}{j===2?'%':''}</td><td>{fmt(Number(b))}{j===2?'%':''}</td></tr>)}
+</tbody></table>
+<div class="work"><b>YoY（營收年增率）</b><br/>（{fmt(last.rev,digits)} ÷ {fmt(old.rev,digits)} − 1）× 100% ≈ {sign(yoy)}%<br/><b>營益率＝營業利益 ÷ 營收</b><br/>{fmt(last.op,digits)} ÷ {fmt(last.rev,digits)} × 100% ≈ {fmt(margin(last))}%<br/>營益率變化：{fmt(margin(last),4)}% − ({fmt(margin(old),4)}%) ≈ {sign(delta)} 個百分點</div>
+<details><summary>展開 {rows.length} 期原始數字、逐期算式與 SEC 來源</summary>
+<small>金額為百萬美元。負值用括號代入；年度減前九月推算第四季，以＊列出。顯示四捨五入，計算使用原始精度。年增依去年同期末日相差 365 ± 14 天配對，財年週數可能不同。</small>
+{[...rows].reverse().map(r=>{const o=prior(r);return <div class="step"><b>{r.start} 至 {r.end}</b>　{r.src.map((u,id)=><a href={u} target="_blank" rel="noopener">申報 {id+1} ↗　</a>)}<br/>
+{Object.entries(r.calc).map(([key,v])=><div>＊{fields[key]}：{fmt(v[0]!,digits)} − ({fmt(v[1]!,digits)}) ≈ {fmt(v[0]!-v[1]!,digits)}</div>)}
+營益率：({fmt(r.op,digits)}) ÷ {fmt(r.rev,digits)} × 100% ≈ {fmt(margin(r))}%<br/>
+毛利率：{r.gp===null?'未列標準毛利欄位':`(${fmt(r.gp,digits)}) ÷ ${fmt(r.rev,digits)} × 100% ≈ ${fmt(r.gp/r.rev*100)}%`}<br/>淨利：{fmt(r.ni,digits)}　營收年增：{o?`${sign(growth(r,o))}%`:'未配對'}<br/><small>營收欄位：{r.tags.rev}</small></div>})}
+</details>
+<h3>③ 文字　{title}</h3>
+<div>{last.op<0?'本期營業仍虧損。':''}每 100 美元營收對應的營業損益，由 {fmt(margin(old))} 美元變成 {fmt(margin(last))} 美元。{delta>0?'再查改善是否來自持續的毛利或費用效率。':'先查成本、費用和一次性損失，再判斷是否持續。'}</div>
+<div class="watch"><b>下一步：</b>{info.why}</div>
+<small>截至 2026-12-24 的 SEC 標準欄位，未調整併購、減損或季節性。此處為營運比較，不是估值更新。</small>
+{mini&&<a class="more" href={`${base}/trends/${ticker.toLowerCase()}/`}>查看完整圖表與估值試算 →</a>}
+</div>
+<style>
+.trends{background:white;padding:24px;border:1px solid #d7e2eb;border-radius:15px;color:#1a3048;min-width:0;font:16px/1.65 system-ui;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.trends header,.trends figcaption{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:5px}.trends header b{font-size:21px}.trends h3{font:700 19px/1.4 system-ui;margin:22px 0 12px}.trends small{font-size:13px;color:#50627a}.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.trends figure{background:#f4f8fc;padding:12px;margin:0;border-radius:10px;min-width:0}.trends figcaption{font-size:14px;font-weight:650}.trends svg{display:block;width:100%;height:auto}.trends text{text-anchor:middle;font:12px system-ui;fill:#233952}.trends table{width:100%;border-collapse:collapse;font-size:15px}.trends th,.trends td{padding:8px 4px;border-bottom:1px solid #d8e4ed;text-align:right}.trends th:first-child{text-align:left;font-weight:500}.trends thead{background:#edf3fa}.up{color:#007458}.down{color:#b22b20}.work,.watch{background:#f1f6fb;padding:13px;margin:12px 0;font-size:15px}.step{padding:12px 0;border-top:1px solid #ddd}.trends a,.trends summary{cursor:pointer;color:#134f9e}.more{display:block;font-weight:bold;margin-top:14px}.mini{border-radius:0;padding:17px}.mini .charts{grid-template-columns:1fr}.mini th,.mini td{font-size:14px}.mini figure{padding:9px}.mini svg{max-height:186px}.trends details{font-size:14px}.trends summary{font-weight:600}@media(max-width:760px){.charts{grid-template-columns:1fr}.trends{padding:12px}.trends th,.trends td{font-size:13px;padding:6px 2px}.trends th:first-child{max-width:120px}.trends h3{font-size:17px}.trends text{font-size:13px}}
+</style>

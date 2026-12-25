@@ -1,4 +1,6 @@
 ---
+import Trend from '../../components/Trend.astro';
+import Reverse from '../../components/Reverse.astro';
 import Base from '../../layouts/Base.astro';
 import AnalysisSteps from '../../components/AnalysisSteps.astro';
 import ModelSummary from '../../components/ModelSummary.astro';
@@ -8,6 +10,7 @@ const zs=selection.rows.find(m=>m.ticker==='ZS')!;
 const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 ---
 <Base title="ZS｜Zscaler 條件式研究">
+<div class="shell" style="padding-top:24px"><Trend ticker={'ZS'} /><Reverse ticker={'ZS'} /><p class="muted">以下保留原研究，數字與假設以當時的日期為準。</p></div>
  <div class="shell section zs-shell">
   <div class="zs-hero">
     <div>

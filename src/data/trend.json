@@ -1,0 +1,6711 @@
+{
+ "MSFT": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/msft-20251231.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 69632.0,
+    "op": 31653.0,
+    "gp": 47833.0,
+    "ni": 24108.0
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 70066.0,
+    "op": 32000.0,
+    "gp": 48147.0,
+    "ni": 25824.0
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm"
+    ],
+    "calc": {
+     "rev": [
+      281724.0,
+      205283.0
+     ],
+     "op": [
+      128528.0,
+      94205.0
+     ],
+     "gp": [
+      193893.0,
+      141466.0
+     ],
+     "ni": [
+      101832.0,
+      74599.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 76441.0,
+    "op": 34323.0,
+    "gp": 52427.0,
+    "ni": 27233.0
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 77673.0,
+    "op": 37961.0,
+    "gp": 53630.0,
+    "ni": 27747.0
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/msft-20251231.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 81273.0,
+    "op": 38275.0,
+    "gp": 55295.0,
+    "ni": 38458.0
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 82886.0,
+    "op": 38398.0,
+    "gp": 56058.0,
+    "ni": 31778.0
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm"
+    ],
+    "calc": {
+     "rev": [
+      331839.0,
+      241832.0
+     ],
+     "op": [
+      155237.0,
+      114634.0
+     ],
+     "gp": [
+      225465.0,
+      164983.0
+     ],
+     "ni": [
+      133749.0,
+      97983.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 90007.0,
+    "op": 40603.0,
+    "gp": 60482.0,
+    "ni": 35766.0
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 92279.0,
+    "op": 45915.0,
+    "gp": 62559.0,
+    "ni": 36629.0
+   }
+  ],
+  "cik": 789019,
+  "name": "MICROSOFT CORP"
+ },
+ "FTNT": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203925000039/ftnt-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      5955.8,
+      4295.7
+     ],
+     "op": [
+      1803.4,
+      1229.3
+     ],
+     "gp": [
+      4798.2,
+      3452.6
+     ],
+     "ni": [
+      1745.2,
+      1219.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1660.1,
+    "op": 574.1,
+    "gp": 1345.6,
+    "ni": 526.2
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000013/ftnt-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1539.7,
+    "op": 453.8,
+    "gp": 1246.6,
+    "ni": 433.4
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000021/ftnt-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1630.0,
+    "op": 458.0,
+    "gp": 1315.1,
+    "ni": 440.1
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1724.9,
+    "op": 547.3,
+    "gp": 1393.2,
+    "ni": 473.9
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      6799.6,
+      4894.6
+     ],
+     "op": [
+      2084.7,
+      1459.1
+     ],
+     "gp": [
+      5470.7,
+      3954.9
+     ],
+     "ni": [
+      1853.4,
+      1347.4
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1905.0,
+    "op": 625.6,
+    "gp": 1515.8,
+    "ni": 506.0
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000013/ftnt-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1849.6,
+    "op": 580.0,
+    "gp": 1485.1,
+    "ni": 534.5
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000021/ftnt-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2047.9,
+    "op": 689.3,
+    "gp": 1643.2,
+    "ni": 606.3
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2078.4,
+    "op": 704.3,
+    "gp": 1640.9,
+    "ni": 635.5
+   }
+  ],
+  "cik": 1262039,
+  "name": "FORTINET, INC."
+ },
+ "QLYS": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000008/qlys-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784325000038/qlys-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      607.571,
+      448.38
+     ],
+     "op": [
+      187.196,
+      137.783
+     ],
+     "gp": [
+      496.089,
+      365.935
+     ],
+     "ni": [
+      173.68,
+      129.715
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 159.191,
+    "op": 49.413,
+    "gp": 130.154,
+    "ni": 43.965
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000015/qlys-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 159.899,
+    "op": 51.755,
+    "gp": 130.973,
+    "ni": 47.534
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000035/qlys-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 164.062,
+    "op": 51.407,
+    "gp": 135.185,
+    "ni": 47.29
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 169.882,
+    "op": 59.955,
+    "gp": 142.084,
+    "ni": 50.346
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000008/qlys-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      669.125,
+      493.843
+     ],
+     "op": [
+      221.952,
+      163.117
+     ],
+     "gp": [
+      554.357,
+      408.242
+     ],
+     "ni": [
+      198.32,
+      145.17
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 175.282,
+    "op": 58.835,
+    "gp": 146.115,
+    "ni": 53.15
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000015/qlys-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 175.638,
+    "op": 60.885,
+    "gp": 145.648,
+    "ni": 50.643
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000035/qlys-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 182.175,
+    "op": 61.902,
+    "gp": 151.931,
+    "ni": 52.405
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 188.049,
+    "op": 66.29,
+    "gp": 156.687,
+    "ni": 57.174
+   }
+  ],
+  "cik": 1107843,
+  "name": "QUALYS, INC."
+ },
+ "NVDA": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-28",
+    "end": "2025-01-26",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
+    ],
+    "calc": {
+     "rev": [
+      130497.0,
+      91166.0
+     ],
+     "op": [
+      81453.0,
+      57419.0
+     ],
+     "gp": [
+      97858.0,
+      69135.0
+     ],
+     "ni": [
+      72880.0,
+      50789.0
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 39331.0,
+    "op": 24034.0,
+    "gp": 28723.0,
+    "ni": 22091.0
+   },
+   {
+    "start": "2025-01-27",
+    "end": "2025-04-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 44062.0,
+    "op": 21638.0,
+    "gp": 26668.0,
+    "ni": 18775.0
+   },
+   {
+    "start": "2025-04-28",
+    "end": "2025-07-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 46743.0,
+    "op": 28440.0,
+    "gp": 33853.0,
+    "ni": 26422.0
+   },
+   {
+    "start": "2025-07-28",
+    "end": "2025-10-26",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 57006.0,
+    "op": 36010.0,
+    "gp": 41849.0,
+    "ni": 31910.0
+   },
+   {
+    "start": "2025-10-27",
+    "end": "2026-01-25",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    ],
+    "calc": {
+     "rev": [
+      215938.0,
+      147811.0
+     ],
+     "op": [
+      130387.0,
+      86088.0
+     ],
+     "gp": [
+      153463.0,
+      102370.0
+     ],
+     "ni": [
+      120067.0,
+      77107.0
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 68127.0,
+    "op": 44299.0,
+    "gp": 51093.0,
+    "ni": 42960.0
+   },
+   {
+    "start": "2026-01-26",
+    "end": "2026-04-26",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 81615.0,
+    "op": 53536.0,
+    "gp": 61157.0,
+    "ni": 58321.0
+   },
+   {
+    "start": "2026-04-27",
+    "end": "2026-07-26",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 96221.0,
+    "op": 63734.0,
+    "gp": 72142.0,
+    "ni": 59688.0
+   },
+   {
+    "start": "2026-07-27",
+    "end": "2026-10-25",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 115844.0,
+    "op": 77520.0,
+    "gp": 86676.0,
+    "ni": 65287.0
+   }
+  ],
+  "cik": 1045810,
+  "name": "NVIDIA CORP"
+ },
+ "MU": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-11-29",
+    "end": "2025-02-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 8053.0,
+    "op": 1773.0,
+    "gp": 2963.0,
+    "ni": 1583.0
+   },
+   {
+    "start": "2025-02-28",
+    "end": "2025-05-29",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 9301.0,
+    "op": 2169.0,
+    "gp": 3508.0,
+    "ni": 1885.0
+   },
+   {
+    "start": "2025-05-30",
+    "end": "2025-08-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm"
+    ],
+    "calc": {
+     "rev": [
+      37378.0,
+      26063.0
+     ],
+     "op": [
+      9770.0,
+      6116.0
+     ],
+     "gp": [
+      14873.0,
+      9819.0
+     ],
+     "ni": [
+      8539.0,
+      5338.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 11315.0,
+    "op": 3654.0,
+    "gp": 5054.0,
+    "ni": 3201.0
+   },
+   {
+    "start": "2025-08-29",
+    "end": "2025-11-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 13643.0,
+    "op": 6136.0,
+    "gp": 7646.0,
+    "ni": 5240.0
+   },
+   {
+    "start": "2025-11-28",
+    "end": "2026-02-26",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 23860.0,
+    "op": 16135.0,
+    "gp": 17755.0,
+    "ni": 13785.0
+   },
+   {
+    "start": "2026-02-27",
+    "end": "2026-05-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 41456.0,
+    "op": 33318.0,
+    "gp": 35056.0,
+    "ni": 28243.0
+   },
+   {
+    "start": "2026-05-29",
+    "end": "2026-09-03",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm"
+    ],
+    "calc": {
+     "rev": [
+      133188.0,
+      78959.0
+     ],
+     "op": [
+      99340.0,
+      55589.0
+     ],
+     "gp": [
+      107504.0,
+      60457.0
+     ],
+     "ni": [
+      84969.0,
+      47268.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 54229.0,
+    "op": 43751.0,
+    "gp": 47047.0,
+    "ni": 37701.0
+   },
+   {
+    "start": "2026-09-04",
+    "end": "2026-12-03",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 63613.0,
+    "op": 52763.0,
+    "gp": 55165.0,
+    "ni": 47211.0
+   }
+  ],
+  "cik": 723125,
+  "name": "MICRON TECHNOLOGY INC"
+ },
+ "FSLR": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449425000082/fslr-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      4206.289,
+      2692.258
+     ],
+     "op": [
+      1394.42,
+      937.651
+     ],
+     "gp": [
+      1857.864,
+      1290.203
+     ],
+     "ni": [
+      1292.044,
+      898.928
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1514.031,
+    "op": 456.769,
+    "gp": 567.661,
+    "ni": 393.116
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000109/fslr-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 844.568,
+    "op": 221.244,
+    "gp": 344.403,
+    "ni": 209.535
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000170/fslr-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1097.17,
+    "op": 361.607,
+    "gp": 499.85,
+    "ni": 341.868
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000212/fslr-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1594.856,
+    "op": 466.095,
+    "gp": 610.745,
+    "ni": 455.943
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000212/fslr-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      5219.376,
+      3536.594
+     ],
+     "op": [
+      1596.864,
+      1048.946
+     ],
+     "gp": [
+      2120.339,
+      1454.998
+     ],
+     "ni": [
+      1528.229,
+      1007.346
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1682.782,
+    "op": 547.918,
+    "gp": 665.341,
+    "ni": 520.883
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000109/fslr-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1044.24,
+    "op": 345.303,
+    "gp": 486.131,
+    "ni": 346.619
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000170/fslr-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1056.193,
+    "op": 450.386,
+    "gp": 605.004,
+    "ni": 422.569
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000212/fslr-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1230.936,
+    "op": 546.108,
+    "gp": 713.06,
+    "ni": 571.063
+   }
+  ],
+  "cik": 1274494,
+  "name": "First Solar, Inc."
+ },
+ "SNDK": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-09-28",
+    "end": "2024-12-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026004407/sndk-20260102.htm",
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026029401/sndk-20260403.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1876.0,
+    "op": 195.0,
+    "gp": 606.0,
+    "ni": 104.0
+   },
+   {
+    "start": "2024-12-28",
+    "end": "2025-03-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026029401/sndk-20260403.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1695.0,
+    "op": -1881.0,
+    "gp": 382.0,
+    "ni": -1933.0
+   },
+   {
+    "start": "2025-03-29",
+    "end": "2025-06-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm",
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026029401/sndk-20260403.htm"
+    ],
+    "calc": {
+     "rev": [
+      7355.0,
+      5454.0
+     ],
+     "op": [
+      -1377.0,
+      -1395.0
+     ],
+     "gp": [
+      2212.0,
+      1714.0
+     ],
+     "ni": [
+      -1641.0,
+      -1618.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1901.0,
+    "op": 18.0,
+    "gp": 498.0,
+    "ni": -23.0
+   },
+   {
+    "start": "2025-06-28",
+    "end": "2025-10-03",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2308.0,
+    "op": 176.0,
+    "gp": 687.0,
+    "ni": 112.0
+   },
+   {
+    "start": "2025-10-04",
+    "end": "2026-01-02",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026004407/sndk-20260102.htm",
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026029401/sndk-20260403.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 3025.0,
+    "op": 1065.0,
+    "gp": 1541.0,
+    "ni": 803.0
+   },
+   {
+    "start": "2026-01-03",
+    "end": "2026-04-03",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026029401/sndk-20260403.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5950.0,
+    "op": 4111.0,
+    "gp": 4662.0,
+    "ni": 3615.0
+   },
+   {
+    "start": "2026-04-04",
+    "end": "2026-07-03",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm",
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026029401/sndk-20260403.htm"
+    ],
+    "calc": {
+     "rev": [
+      20248.0,
+      11283.0
+     ],
+     "op": [
+      12389.0,
+      5352.0
+     ],
+     "gp": [
+      14472.0,
+      6890.0
+     ],
+     "ni": [
+      11433.0,
+      4530.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 8965.0,
+    "op": 7037.0,
+    "gp": 7582.0,
+    "ni": 6903.0
+   },
+   {
+    "start": "2026-07-04",
+    "end": "2026-10-02",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 11031.0,
+    "op": 8780.0,
+    "gp": 9378.0,
+    "ni": 8101.0
+   }
+  ],
+  "cik": 2023554,
+  "name": "Sandisk Corporation"
+ },
+ "GOOGL": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/goog-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      350018.0,
+      253549.0
+     ],
+     "op": [
+      112390.0,
+      81418.0
+     ],
+     "ni": [
+      100118.0,
+      73582.0
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 96469.0,
+    "op": 30972.0,
+    "gp": null,
+    "ni": 26536.0
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 90234.0,
+    "op": 30606.0,
+    "gp": null,
+    "ni": 34540.0
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 96428.0,
+    "op": 31271.0,
+    "gp": null,
+    "ni": 28196.0
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 102346.0,
+    "op": 31228.0,
+    "gp": null,
+    "ni": 34979.0
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      402836.0,
+      289007.0
+     ],
+     "op": [
+      129039.0,
+      93105.0
+     ],
+     "ni": [
+      132170.0,
+      97715.0
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 113829.0,
+    "op": 35934.0,
+    "gp": null,
+    "ni": 34455.0
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 109896.0,
+    "op": 39696.0,
+    "gp": null,
+    "ni": 62578.0
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 119796.0,
+    "op": 40770.0,
+    "gp": null,
+    "ni": 112193.0
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 127577.0,
+    "op": 40576.0,
+    "gp": null,
+    "ni": 26468.0
+   }
+  ],
+  "cik": 1652044,
+  "name": "Alphabet Inc."
+ },
+ "AMZN": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/amzn-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      637959.0,
+      450167.0
+     ],
+     "op": [
+      68593.0,
+      47390.0
+     ],
+     "ni": [
+      59248.0,
+      39244.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 187792.0,
+    "op": 21203.0,
+    "gp": null,
+    "ni": 20004.0
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 155667.0,
+    "op": 18405.0,
+    "gp": null,
+    "ni": 17127.0
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 167702.0,
+    "op": 19171.0,
+    "gp": null,
+    "ni": 18164.0
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 180169.0,
+    "op": 17422.0,
+    "gp": null,
+    "ni": 21187.0
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      716924.0,
+      503538.0
+     ],
+     "op": [
+      79975.0,
+      54998.0
+     ],
+     "ni": [
+      77670.0,
+      56478.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 213386.0,
+    "op": 24977.0,
+    "gp": null,
+    "ni": 21192.0
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 181519.0,
+    "op": 23852.0,
+    "gp": null,
+    "ni": 30255.0
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 200606.0,
+    "op": 27461.0,
+    "gp": null,
+    "ni": 62647.0
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 201944.0,
+    "op": 28076.0,
+    "gp": null,
+    "ni": 20685.0
+   }
+  ],
+  "cik": 1018724,
+  "name": "AMAZON.COM, INC."
+ },
+ "LULU": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-28",
+    "end": "2025-02-02",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm",
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000055/lulu-20251102.htm"
+    ],
+    "calc": {
+     "rev": [
+      10588.126,
+      6976.629
+     ],
+     "op": [
+      2505.697,
+      1463.529
+     ],
+     "gp": [
+      6270.811,
+      4088.859
+     ],
+     "ni": [
+      1814.616,
+      1066.213
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 3611.497,
+    "op": 1042.168,
+    "gp": 2181.952,
+    "ni": 748.403
+   },
+   {
+    "start": "2025-02-03",
+    "end": "2025-05-04",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000078/lulu-20260503.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2370.66,
+    "op": 438.625,
+    "gp": 1383.126,
+    "ni": 314.572
+   },
+   {
+    "start": "2025-05-05",
+    "end": "2025-08-03",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2525.219,
+    "op": 523.814,
+    "gp": 1477.202,
+    "ni": 370.905
+   },
+   {
+    "start": "2025-08-04",
+    "end": "2025-11-02",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2565.92,
+    "op": 435.886,
+    "gp": 1425.916,
+    "ni": 306.835
+   },
+   {
+    "start": "2025-11-03",
+    "end": "2026-02-01",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm",
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
+    ],
+    "calc": {
+     "rev": [
+      11102.6,
+      7461.799
+     ],
+     "op": [
+      2210.615,
+      1398.325
+     ],
+     "gp": [
+      6284.132,
+      4286.244
+     ],
+     "ni": [
+      1579.183,
+      992.312
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 3640.801,
+    "op": 812.29,
+    "gp": 1997.888,
+    "ni": 586.871
+   },
+   {
+    "start": "2026-02-02",
+    "end": "2026-05-03",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000078/lulu-20260503.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2471.603,
+    "op": 276.946,
+    "gp": 1338.818,
+    "ni": 195.048
+   },
+   {
+    "start": "2026-05-04",
+    "end": "2026-08-02",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2415.631,
+    "op": 453.653,
+    "gp": 1461.878,
+    "ni": 329.223
+   },
+   {
+    "start": "2026-08-03",
+    "end": "2026-11-01",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2343.394,
+    "op": 266.183,
+    "gp": 1338.193,
+    "ni": 191.45
+   }
+  ],
+  "cik": 1397187,
+  "name": "lululemon athletica inc."
+ },
+ "DIS": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-09-29",
+    "end": "2024-12-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000019/dis-20251227.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 24690.0,
+    "op": 5060.0,
+    "gp": null,
+    "ni": 2554.0
+   },
+   {
+    "start": "2024-12-29",
+    "end": "2025-03-29",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000037/dis-20260328.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 23621.0,
+    "op": 4436.0,
+    "gp": null,
+    "ni": 3275.0
+   },
+   {
+    "start": "2025-03-30",
+    "end": "2025-06-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000057/dis-20260627.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 23650.0,
+    "op": 4575.0,
+    "gp": null,
+    "ni": 5262.0
+   },
+   {
+    "start": "2025-06-29",
+    "end": "2025-09-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000057/dis-20260627.htm"
+    ],
+    "calc": {
+     "rev": [
+      94425.0,
+      71961.0
+     ],
+     "op": [
+      17551.0,
+      14071.0
+     ],
+     "ni": [
+      12404.0,
+      11091.0
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 22464.0,
+    "op": 3480.0,
+    "gp": null,
+    "ni": 1313.0
+   },
+   {
+    "start": "2025-09-28",
+    "end": "2025-12-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000019/dis-20251227.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 25981.0,
+    "op": 4600.0,
+    "gp": null,
+    "ni": 2402.0
+   },
+   {
+    "start": "2025-12-28",
+    "end": "2026-03-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000037/dis-20260328.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 25168.0,
+    "op": 4603.0,
+    "gp": null,
+    "ni": 2247.0
+   },
+   {
+    "start": "2026-03-29",
+    "end": "2026-06-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000057/dis-20260627.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 25248.0,
+    "op": 5555.0,
+    "gp": null,
+    "ni": 2638.0
+   },
+   {
+    "start": "2026-06-28",
+    "end": "2026-10-03",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+     "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000057/dis-20260627.htm"
+    ],
+    "calc": {
+     "rev": [
+      102344.0,
+      76397.0
+     ],
+     "op": [
+      19728.0,
+      14758.0
+     ],
+     "ni": [
+      9899.0,
+      7287.0
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 25947.0,
+    "op": 4970.0,
+    "gp": null,
+    "ni": 2612.0
+   }
+  ],
+  "cik": 1744489,
+  "name": "WALT DISNEY CO/"
+ },
+ "FISV": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835426000009/fi-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835425000171/fisv-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      20456.0,
+      15205.0
+     ],
+     "op": [
+      5879.0,
+      4211.0
+     ],
+     "ni": [
+      3131.0,
+      2193.0
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5251.0,
+    "op": 1668.0,
+    "gp": null,
+    "ni": 938.0
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835426000018/fisv-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5130.0,
+    "op": 1395.0,
+    "gp": null,
+    "ni": 851.0
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835426000031/fisv-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5516.0,
+    "op": 1696.0,
+    "gp": null,
+    "ni": 1026.0
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835426000042/fisv-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5263.0,
+    "op": 1436.0,
+    "gp": null,
+    "ni": 792.0
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835426000009/fi-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835425000171/fisv-20250930.htm",
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835426000042/fisv-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      21193.0,
+      15909.0
+     ],
+     "op": [
+      5818.0,
+      4527.0
+     ],
+     "ni": [
+      3480.0,
+      2669.0
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5284.0,
+    "op": 1291.0,
+    "gp": null,
+    "ni": 811.0
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835426000018/fisv-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5027.0,
+    "op": 918.0,
+    "gp": null,
+    "ni": 571.0
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835426000031/fisv-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5292.0,
+    "op": 1015.0,
+    "gp": null,
+    "ni": 627.0
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/798354/000079835426000042/fisv-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5196.0,
+    "op": -5494.0,
+    "gp": null,
+    "ni": -5941.0
+   }
+  ],
+  "cik": 798354,
+  "name": "FISERV, INC."
+ },
+ "APP": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000010/app-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100825000081/app-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      3224.058,
+      2224.571
+     ],
+     "op": [
+      1910.956,
+      1282.622
+     ],
+     "ni": [
+      1579.776,
+      980.572
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 999.487,
+    "op": 628.334,
+    "gp": null,
+    "ni": 599.204
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000044/app-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1158.974,
+    "op": 839.982,
+    "gp": null,
+    "ni": 576.419
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000059/app-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1258.754,
+    "op": 957.682,
+    "gp": null,
+    "ni": 819.531
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1405.045,
+    "op": 1079.007,
+    "gp": null,
+    "ni": 835.545
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000010/app-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      5480.717,
+      3822.773
+     ],
+     "op": [
+      4151.914,
+      2876.671
+     ],
+     "ni": [
+      3333.751,
+      2231.495
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1657.944,
+    "op": 1275.243,
+    "gp": null,
+    "ni": 1102.256
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000044/app-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1842.449,
+    "op": 1439.933,
+    "gp": null,
+    "ni": 1205.613
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000059/app-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1923.686,
+    "op": 1494.277,
+    "gp": null,
+    "ni": 1266.538
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2184.815,
+    "op": 1708.968,
+    "gp": null,
+    "ni": 1438.902
+   }
+  ],
+  "cik": 1751008,
+  "name": "AppLovin Corporation"
+ },
+ "SMCI": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000007/smci-20251231.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5677.962,
+    "op": 368.624,
+    "gp": 670.022,
+    "ni": 320.596
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000014/smci-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 4599.913,
+    "op": 146.78,
+    "gp": 440.218,
+    "ni": 108.777
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000014/smci-20260331.htm"
+    ],
+    "calc": {
+     "rev": [
+      21972.042,
+      16215.131
+     ],
+     "op": [
+      1252.994,
+      1024.603
+     ],
+     "gp": [
+      2429.922,
+      1885.82
+     ],
+     "ni": [
+      1048.854,
+      853.7
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5756.911,
+    "op": 228.391,
+    "gp": 544.102,
+    "ni": 195.154
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5017.79,
+    "op": 182.256,
+    "gp": 467.373,
+    "ni": 168.285
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000007/smci-20251231.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 12682.491,
+    "op": 474.298,
+    "gp": 798.567,
+    "ni": 400.564
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000014/smci-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 10243.014,
+    "op": 625.868,
+    "gp": 1018.68,
+    "ni": 483.387
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000014/smci-20260331.htm"
+    ],
+    "calc": {
+     "rev": [
+      39063.072,
+      27943.295
+     ],
+     "op": [
+      2770.486,
+      1282.422
+     ],
+     "gp": [
+      4227.251,
+      2284.62
+     ],
+     "ni": [
+      2230.453,
+      1052.236
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 11119.777,
+    "op": 1488.064,
+    "gp": 1942.631,
+    "ni": 1178.217
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 19945.832,
+    "op": 2064.493,
+    "gp": 2541.043,
+    "ni": 1594.205
+   }
+  ],
+  "cik": 1375365,
+  "name": "SUPER MICRO COMPUTER, INC."
+ },
+ "RBRK": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-11-01",
+    "end": "2025-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000013/rbrk-20260131.htm",
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389625000054/rbrk-20251031.htm"
+    ],
+    "calc": {
+     "rev": [
+      886.544,
+      628.444
+     ],
+     "op": [
+      -1134.032,
+      -1017.917
+     ],
+     "gp": [
+      620.796,
+      421.151
+     ],
+     "ni": [
+      -1154.82,
+      -1039.931
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 258.1,
+    "op": -116.115,
+    "gp": 199.645,
+    "ni": -114.889
+   },
+   {
+    "start": "2025-02-01",
+    "end": "2025-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000047/rbrk-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 278.481,
+    "op": -93.091,
+    "gp": 217.998,
+    "ni": -102.104
+   },
+   {
+    "start": "2025-05-01",
+    "end": "2025-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000060/rbrk-20260731.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 309.86,
+    "op": -94.463,
+    "gp": 246.301,
+    "ni": -95.929
+   },
+   {
+    "start": "2025-08-01",
+    "end": "2025-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000068/rbrk-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 350.166,
+    "op": -75.483,
+    "gp": 282.029,
+    "ni": -63.829
+   },
+   {
+    "start": "2025-11-01",
+    "end": "2026-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000013/rbrk-20260131.htm",
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000068/rbrk-20261031.htm"
+    ],
+    "calc": {
+     "rev": [
+      1316.191,
+      938.507
+     ],
+     "op": [
+      -345.416,
+      -263.037
+     ],
+     "gp": [
+      1054.314,
+      746.328
+     ],
+     "ni": [
+      -348.828,
+      -261.862
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 377.684,
+    "op": -82.379,
+    "gp": 307.986,
+    "ni": -86.966
+   },
+   {
+    "start": "2026-02-01",
+    "end": "2026-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000047/rbrk-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 387.068,
+    "op": -52.634,
+    "gp": 311.783,
+    "ni": -41.853
+   },
+   {
+    "start": "2026-05-01",
+    "end": "2026-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000060/rbrk-20260731.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 427.26,
+    "op": -71.902,
+    "gp": 335.123,
+    "ni": -61.777
+   },
+   {
+    "start": "2026-08-01",
+    "end": "2026-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000068/rbrk-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 461.514,
+    "op": -58.409,
+    "gp": 364.077,
+    "ni": -48.674
+   }
+  ],
+  "cik": 1943896,
+  "name": "RUBRIK, INC."
+ },
+ "TENB": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000005/tenb-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028025000128/tenb-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      900.021,
+      664.29
+     ],
+     "op": [
+      -6.856,
+      -19.831
+     ],
+     "gp": [
+      700.353,
+      516.061
+     ],
+     "ni": [
+      -36.301,
+      -38.169
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 235.731,
+    "op": 12.975,
+    "gp": 184.292,
+    "ni": 1.868
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000023/tenb-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 239.137,
+    "op": -17.711,
+    "gp": 186.677,
+    "ni": -22.935
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000035/tenb-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 247.295,
+    "op": -7.448,
+    "gp": 192.861,
+    "ni": -14.706
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000054/tenb-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 252.44,
+    "op": 7.136,
+    "gp": 195.687,
+    "ni": 2.26
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000005/tenb-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000054/tenb-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      999.405,
+      738.872
+     ],
+     "op": [
+      -9.168,
+      -18.023
+     ],
+     "gp": [
+      780.468,
+      575.225
+     ],
+     "ni": [
+      -36.118,
+      -35.381
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 260.533,
+    "op": 8.855,
+    "gp": 205.243,
+    "ni": -0.737
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000023/tenb-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 262.058,
+    "op": 8.763,
+    "gp": 205.389,
+    "ni": 1.414
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000035/tenb-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 268.508,
+    "op": 12.368,
+    "gp": 208.175,
+    "ni": 3.805
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000054/tenb-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 276.387,
+    "op": 16.709,
+    "gp": 215.055,
+    "ni": 11.299
+   }
+  ],
+  "cik": 1660280,
+  "name": "TENABLE HOLDINGS, INC."
+ },
+ "RPD": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000008/rp-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032725000062/rp-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      844.007,
+      627.746
+     ],
+     "op": [
+      35.035,
+      27.756
+     ],
+     "gp": [
+      592.972,
+      442.603
+     ],
+     "ni": [
+      25.526,
+      23.354
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 216.261,
+    "op": 7.279,
+    "gp": 150.369,
+    "ni": 2.172
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000033/rp-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 210.253,
+    "op": -0.101,
+    "gp": 150.773,
+    "ni": 2.105
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000044/rp-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 214.193,
+    "op": 3.494,
+    "gp": 151.134,
+    "ni": 8.338
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000050/rp-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 217.96,
+    "op": 5.903,
+    "gp": 152.976,
+    "ni": 9.809
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000008/rp-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000050/rp-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      859.794,
+      642.406
+     ],
+     "op": [
+      11.568,
+      9.296
+     ],
+     "gp": [
+      604.754,
+      454.883
+     ],
+     "ni": [
+      23.381,
+      20.252
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 217.388,
+    "op": 2.272,
+    "gp": 149.871,
+    "ni": 3.129
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000033/rp-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 209.691,
+    "op": -0.558,
+    "gp": 144.942,
+    "ni": 1.13
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000044/rp-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 210.883,
+    "op": 3.019,
+    "gp": 145.338,
+    "ni": 6.073
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000050/rp-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 212.404,
+    "op": 8.95,
+    "gp": 147.851,
+    "ni": 3.511
+   }
+  ],
+  "cik": 1560327,
+  "name": "RAPID7, INC."
+ },
+ "ZS": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-11-01",
+    "end": "2025-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000048/zs-20260131.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 647.9,
+    "op": -40.14,
+    "gp": 499.402,
+    "ni": -7.724
+   },
+   {
+    "start": "2025-02-01",
+    "end": "2025-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000096/zs-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 678.034,
+    "op": -25.411,
+    "gp": 522.056,
+    "ni": -4.125
+   },
+   {
+    "start": "2025-05-01",
+    "end": "2025-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000096/zs-20260430.htm"
+    ],
+    "calc": {
+     "rev": [
+      2673.115,
+      1953.889
+     ],
+     "op": [
+      -128.46,
+      -96.218
+     ],
+     "gp": [
+      2054.937,
+      1507.951
+     ],
+     "ni": [
+      -41.478,
+      -23.9
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 719.226,
+    "op": -32.242,
+    "gp": 546.986,
+    "ni": -17.578
+   },
+   {
+    "start": "2025-08-01",
+    "end": "2025-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 788.112,
+    "op": -36.362,
+    "gp": 603.359,
+    "ni": -11.615
+   },
+   {
+    "start": "2025-11-01",
+    "end": "2026-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000048/zs-20260131.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 815.751,
+    "op": -51.773,
+    "gp": 624.491,
+    "ni": -34.312
+   },
+   {
+    "start": "2026-02-01",
+    "end": "2026-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000096/zs-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 850.475,
+    "op": -29.64,
+    "gp": 657.823,
+    "ni": -13.883
+   },
+   {
+    "start": "2026-05-01",
+    "end": "2026-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000096/zs-20260430.htm"
+    ],
+    "calc": {
+     "rev": [
+      3352.523,
+      2454.338
+     ],
+     "op": [
+      -133.267,
+      -117.775
+     ],
+     "gp": [
+      2574.894,
+      1885.673
+     ],
+     "ni": [
+      -63.179,
+      -59.81
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 898.185,
+    "op": -15.492,
+    "gp": 689.221,
+    "ni": -3.369
+   },
+   {
+    "start": "2026-08-01",
+    "end": "2026-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 949.326,
+    "op": -33.242,
+    "gp": 731.734,
+    "ni": -27.435
+   }
+  ],
+  "cik": 1713683,
+  "name": "ZSCALER, INC."
+ },
+ "SNPS": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-11-01",
+    "end": "2025-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000014/snps-20260131.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1455.315,
+    "op": 251.839,
+    "gp": 1185.34,
+    "ni": 295.683
+   },
+   {
+    "start": "2025-02-01",
+    "end": "2025-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000018/snps-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1604.266,
+    "op": 376.426,
+    "gp": 1285.919,
+    "ni": 345.332
+   },
+   {
+    "start": "2025-05-01",
+    "end": "2025-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1739.737,
+    "op": 165.269,
+    "gp": 1359.173,
+    "ni": 242.509
+   },
+   {
+    "start": "2025-08-01",
+    "end": "2025-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm"
+    ],
+    "calc": {
+     "rev": [
+      7054.178,
+      4799.318
+     ],
+     "op": [
+      914.927,
+      793.534
+     ],
+     "gp": [
+      5430.629,
+      3830.432
+     ],
+     "ni": [
+      1332.22,
+      883.524
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2254.86,
+    "op": 121.393,
+    "gp": 1600.197,
+    "ni": 448.696
+   },
+   {
+    "start": "2025-11-01",
+    "end": "2026-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000014/snps-20260131.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2408.798,
+    "op": 203.046,
+    "gp": 1771.416,
+    "ni": 64.958
+   },
+   {
+    "start": "2026-02-01",
+    "end": "2026-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000018/snps-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2275.985,
+    "op": 120.426,
+    "gp": 1646.135,
+    "ni": 17.105
+   },
+   {
+    "start": "2026-05-01",
+    "end": "2026-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2476.822,
+    "op": 357.491,
+    "gp": 1797.434,
+    "ni": 545.8
+   },
+   {
+    "start": "2026-08-01",
+    "end": "2026-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+     "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm"
+    ],
+    "calc": {
+     "rev": [
+      9773.958,
+      7161.605
+     ],
+     "op": [
+      1027.275,
+      680.963
+     ],
+     "gp": [
+      7158.371,
+      5214.985
+     ],
+     "ni": [
+      789.895,
+      627.863
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2612.353,
+    "op": 346.312,
+    "gp": 1943.386,
+    "ni": 162.032
+   }
+  ],
+  "cik": 883241,
+  "name": "SYNOPSYS INC"
+ },
+ "ARM": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000006/arm-20251231.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 983.0,
+    "op": 175.0,
+    "gp": 955.0,
+    "ni": 252.0
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000006/arm-20251231.htm"
+    ],
+    "calc": {
+     "rev": [
+      4007.0,
+      2766.0
+     ],
+     "op": [
+      831.0,
+      421.0
+     ],
+     "gp": [
+      3886.0,
+      2673.0
+     ],
+     "ni": [
+      792.0,
+      582.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1241.0,
+    "op": 410.0,
+    "gp": 1213.0,
+    "ni": 210.0
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000114/arm-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1053.0,
+    "op": 114.0,
+    "gp": 1023.0,
+    "ni": 130.0
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1135.0,
+    "op": 163.0,
+    "gp": 1106.0,
+    "ni": 238.0
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000006/arm-20251231.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1242.0,
+    "op": 185.0,
+    "gp": 1212.0,
+    "ni": 223.0
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000006/arm-20251231.htm"
+    ],
+    "calc": {
+     "rev": [
+      4920.0,
+      3430.0
+     ],
+     "op": [
+      900.0,
+      462.0
+     ],
+     "gp": [
+      4799.0,
+      3341.0
+     ],
+     "ni": [
+      904.0,
+      591.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1490.0,
+    "op": 438.0,
+    "gp": 1458.0,
+    "ni": 313.0
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000114/arm-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1289.0,
+    "op": 91.0,
+    "gp": 1253.0,
+    "ni": 270.0
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1443.0,
+    "op": 201.0,
+    "gp": 1401.0,
+    "ni": 130.0
+   }
+  ],
+  "cik": 1973239,
+  "name": "ARM HOLDINGS PLC /UK"
+ },
+ "INTC": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-09-29",
+    "end": "2024-12-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086325000179/intc-20250927.htm"
+    ],
+    "calc": {
+     "rev": [
+      53101.0,
+      38841.0
+     ],
+     "op": [
+      -11678.0,
+      -12090.0
+     ],
+     "gp": [
+      17345.0,
+      11761.0
+     ],
+     "ni": [
+      -18756.0,
+      -18630.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 14260.0,
+    "op": 412.0,
+    "gp": 5584.0,
+    "ni": -126.0
+   },
+   {
+    "start": "2024-12-29",
+    "end": "2025-03-29",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 12667.0,
+    "op": -301.0,
+    "gp": 4672.0,
+    "ni": -821.0
+   },
+   {
+    "start": "2025-03-30",
+    "end": "2025-06-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 12859.0,
+    "op": -3176.0,
+    "gp": 3542.0,
+    "ni": -2918.0
+   },
+   {
+    "start": "2025-06-29",
+    "end": "2025-09-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 13653.0,
+    "op": 683.0,
+    "gp": 5218.0,
+    "ni": 4063.0
+   },
+   {
+    "start": "2025-09-28",
+    "end": "2025-12-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+    ],
+    "calc": {
+     "rev": [
+      52853.0,
+      39179.0
+     ],
+     "op": [
+      -2214.0,
+      -2794.0
+     ],
+     "gp": [
+      18375.0,
+      13432.0
+     ],
+     "ni": [
+      -267.0,
+      324.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 13674.0,
+    "op": 580.0,
+    "gp": 4943.0,
+    "ni": -591.0
+   },
+   {
+    "start": "2025-12-28",
+    "end": "2026-03-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 13577.0,
+    "op": -3136.0,
+    "gp": 5347.0,
+    "ni": -3728.0
+   },
+   {
+    "start": "2026-03-29",
+    "end": "2026-06-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 16128.0,
+    "op": 1796.0,
+    "gp": 6509.0,
+    "ni": -11033.0
+   },
+   {
+    "start": "2026-06-28",
+    "end": "2026-09-26",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 16513.0,
+    "op": 2522.0,
+    "gp": 7096.0,
+    "ni": 3320.0
+   }
+  ],
+  "cik": 50863,
+  "name": "Intel Corporation"
+ },
+ "LAES": {
+  "annual": true,
+  "rows": [
+   {
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1951222/000119380525000334/e664249_20f-sealsq.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 23.198,
+    "op": 2.583,
+    "gp": 9.799,
+    "ni": 5.77
+   },
+   {
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1951222/000110465926037706/laes-20251231x20f.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 30.058,
+    "op": -4.141,
+    "gp": 14.049,
+    "ni": -3.268
+   },
+   {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1951222/000110465926037706/laes-20251231x20f.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 10.981,
+    "op": -17.191,
+    "gp": 3.728,
+    "ni": -21.201
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1951222/000110465926037706/laes-20251231x20f.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 18.252,
+    "op": -39.799,
+    "gp": 8.63,
+    "ni": -34.194
+   }
+  ],
+  "cik": 1951222,
+  "name": "SEALSQ Corp"
+ },
+ "OUST": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/oust-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828025049640/oust-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      111.101,
+      81.009
+     ],
+     "op": [
+      -104.177,
+      -78.579
+     ],
+     "gp": [
+      40.46,
+      27.277
+     ],
+     "ni": [
+      -97.045,
+      -73.308
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 30.092,
+    "op": -25.598,
+    "gp": 13.183,
+    "ni": -23.737
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026030722/oust-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 32.632,
+    "op": -23.83,
+    "gp": 13.483,
+    "ni": -22.017
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026054467/oust-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 35.049,
+    "op": -26.822,
+    "gp": 15.842,
+    "ni": -20.612
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 39.525,
+    "op": -24.251,
+    "gp": 16.659,
+    "ni": -21.733
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/oust-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      169.384,
+      107.206
+     ],
+     "op": [
+      -73.999,
+      -74.903
+     ],
+     "gp": [
+      83.436,
+      45.984
+     ],
+     "ni": [
+      -60.377,
+      -64.362
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 62.178,
+    "op": 0.904,
+    "gp": 37.452,
+    "ni": 3.985
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026030722/oust-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 48.578,
+    "op": -19.212,
+    "gp": 20.838,
+    "ni": -17.465
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026054467/oust-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 54.626,
+    "op": -20.045,
+    "gp": 26.685,
+    "ni": -18.114
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 59.325,
+    "op": -19.26,
+    "gp": 25.259,
+    "ni": -14.156
+   }
+  ],
+  "cik": 1816581,
+  "name": "Ouster, Inc."
+ },
+ "ATEN": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1580808/000158080826000014/aten-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1580808/000158080825000111/aten-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      261.696,
+      187.492
+     ],
+     "op": [
+      43.968,
+      25.572
+     ],
+     "gp": [
+      210.277,
+      150.971
+     ],
+     "ni": [
+      50.14,
+      31.839
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 74.204,
+    "op": 18.396,
+    "gp": 59.306,
+    "ni": 18.301
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1580808/000158080826000032/aten-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 66.137,
+    "op": 8.778,
+    "gp": 52.695,
+    "ni": 9.543
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1580808/000158080826000045/aten-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 69.383,
+    "op": 10.311,
+    "gp": 54.711,
+    "ni": 10.538
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1580808/000162828026071687/aten-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 74.682,
+    "op": 12.994,
+    "gp": 59.852,
+    "ni": 12.191
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1580808/000158080826000014/aten-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1580808/000162828026071687/aten-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      290.557,
+      210.202
+     ],
+     "op": [
+      47.142,
+      32.083
+     ],
+     "gp": [
+      230.515,
+      167.258
+     ],
+     "ni": [
+      42.137,
+      32.272
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 80.355,
+    "op": 15.059,
+    "gp": 63.257,
+    "ni": 9.865
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1580808/000158080826000032/aten-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 75.0,
+    "op": 12.999,
+    "gp": 59.724,
+    "ni": 12.032
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1580808/000158080826000045/aten-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 80.137,
+    "op": 9.024,
+    "gp": 63.381,
+    "ni": 8.882
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1580808/000162828026071687/aten-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 91.545,
+    "op": 18.295,
+    "gp": 72.054,
+    "ni": 17.16
+   }
+  ],
+  "cik": 1580808,
+  "name": "A10 Networks, Inc."
+ },
+ "AMD": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-09-29",
+    "end": "2024-12-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm"
+    ],
+    "calc": {
+     "rev": [
+      25785.0,
+      18127.0
+     ],
+     "op": [
+      1900.0,
+      1029.0
+     ],
+     "gp": [
+      12725.0,
+      8843.0
+     ],
+     "ni": [
+      1641.0,
+      1159.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 7658.0,
+    "op": 871.0,
+    "gp": 3882.0,
+    "ni": 482.0
+   },
+   {
+    "start": "2024-12-29",
+    "end": "2025-03-29",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 7438.0,
+    "op": 806.0,
+    "gp": 3736.0,
+    "ni": 709.0
+   },
+   {
+    "start": "2025-03-30",
+    "end": "2025-06-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 7685.0,
+    "op": -134.0,
+    "gp": 3059.0,
+    "ni": 872.0
+   },
+   {
+    "start": "2025-06-29",
+    "end": "2025-09-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 9246.0,
+    "op": 1270.0,
+    "gp": 4780.0,
+    "ni": 1243.0
+   },
+   {
+    "start": "2025-09-28",
+    "end": "2025-12-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+    ],
+    "calc": {
+     "rev": [
+      34639.0,
+      24369.0
+     ],
+     "op": [
+      3694.0,
+      1942.0
+     ],
+     "gp": [
+      17152.0,
+      11575.0
+     ],
+     "ni": [
+      4335.0,
+      2824.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 10270.0,
+    "op": 1752.0,
+    "gp": 5577.0,
+    "ni": 1511.0
+   },
+   {
+    "start": "2025-12-28",
+    "end": "2026-03-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 10253.0,
+    "op": 1476.0,
+    "gp": 5416.0,
+    "ni": 1383.0
+   },
+   {
+    "start": "2026-03-29",
+    "end": "2026-06-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 11536.0,
+    "op": 1990.0,
+    "gp": 6203.0,
+    "ni": 2297.0
+   },
+   {
+    "start": "2026-06-28",
+    "end": "2026-09-26",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 13377.0,
+    "op": 2832.0,
+    "gp": 7210.0,
+    "ni": 2428.0
+   }
+  ],
+  "cik": 2488,
+  "name": "ADVANCED MICRO DEVICES INC"
+ },
+ "ENPH": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000013/enph-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310125000112/enph-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      1330.383,
+      947.67
+     ],
+     "op": [
+      77.292,
+      22.488
+     ],
+     "gp": [
+      629.138,
+      430.845
+     ],
+     "ni": [
+      102.658,
+      40.498
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 382.713,
+    "op": 54.804,
+    "gp": 198.293,
+    "ni": 62.16
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000047/enph-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 356.084,
+    "op": 31.922,
+    "gp": 168.241,
+    "ni": 29.73
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000081/enph-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 363.153,
+    "op": 37.007,
+    "gp": 170.493,
+    "ni": 37.052
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000102/enph-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 410.427,
+    "op": 66.159,
+    "gp": 196.239,
+    "ni": 66.638
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000013/enph-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000102/enph-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      1472.985,
+      1129.664
+     ],
+     "op": [
+      157.526,
+      135.088
+     ],
+     "gp": [
+      687.004,
+      534.973
+     ],
+     "ni": [
+      172.133,
+      133.42
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 343.321,
+    "op": 22.438,
+    "gp": 152.031,
+    "ni": 38.713
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000047/enph-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 282.9,
+    "op": -29.643,
+    "gp": 100.393,
+    "ni": -7.406
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000081/enph-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 291.854,
+    "op": 51.519,
+    "gp": 175.014,
+    "ni": 36.079
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000102/enph-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 293.329,
+    "op": 6.466,
+    "gp": 127.118,
+    "ni": 23.387
+   }
+  ],
+  "cik": 1463101,
+  "name": "Enphase Energy, Inc."
+ },
+ "S": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-11-01",
+    "end": "2025-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000020/s-20260131.htm",
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370825000159/s-20251031.htm"
+    ],
+    "calc": {
+     "rev": [
+      821.461,
+      595.94
+     ],
+     "op": [
+      -329.359,
+      -249.101
+     ],
+     "gp": [
+      610.355,
+      441.844
+     ],
+     "ni": [
+      -288.441,
+      -217.653
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 225.521,
+    "op": -80.258,
+    "gp": 168.511,
+    "ni": -70.788
+   },
+   {
+    "start": "2025-02-01",
+    "end": "2025-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000041/s-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 229.029,
+    "op": -87.483,
+    "gp": 172.497,
+    "ni": -208.193
+   },
+   {
+    "start": "2025-05-01",
+    "end": "2025-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000055/s-20260731.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 242.183,
+    "op": -80.618,
+    "gp": 181.709,
+    "ni": -72.019
+   },
+   {
+    "start": "2025-08-01",
+    "end": "2025-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000064/s-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 258.913,
+    "op": -73.311,
+    "gp": 191.062,
+    "ni": -60.291
+   },
+   {
+    "start": "2025-11-01",
+    "end": "2026-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000020/s-20260131.htm",
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000064/s-20261031.htm"
+    ],
+    "calc": {
+     "rev": [
+      1001.278,
+      730.125
+     ],
+     "op": [
+      -321.309,
+      -241.412
+     ],
+     "gp": [
+      742.101,
+      545.268
+     ],
+     "ni": [
+      -450.735,
+      -340.503
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 271.153,
+    "op": -79.897,
+    "gp": 196.833,
+    "ni": -110.232
+   },
+   {
+    "start": "2026-02-01",
+    "end": "2026-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000041/s-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 276.657,
+    "op": -79.718,
+    "gp": 198.692,
+    "ni": -76.164
+   },
+   {
+    "start": "2026-05-01",
+    "end": "2026-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000055/s-20260731.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 291.981,
+    "op": -90.761,
+    "gp": 210.418,
+    "ni": -93.4
+   },
+   {
+    "start": "2026-08-01",
+    "end": "2026-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000064/s-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 314.676,
+    "op": -41.259,
+    "gp": 228.606,
+    "ni": -40.753
+   }
+  ],
+  "cik": 1583708,
+  "name": "SENTINELONE, INC"
+ },
+ "PLTR": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000131/pltr-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      2865.507,
+      2037.988
+     ],
+     "op": [
+      310.403,
+      299.36
+     ],
+     "gp": [
+      2299.517,
+      1646.531
+     ],
+     "ni": [
+      462.19,
+      383.181
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 827.519,
+    "op": 11.043,
+    "gp": 652.986,
+    "ni": 79.009
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 883.855,
+    "op": 176.048,
+    "gp": 710.885,
+    "ni": 214.031
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1003.697,
+    "op": 269.317,
+    "gp": 810.763,
+    "ni": 326.727
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1181.092,
+    "op": 393.256,
+    "gp": 973.785,
+    "ni": 475.599
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      4475.446,
+      3068.644
+     ],
+     "op": [
+      1414.015,
+      838.621
+     ],
+     "gp": [
+      3686.269,
+      2495.433
+     ],
+     "ni": [
+      1625.033,
+      1016.357
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1406.802,
+    "op": 575.394,
+    "gp": 1190.836,
+    "ni": 608.676
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1632.583,
+    "op": 753.998,
+    "gp": 1416.785,
+    "ni": 870.527
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1935.464,
+    "op": 912.004,
+    "gp": 1638.594,
+    "ni": 1061.89
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2313.411,
+    "op": 1084.845,
+    "gp": 1930.125,
+    "ni": 1128.012
+   }
+  ],
+  "cik": 1321655,
+  "name": "Palantir Technologies Inc."
+ },
+ "CRWD": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-11-01",
+    "end": "2025-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm",
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552725000033/crwd-20251031.htm"
+    ],
+    "calc": {
+     "rev": [
+      3953.624,
+      2895.086
+     ],
+     "op": [
+      -116.4,
+      -35.129
+     ],
+     "gp": [
+      2963.452,
+      2177.595
+     ],
+     "ni": [
+      -15.241,
+      73.011
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerIncludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1058.538,
+    "op": -81.271,
+    "gp": 785.857,
+    "ni": -88.252
+   },
+   {
+    "start": "2025-02-01",
+    "end": "2025-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000025/crwd-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerIncludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1103.434,
+    "op": -118.713,
+    "gp": 815.559,
+    "ni": -104.264
+   },
+   {
+    "start": "2025-05-01",
+    "end": "2025-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000031/crwd-20260731.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerIncludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1168.952,
+    "op": -105.457,
+    "gp": 860.401,
+    "ni": -70.153
+   },
+   {
+    "start": "2025-08-01",
+    "end": "2025-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerIncludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1234.244,
+    "op": -62.222,
+    "gp": 927.654,
+    "ni": -26.776
+   },
+   {
+    "start": "2025-11-01",
+    "end": "2026-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm",
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm"
+    ],
+    "calc": {
+     "rev": [
+      4812.005,
+      3506.63
+     ],
+     "op": [
+      -293.292,
+      -286.392
+     ],
+     "gp": [
+      3593.076,
+      2603.614
+     ],
+     "ni": [
+      -162.502,
+      -201.193
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerIncludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1305.375,
+    "op": -6.9,
+    "gp": 989.462,
+    "ni": 38.691
+   },
+   {
+    "start": "2026-02-01",
+    "end": "2026-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000025/crwd-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerIncludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1385.629,
+    "op": -30.6,
+    "gp": 1043.352,
+    "ni": 27.774
+   },
+   {
+    "start": "2026-05-01",
+    "end": "2026-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000031/crwd-20260731.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerIncludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1470.897,
+    "op": -33.232,
+    "gp": 1096.895,
+    "ni": 5.306
+   },
+   {
+    "start": "2026-08-01",
+    "end": "2026-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerIncludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 1583.419,
+    "op": -0.756,
+    "gp": 1202.154,
+    "ni": 24.856
+   }
+  ],
+  "cik": 1535527,
+  "name": "CROWDSTRIKE HOLDINGS, INC."
+ },
+ "PANW": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-11-01",
+    "end": "2025-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000005/panw-20260131.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2257.0,
+    "op": 241.0,
+    "gp": 1658.0,
+    "ni": 267.0
+   },
+   {
+    "start": "2025-02-01",
+    "end": "2025-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000015/panw-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2289.0,
+    "op": 219.0,
+    "gp": 1670.0,
+    "ni": 262.0
+   },
+   {
+    "start": "2025-05-01",
+    "end": "2025-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm",
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000015/panw-20260430.htm"
+    ],
+    "calc": {
+     "rev": [
+      9221.0,
+      6685.0
+     ],
+     "op": [
+      1243.0,
+      746.0
+     ],
+     "gp": [
+      6770.0,
+      4913.0
+     ],
+     "ni": [
+      1134.0,
+      880.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2536.0,
+    "op": 497.0,
+    "gp": 1857.0,
+    "ni": 254.0
+   },
+   {
+    "start": "2025-08-01",
+    "end": "2025-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2474.0,
+    "op": 309.0,
+    "gp": 1836.0,
+    "ni": 334.0
+   },
+   {
+    "start": "2025-11-01",
+    "end": "2026-01-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000005/panw-20260131.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2594.0,
+    "op": 397.0,
+    "gp": 1909.0,
+    "ni": 432.0
+   },
+   {
+    "start": "2026-02-01",
+    "end": "2026-04-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000015/panw-20260430.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 3002.0,
+    "op": -183.0,
+    "gp": 2028.0,
+    "ni": -177.0
+   },
+   {
+    "start": "2026-05-01",
+    "end": "2026-07-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm",
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000015/panw-20260430.htm"
+    ],
+    "calc": {
+     "rev": [
+      11480.0,
+      8070.0
+     ],
+     "op": [
+      695.0,
+      523.0
+     ],
+     "gp": [
+      8077.0,
+      5773.0
+     ],
+     "ni": [
+      307.0,
+      589.0
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 3410.0,
+    "op": 172.0,
+    "gp": 2304.0,
+    "ni": -282.0
+   },
+   {
+    "start": "2026-08-01",
+    "end": "2026-10-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 3445.0,
+    "op": 96.0,
+    "gp": 2342.0,
+    "ni": 482.0
+   }
+  ],
+  "cik": 1327567,
+  "name": "Palo Alto Networks Inc"
+ },
+ "NET": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733325000141/cloud-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      1669.626,
+      1209.68
+     ],
+     "op": [
+      -154.761,
+      -120.042
+     ],
+     "gp": [
+      1290.924,
+      939.664
+     ],
+     "ni": [
+      -78.8,
+      -65.952
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 459.946,
+    "op": -34.719,
+    "gp": 351.26,
+    "ni": -12.848
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000038/cloud-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 479.087,
+    "op": -53.247,
+    "gp": 363.511,
+    "ni": -38.454
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000054/cloud-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 512.316,
+    "op": -67.264,
+    "gp": 383.639,
+    "ni": -50.446
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 562.027,
+    "op": -37.46,
+    "gp": 415.711,
+    "ni": -1.29
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      2167.937,
+      1553.43
+     ],
+     "op": [
+      -207.205,
+      -157.971
+     ],
+     "gp": [
+      1615.412,
+      1162.861
+     ],
+     "ni": [
+      -102.267,
+      -90.19
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 614.507,
+    "op": -49.234,
+    "gp": 452.551,
+    "ni": -12.077
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000038/cloud-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 639.755,
+    "op": -61.994,
+    "gp": 455.597,
+    "ni": -22.927
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000054/cloud-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 696.061,
+    "op": -205.696,
+    "gp": 499.517,
+    "ni": -169.981
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 782.513,
+    "op": -67.926,
+    "gp": 557.234,
+    "ni": -34.065
+   }
+  ],
+  "cik": 1477333,
+  "name": "Cloudflare, Inc."
+ },
+ "MP": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136825000054/mp-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      203.855,
+      142.869
+     ],
+     "op": [
+      -169.426,
+      -125.464
+     ],
+     "ni": [
+      -65.424,
+      -43.082
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 60.986,
+    "op": -43.962,
+    "gp": null,
+    "ni": -22.342
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000029/mp-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 60.81,
+    "op": -34.778,
+    "gp": null,
+    "ni": -22.648
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000048/mp-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 57.393,
+    "op": -43.882,
+    "gp": null,
+    "ni": -30.872
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 53.553,
+    "op": -67.023,
+    "gp": null,
+    "ni": -41.78
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      224.441,
+      171.756
+     ],
+     "op": [
+      -149.374,
+      -145.683
+     ],
+     "ni": [
+      -85.874,
+      -95.3
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 52.685,
+    "op": -3.691,
+    "gp": null,
+    "ni": 9.426
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000029/mp-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 90.649,
+    "op": -24.122,
+    "gp": null,
+    "ni": -7.968
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000048/mp-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 108.49,
+    "op": -32.029,
+    "gp": null,
+    "ni": -20.296
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 147.655,
+    "op": -22.058,
+    "gp": null,
+    "ni": -20.71
+   }
+  ],
+  "cik": 1801368,
+  "name": "MP Materials Corp. / DE"
+ },
+ "CBRS": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026044981/cbrs-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 99.512,
+    "op": -28.47,
+    "gp": 41.604,
+    "ni": -23.867
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026056357/cbrs-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 103.322,
+    "op": -57.182,
+    "gp": 32.099,
+    "ni": 309.512
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 135.714,
+    "op": -26.469,
+    "gp": 55.135,
+    "ni": -22.201
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026044981/cbrs-20260331.htm",
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 193.406,
+    "op": -15.037,
+    "gp": 86.176,
+    "ni": -14.006
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026056357/cbrs-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 180.11,
+    "op": -477.233,
+    "gp": 25.559,
+    "ni": -450.528
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 210.809,
+    "op": -224.149,
+    "gp": 42.094,
+    "ni": -161.218
+   }
+  ],
+  "cik": 2021728,
+  "name": "Cerebras Systems Inc."
+ },
+ "SPCX": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 4071.0,
+    "op": -970.0,
+    "gp": null,
+    "ni": -1008.0
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5576.0,
+    "op": -273.0,
+    "gp": null,
+    "ni": -1054.0
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 7814.0,
+    "op": -143.0,
+    "gp": null,
+    "ni": -541.0
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 14575.0,
+    "op": 2791.0,
+    "gp": null,
+    "ni": 4404.0
+   }
+  ],
+  "cik": 1181412,
+  "name": "Space Exploration Technologies Corp."
+ },
+ "SG": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-09-30",
+    "end": "2024-12-29",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828026012520/sg-20251228.htm",
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828025050385/sg-20250928.htm"
+    ],
+    "calc": {
+     "rev": [
+      676.826,
+      515.922
+     ],
+     "op": [
+      -95.704,
+      -64.274
+     ],
+     "ni": [
+      -90.373,
+      -61.343
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 160.904,
+    "op": -31.43,
+    "gp": null,
+    "ni": -29.03
+   },
+   {
+    "start": "2024-12-30",
+    "end": "2025-03-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828026032481/sg-20260329.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 166.304,
+    "op": -28.537,
+    "gp": null,
+    "ni": -25.039
+   },
+   {
+    "start": "2025-03-31",
+    "end": "2025-06-29",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828026054522/sg-20260628.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 185.583,
+    "op": -26.423,
+    "gp": null,
+    "ni": -23.158
+   },
+   {
+    "start": "2025-06-30",
+    "end": "2025-09-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828026071243/sg-20260927.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 172.393,
+    "op": -36.274,
+    "gp": null,
+    "ni": -36.146
+   },
+   {
+    "start": "2025-09-29",
+    "end": "2025-12-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828026012520/sg-20251228.htm",
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828026071243/sg-20260927.htm"
+    ],
+    "calc": {
+     "rev": [
+      679.474,
+      524.28
+     ],
+     "op": [
+      -139.318,
+      -91.234
+     ],
+     "ni": [
+      -134.065,
+      -84.343
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 155.194,
+    "op": -48.084,
+    "gp": null,
+    "ni": -49.722
+   },
+   {
+    "start": "2025-12-29",
+    "end": "2026-03-29",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828026032481/sg-20260329.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 161.521,
+    "op": -34.346,
+    "gp": null,
+    "ni": 125.809
+   },
+   {
+    "start": "2026-03-30",
+    "end": "2026-06-28",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828026054522/sg-20260628.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 192.662,
+    "op": -27.41,
+    "gp": null,
+    "ni": -26.27
+   },
+   {
+    "start": "2026-06-29",
+    "end": "2026-09-27",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1477815/000162828026071243/sg-20260927.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 176.018,
+    "op": -31.788,
+    "gp": null,
+    "ni": -30.748
+   }
+  ],
+  "cik": 1477815,
+  "name": "SWEETGREEN, INC."
+ },
+ "IONQ": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312526071562/ionq-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312525266942/ionq-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      43.073,
+      31.363
+     ],
+     "op": [
+      -232.455,
+      -154.952
+     ],
+     "ni": [
+      -331.647,
+      -129.649
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 11.71,
+    "op": -77.503,
+    "gp": null,
+    "ni": -201.998
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312526211876/ionq-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 7.566,
+    "op": -75.679,
+    "gp": null,
+    "ni": -32.252
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312526341001/ionq-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 20.694,
+    "op": -160.592,
+    "gp": null,
+    "ni": -176.838
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 39.866,
+    "op": -168.813,
+    "gp": null,
+    "ni": -1054.955
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312526071562/ionq-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      130.016,
+      68.126
+     ],
+     "op": [
+      -633.715,
+      -405.084
+     ],
+     "ni": [
+      -510.378,
+      -1264.045
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 61.89,
+    "op": -228.631,
+    "gp": null,
+    "ni": 753.667
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312526211876/ionq-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 64.668,
+    "op": -271.507,
+    "gp": null,
+    "ni": 805.36
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312526341001/ionq-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 80.05,
+    "op": -337.243,
+    "gp": null,
+    "ni": -1867.742
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 173.831,
+    "op": -433.075,
+    "gp": null,
+    "ni": 563.957
+   }
+  ],
+  "cik": 1824920,
+  "name": "IonQ, Inc."
+ },
+ "UAMY": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465925110313/uamy-20250930x10q.htm"
+    ],
+    "calc": {
+     "rev": [
+      14.937962,
+      9.307222
+     ],
+     "op": [
+      -2.390812,
+      -1.305467
+     ],
+     "gp": [
+      3.466918,
+      2.263537
+     ],
+     "ni": [
+      -1.730404,
+      -0.847485
+     ]
+    },
+    "tags": {
+     "rev": "Revenues",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 5.63074,
+    "op": -1.085345,
+    "gp": 1.203381,
+    "ni": -0.882919
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926061193/uamy-20260331x10q.htm",
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 7.000005,
+    "op": 0.357992,
+    "gp": 2.37173,
+    "ni": 0.546524
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm",
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 10.525123,
+    "op": 0.020007,
+    "gp": 2.837545,
+    "ni": 0.181555
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 8.701951,
+    "op": -4.917182,
+    "gp": 2.013442,
+    "ni": -4.7807
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm"
+    ],
+    "calc": {
+     "rev": [
+      39.257708,
+      26.227079
+     ],
+     "op": [
+      -8.458865,
+      -4.539183
+     ],
+     "gp": [
+      9.873512,
+      7.222717
+     ],
+     "ni": [
+      -4.339526,
+      -4.052621
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 13.030629,
+    "op": -3.919682,
+    "gp": 2.650795,
+    "ni": -0.286905
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926061193/uamy-20260331x10q.htm",
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 6.784069,
+    "op": -7.517195,
+    "gp": 1.109467,
+    "ni": -11.29449
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm",
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 7.925601,
+    "op": -6.9809,
+    "gp": 0.583297,
+    "ni": 0.11029
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 10.133437,
+    "op": -5.983345,
+    "gp": 4.294142,
+    "ni": -9.526056
+   }
+  ],
+  "cik": 101538,
+  "name": "UNITED STATES ANTIMONY CORPORATION"
+ },
+ "QBTS": {
+  "annual": false,
+  "rows": [
+   {
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000026/qbts-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798225000251/qbts-20250930.htm"
+    ],
+    "calc": {
+     "rev": [
+      8.827,
+      6.518
+     ],
+     "op": [
+      -77.223,
+      -56.991
+     ],
+     "gp": [
+      5.563,
+      4.09
+     ],
+     "ni": [
+      -143.879,
+      -57.802
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2.309,
+    "op": -20.232,
+    "gp": 1.473,
+    "ni": -86.077
+   },
+   {
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000059/qbts-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 15.001,
+    "op": -11.291,
+    "gp": 13.877,
+    "ni": -5.421
+   },
+   {
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000129/qbts-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 3.095,
+    "op": -26.502,
+    "gp": 1.976,
+    "ni": -167.329
+   },
+   {
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000186/qbts-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 3.739,
+    "op": -27.736,
+    "gp": 2.669,
+    "ni": -139.986
+   },
+   {
+    "start": "2025-10-01",
+    "end": "2025-12-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000026/qbts-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000186/qbts-20260930.htm"
+    ],
+    "calc": {
+     "rev": [
+      24.587,
+      21.835
+     ],
+     "op": [
+      -100.368,
+      -65.529
+     ],
+     "gp": [
+      20.306,
+      18.522
+     ],
+     "ni": [
+      -355.062,
+      -312.736
+     ]
+    },
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2.752,
+    "op": -34.839,
+    "gp": 1.784,
+    "ni": -42.326
+   },
+   {
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000059/qbts-20260331.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 2.858,
+    "op": -54.727,
+    "gp": 1.818,
+    "ni": -18.357
+   },
+   {
+    "start": "2026-04-01",
+    "end": "2026-06-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000129/qbts-20260630.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 3.076,
+    "op": -53.278,
+    "gp": 1.704,
+    "ni": -48.028
+   },
+   {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "src": [
+     "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000186/qbts-20260930.htm"
+    ],
+    "calc": {},
+    "tags": {
+     "rev": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "op": "OperatingIncomeLoss",
+     "gp": "GrossProfit",
+     "ni": "NetIncomeLoss"
+    },
+    "rev": 4.513,
+    "op": -53.482,
+    "gp": 2.386,
+    "ni": -48.197
+   }
+  ],
+  "cik": 1907982,
+  "name": "D-WAVE QUANTUM INC."
+ }
+}

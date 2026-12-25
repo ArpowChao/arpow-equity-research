@@ -1,7 +1,7 @@
 ﻿順序,分類,代號,2026-12-24 收盤 USD,分類理由,SEC 申報索引,行情來源
-1,比較適合買,MSFT,466.63,雲端與訂閱收入可支撐獲利，先確認 AI 投資回收與自由現金流。,2026-10-28 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=1mo
-2,比較適合買,FTNT,202.14,成長與獲利兼具，等設備換機轉為服務續約，避免追價。,2026-10-30 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/FTNT?interval=1d&range=1mo
-3,比較適合買,QLYS,237.87,利潤率高，等估值回落或每戶加購加速。,2026-11-09 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/QLYS?interval=1d&range=1mo
+1,優先研究,MSFT,466.63,雲端與訂閱收入可支撐獲利，先確認 AI 投資回收與自由現金流。,2026-10-28 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=1mo
+2,優先研究,FTNT,202.14,成長與獲利兼具，等設備換機轉為服務續約，避免追價。,2026-10-30 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/FTNT?interval=1d&range=1mo
+3,優先研究,QLYS,237.87,利潤率高，等估值回落或每戶加購加速。,2026-11-09 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/QLYS?interval=1d&range=1mo
 4,待觀察,NVDA,141.83,12 月新季報待重估，先看毛利率與應收帳款。,2026-12-09 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=1mo
 5,待觀察,MU,760.19,新季報待重估，不用記憶體高峰獲利推算長期價值。,2026-12-18 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=1mo
 6,待觀察,FSLR,149.78,追蹤訂單履約、稅抵收現與政策風險。,2026-10-29 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/FSLR?interval=1d&range=1mo
@@ -23,17 +23,17 @@
 22,待觀察,LAES,2.36,12 月有新申報，先核對合約認列與股數稀釋。,2026-12-18 6-K,https://query1.finance.yahoo.com/v8/finance/chart/LAES?interval=1d&range=1mo
 23,待觀察,OUST,28.91,等出貨成長轉成正現金流。,2026-11-03 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/OUST?interval=1d&range=1mo
 24,待觀察,ATEN,46.05,只有產業初篩，未建個股估值。,2026-11-06 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/ATEN?interval=1d&range=1mo
-25,不適合買,AMD,481.1,舊模型需要更強的資料中心獲利才能支撐股價。,2026-11-04 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/AMD?interval=1d&range=1mo
-26,不適合買,ENPH,21.76,住宅太陽能復甦與製造抵免仍有變數。,2026-10-27 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/ENPH?interval=1d&range=1mo
-27,不適合買,S,34.57,股權薪酬高，轉盈路徑仍待驗證。,2026-12-04 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/S?interval=1d&range=1mo
-28,不適合買,PLTR,208.16,高倍數要求長期維持高速成長。,2026-11-03 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/PLTR?interval=1d&range=1mo
-29,不適合買,CRWD,259.64,整合與換股稀釋風險，不能只看訂閱成長。,2026-11-23 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/CRWD?interval=1d&range=1mo
-30,不適合買,PANW,500.95,獲利含稅務利益，需先拆解併購成長。,2026-11-19 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/PANW?interval=1d&range=1mo
-31,不適合買,NET,396.92,大單需要前期設備支出，估值容錯空間小。,2026-11-05 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/NET?interval=1d&range=1mo
-32,不適合買,MP,41.56,產能爬坡與稀土價格都需配合。,2026-11-06 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/MP?interval=1d&range=1mo
-33,不適合買,CBRS,131.31,客戶集中且需持續投入資本。,2026-11-12 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/CBRS?interval=1d&range=1mo
-34,不適合買,SPCX,155.15,高資本需求，需驗證每股現金流。,2026-10-22 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/SPCX?interval=1d&range=1mo
-35,不適合買,SG,12.28,同店銷售與現金消耗尚需改善。,2026-11-06 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/SG?interval=1d&range=1mo
-36,不適合買,IONQ,31.02,商業化與稀釋風險高，遠期營收假設敏感。,2026-11-05 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/IONQ?interval=1d&range=1mo
-37,不適合買,UAMY,2.74,產量與完全稀釋股數的不確定性高。,2026-11-17 8-K,https://query1.finance.yahoo.com/v8/finance/chart/UAMY?interval=1d&range=1mo
-38,不適合買,QBTS,9.18,遠期商業化假設對營收倍數高度敏感。,2026-11-16 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/QBTS?interval=1d&range=1mo
+25,風險偏高,AMD,481.1,舊模型需要更強的資料中心獲利才能支撐股價。,2026-11-04 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/AMD?interval=1d&range=1mo
+26,風險偏高,ENPH,21.76,住宅太陽能復甦與製造抵免仍有變數。,2026-10-27 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/ENPH?interval=1d&range=1mo
+27,風險偏高,S,34.57,股權薪酬高，轉盈路徑仍待驗證。,2026-12-04 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/S?interval=1d&range=1mo
+28,風險偏高,PLTR,208.16,高倍數要求長期維持高速成長。,2026-11-03 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/PLTR?interval=1d&range=1mo
+29,風險偏高,CRWD,259.64,整合與換股稀釋風險，不能只看訂閱成長。,2026-11-23 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/CRWD?interval=1d&range=1mo
+30,風險偏高,PANW,500.95,獲利含稅務利益，需先拆解併購成長。,2026-11-19 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/PANW?interval=1d&range=1mo
+31,風險偏高,NET,396.92,大單需要前期設備支出，估值容錯空間小。,2026-11-05 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/NET?interval=1d&range=1mo
+32,風險偏高,MP,41.56,產能爬坡與稀土價格都需配合。,2026-11-06 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/MP?interval=1d&range=1mo
+33,風險偏高,CBRS,131.31,客戶集中且需持續投入資本。,2026-11-12 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/CBRS?interval=1d&range=1mo
+34,風險偏高,SPCX,155.15,高資本需求，需驗證每股現金流。,2026-10-22 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/SPCX?interval=1d&range=1mo
+35,風險偏高,SG,12.28,同店銷售與現金消耗尚需改善。,2026-11-06 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/SG?interval=1d&range=1mo
+36,風險偏高,IONQ,31.02,商業化與稀釋風險高，遠期營收假設敏感。,2026-11-05 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/IONQ?interval=1d&range=1mo
+37,風險偏高,UAMY,2.74,產量與完全稀釋股數的不確定性高。,2026-11-17 8-K,https://query1.finance.yahoo.com/v8/finance/chart/UAMY?interval=1d&range=1mo
+38,風險偏高,QBTS,9.18,遠期商業化假設對營收倍數高度敏感。,2026-11-16 10-Q,https://query1.finance.yahoo.com/v8/finance/chart/QBTS?interval=1d&range=1mo

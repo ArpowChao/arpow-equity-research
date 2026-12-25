@@ -1,4 +1,5 @@
 ---
+import Trend from '../components/Trend.astro';
 import sg from "../data/sg-2026-11-30.json";
 import enph from "../data/enph-2026-11-30.json";
 import net from "../data/net-2026-12-15.json";
@@ -15,7 +16,7 @@ import AnalysisSteps from '../components/AnalysisSteps.astro';
 import { methods } from '../data/methods';
 
 import ranking from '../data/all-priority.json';
-const labels=['比較適合買','待觀察','不適合買'];
+const labels=['優先研究','待觀察','風險偏高'];
 const colors=['#096749','#855100','#a12c26'];
 const sizes=labels.map((_,i)=>ranking.filter(x=>x.group===i).length);
 const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
@@ -24,20 +25,20 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
   <section class="shell hero">
     <div>
       <div class="eyebrow">證據 → 試算 → 買方判斷</div>
-      <h1>把每一次分析，<br><span>變成可追溯的研究資產。</span></h1>
-      <p>從 SEC 原始財報出發，結合故事線 Setup、分部加減帳、現價逆推定價與含 4 年 FCF 雙殺壓測，所有算式與假設完全公開。</p>
+      <h1>營收成長了，<br><span>獲利跟上了嗎？</span></h1>
+      <p>先比較每期營收與營益率，再逐筆拆開算式。最後用股價反推，三年後每股要賺多少。</p>
       <p><a class="link" href={`${base}learn/`}>新手從這裡開始：用一份財報練習 ↗</a>　<a class="link" href="#stock-cards">全站分類與個股卡片 ↓</a>　<a class="link" href={`${base}methodology/buyside-v2-playbook`}>v2 買方五模組標準 ↗</a></p>
     </div>
     <aside class="hero-ledger card" aria-label="研究流程">
-      <div class="ledger-row"><span>01</span><b>故事線與證據</b><small>Setup 擁擠度／SEC／IR</small></div>
-      <div class="ledger-row"><span>02</span><b>含權計算底稿</b><small>逆推定價 × 含 FCF 2D 壓測</small></div>
-      <div class="ledger-row"><span>03</span><b>可證偽結論</b><small>同業錨點與加減碼門檻</small></div>
+      <div class="ledger-row"><span>01</span><b>圖｜看變化</b><small>營收長條、營益率折線</small></div>
+      <div class="ledger-row"><span>02</span><b>表｜拆算式</b><small>同期比較、逐期來源</small></div>
+      <div class="ledger-row"><span>03</span><b>文字｜找原因</b><small>檢驗獲利假設與風險</small></div>
     </aside>
   </section>
 
   <section class="shell section" id="stock-cards">
-    <h2>全站投資分類｜{ranking.length} 家公司</h2>
-    <p>2026 年 12 月 24 日美股收盤，美元。按既有研究的獲利品質、估值風險與資料完整度排序，組內優先研究的排前面。綠色表示相對優先，不是已到買點。舊估值未全面重算，分類不隨即時報價變動。</p>
+    <h2>全站研究優先順序｜{ranking.length} 家公司</h2>
+    <p>2026 年 12 月 24 日美股收盤，美元。人工按既有研究的獲利品質、估值風險與資料完整度排序，組內優先研究的排前面。綠色表示相對優先，不是已到買點。舊估值未全面重算，分類不隨即時報價變動。</p>
     <div class="picker" role="group" aria-label="篩選個股"><button aria-pressed="true" data-pick="all">全部 {ranking.length}</button>{labels.map((l,i)=><button style={`--tone:${colors[i]}`} data-pick={i} aria-pressed="false">{l} {sizes[i]}</button>)}</div>
     <p><a class="link" href={`${base}data/priority-20261224.csv`}>下載全站分類與收盤來源</a>　<a class="link" href={`${base}comparisons/cyber10-20261225/`}>資安十股最新比較</a></p>
     <details><summary>怎麼看分類與舊估值？</summary><p>上方分類帶列出同日收盤與篩選理由。下方各卡保留原研究日期的試算；若有新申報先待查，不將舊模型直接當成今日合理價。申報日期來自 SEC 索引，6-K 不一定是財報。{gapLabel}＝{gapFormula}，綠色正值、紅色負值。× 乘、÷ 除、≈ 約等於。併購排除名單不列為候選。</p></details>
@@ -46,7 +47,8 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
       {ranking.map((x,j)=><>
       {(j===0 || ranking[j-1]?.group!==x.group) && <h2 class="group-title" data-tier={x.group} style={`color:${colors[x.group]}`}>{labels[x.group]} · {sizes[x.group]} 家</h2>}
       <div class="ranked" data-tier={x.group} data-company={x.t} id={`rank-${x.t}`} style={`--tone:${colors[x.group]}`}>
-      <div class="reason"><b>{j+1} · {labels[x.group]} ｜ {x.t}</b><b>12/24　${x.price.toFixed(2)}</b><span>{x.why}</span><small>申報索引 {x.filing}</small>{x.cyber && <a href={`${base}comparisons/cyber10-20261225/#${x.t}`}>12/25 資安比較 ↗</a>}</div>
+      <div class="reason"><b>{j+1} · {labels[x.group]} ｜ {x.t}</b><b>12/24　${x.price.toFixed(2)}</b><small>申報索引 {x.filing}</small>{x.cyber && <a href={`${base}comparisons/cyber10-20261225/#${x.t}`}>12/25 資安比較 ↗</a>}</div>
+      <Trend ticker={x.t} mini />
       {reports.filter(r=>r.ticker===x.t).map((r) => {
         const vm = resolveReportViewModel(r);
         const comparison = snapshotGap(vm.activeModel?.cases[1]?.value ?? r.snapshot.baseFairValue, vm.activeModel?.price ?? r.snapshot.price);
@@ -124,7 +126,7 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
   </section>
   <section class="shell section" aria-label="進階閱讀">
     <p style="background:#edf4ff;border-left:4px solid #2762be;padding:14px 20px;line-height:1.65"><strong>基本面新證據已核對：</strong>全站個股的最新 SEC 申報與標準化財務欄位，請看 <a href={`${base}fundamentals/`}>全站基本面核對 ↗</a>。原研究估值仍屬各自標示日期的快照，未因新行情自動重算。</p>
-    <p class="card" style="padding:18px 22px"><a class="link" href={`${base}comparisons/cyber10-20261225/`}>2026-12-25｜資安十股：比較適合買、待觀察、不適合買｜三年 EPS 與估值 ↗</a></p>
+    <p class="card" style="padding:18px 22px"><a class="link" href={`${base}comparisons/cyber10-20261225/`}>2026-12-25｜資安十股：三年獲利與估值比較 ↗</a></p>
     <p class="card" style="padding:18px 22px"><strong>新產業觀察｜資安與AI安全：</strong><a class="link" href={`${base}sectors/cybersecurity-2026-11-01/`}>大、中、小盤候選與併購排除名單 ↗</a>。2026-11-01產業初篩，非合理價或買入清單。</p>
     <p class="card" style="padding:18px 22px"><strong>11/14六股雙軌研究：</strong><a class="link" href={`${base}comparisons/six-2026-11-14/`}>MU／FISV／AMD／NVDA／MSFT／AMZN：正常成長與價值股壓力比較 ↗</a>。統一11/13正規盤收盤；遠期價值與今日現值分開。</p>
     <p class="card" style="padding:18px 22px"><strong>11/22 新財報重估：</strong><a class="link" href={`${base}comparisons/revaluation-2026-11-22/`}>看各檔最新三情境與舊基準差異 ↗</a></p>

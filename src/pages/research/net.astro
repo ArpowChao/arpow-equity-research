@@ -1,4 +1,6 @@
 ---
+import Trend from '../../components/Trend.astro';
+import Reverse from '../../components/Reverse.astro';
 import d from '../../data/net-2026-12-15.json';
 import Base from '../../layouts/Base.astro';
 import AnalysisSteps from '../../components/AnalysisSteps.astro';
@@ -8,6 +10,7 @@ const b=d.cases['基準'][2]!;
 const names:Record<string,string>={agreement:'SEC 重大合約',guidance:'公司指引更新',filing:'SEC 季報',results:'公司財報',quote:'正規盤行情'};
 ---
 <Base title="NET｜Cloudflare 三年 EPS、本益比與估值">
+<div class="shell" style="padding-top:24px"><Trend ticker={'NET'} /><Reverse ticker={'NET'} /><p class="muted">以下保留原研究，數字與假設以當時的日期為準。</p></div>
 <div class="shell section net">
 <div class="eyebrow">NYSE: NET · {d.date} 美東正規盤 {usd(d.price)}（非即時）</div>
 <h1>Cloudflare：大單增加收入能見度，但前期資本支出上升</h1>

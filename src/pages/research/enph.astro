@@ -1,10 +1,13 @@
 ---
+import Trend from '../../components/Trend.astro';
+import Reverse from '../../components/Reverse.astro';
 import d from '../../data/enph-2026-11-30.json';
 import Base from '../../layouts/Base.astro';
 import AnalysisSteps from '../../components/AnalysisSteps.astro';
 const f=(n:number|null)=>n===null?'不適用':`$${n.toFixed(2)}`;
 ---
 <Base title="ENPH｜Enphase Energy 三年 EPS 與情境估值">
+<div class="shell" style="padding-top:24px"><Trend ticker={'ENPH'} /><Reverse ticker={'ENPH'} /><p class="muted">以下保留原研究，數字與假設以當時的日期為準。</p></div>
 <main class="shell section">
 <div class="eyebrow">NASDAQ: ENPH · {d.date} · 行情基準 {d.priceDate} 美東正規盤 {f(d.price)}</div>
 <h1>Enphase：要看的不是太陽能題材，是需求能不能撐起扣抵免後的毛利</h1>

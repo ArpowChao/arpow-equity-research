@@ -1,0 +1,28 @@
+---
+import rank from '../data/all-priority.json';
+interface Props {ticker:string}
+const {ticker}=Astro.props;const a=rank.find(x=>x.t===ticker)!;
+---
+<section class="reverse" data-reverse data-price={a.price}>
+<h2>估值試算｜現在的股價要求多少獲利？</h2>
+<p>用 2026-12-24 收盤 ${a.price.toFixed(2)} 反推。以下是自行設定的門檻，不是預測。若未來仍虧損，不能用本益比估價。</p>
+<label>要求年化報酬率（%）<input type="number" min="0" max="60" value="10" step="any"/></label>
+<label>第三年 P/E（本益比，倍）<input type="number" min="1" max="200" value="25" step="any"/></label>
+<label>你估的第三年 EPS（每股盈餘，美元）<input type="number" min="0.001" step="any" placeholder="選填，正數"/></label>
+<h3>① 圖　倍數越低，需要的 EPS 越高</h3>
+<div data-bars></div>
+<h3>② 表　三年後股價與獲利門檻</h3>
+<div data-math aria-live="polite"></div>
+<h3>③ 文字　怎麼判斷？</h3>
+<p data-explain></p><small>只折現第三年股價，不含期間股利，並非完整現金流折現。25 倍只用來示範，不是給這家公司的合理倍數。未來 EPS 需反映股數變化。</small>
+</section>
+<script>
+for(const s of document.querySelectorAll<HTMLElement>('[data-reverse]')){
+const p=Number(s.dataset.price),inputs=Array.from(s.querySelectorAll('input')),bars=s.querySelector<HTMLElement>('[data-bars]')!,math=s.querySelector<HTMLElement>('[data-math]')!,ex=s.querySelector<HTMLElement>('[data-explain]')!;
+function run(){const [r,m,e]=inputs.map(x=>x.valueAsNumber) as [number,number,number];bars.replaceChildren();math.replaceChildren();ex.textContent='';if(!Number.isFinite(m+r)||inputs.some(x=>!x.validity.valid)){math.textContent='請確認報酬率為 0～60、倍數為 1～200，預估 EPS 請留白或填正數。';return}
+const f=(x:number)=>x.toFixed(3),end=p*(1+r/100)**3,need=end/m;for(const factor of [.8,1,1.2]){const bar=document.createElement('div');bar.style.cssText=`background:linear-gradient(to right,#d5e8fc ${80/factor}%,transparent 0);padding:8px;margin:6px 0`;bar.textContent=`${Number((m*factor).toFixed(3))} 倍　需 EPS $${f(need/factor)}`;bars.append(bar)}
+const vals=[['第三年股價',`$${p} × (1 + ${r}%)³ ≈ $${f(end)}`],['所需 EPS',`$${f(end)} ÷ ${m} ≈ $${f(need)}`]];if(Number.isFinite(e))vals.push(['情境現值',`$${e} × ${m} ÷ (1 + ${r}%)³ ≈ $${f(e*m/(1+r/100)**3)}`]);
+for(const [a,b] of vals){const line=document.createElement('div');line.style.cssText='border-bottom:1px solid #d6dee7;padding:9px 0';line.textContent=`${a} ｜ ${b}`;math.append(line)}ex.textContent=Number.isFinite(e)?`你的 EPS 假設${e>=need?'達到':'低於'}門檻。若市場只給 ${Number((m*.8).toFixed(3))} 倍，至少要賺 $${f(need/.8)}。`:`先問：三年後每股賺 $${f(need)}，需要多少營收與淨利率？再用上方實績檢查。`;}
+s.addEventListener('input',run);run();}
+</script>
+<style>.reverse{padding:22px;background:white;border:1px solid #dce5ef;border-radius:16px;margin:22px 0;overflow-wrap:anywhere}.reverse label{display:inline-grid;gap:6px;max-width:100%;margin:8px 18px 8px 0;font-size:14px}.reverse input{min-width:0;width:100%;padding:8px;border:1px solid #8092a6;border-radius:6px}.reverse h3{margin:24px 0 12px;line-height:1.5}.reverse small{color:#50627a}</style>

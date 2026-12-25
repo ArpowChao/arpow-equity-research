@@ -1,4 +1,6 @@
 ---
+import Trend from '../../components/Trend.astro';
+import Reverse from '../../components/Reverse.astro';
 import Signal from "../../components/Signal.astro";
 import LaesReview from "../../components/LaesReview.astro";
 import CbrsReview from "../../components/CbrsReview.astro";
@@ -63,6 +65,7 @@ const dualCompareRows = (() => {
 })();
 ---
 <Base title={`${report.ticker}｜${report.company} 個股研究`} description={naturalProse(String(report.thesis))}>
+<div class="shell" style="padding-top:24px"><Trend ticker={report.ticker} /><Reverse ticker={report.ticker} /><p class="muted">以下保留原研究，數字與假設以當時的日期為準。</p></div>
   <section class="shell report-hero">
     <div>
       <div class="eyebrow">{report.ticker} · {vm.historic ? "原研究／歷史模型" : "研究快照"} {report.asOf}</div>
