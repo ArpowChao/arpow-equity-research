@@ -1,0 +1,63 @@
+---
+import library from '../data/forward.json';
+import hist from '../data/history.json';
+import rank from '../data/all-priority.json';
+interface Props {ticker:string;mini?:boolean}
+const {ticker,mini=false}=Astro.props, id=ticker as keyof typeof library, d=library[id], c=d.cases, base=c[1]!, end=base[2]!,bear=c[0]![2]!, root=import.meta.env.BASE_URL.replace(/\/$/,'');
+const f=(v:number|null|undefined,n=2)=>v==null?'—':v.toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n});const cash=(v:number|null)=>v===null?'—':'$'+f(v);const pct=(v:number|null)=>v===null?'—':f(v,1)+'%';
+const colors=['#08785a','#235eaf','#b53630'];const names=['保守','基準','樂觀'];const check=rank.find(v=>v.t===ticker)!;const p=d.price;const yr=[2027,2028,2029];const use=d.pe>0;
+const today=Number(hist[id].at(-1)![6])/d.sh;const path=hist[id].slice(-36);const days=(x:string)=>Date.parse(x);const cut=days('2026-12-24');const line=(v:number|null)=>v===null?'—':f(v,3);
+const series=(key:'target'|'eps')=>{const anchor=key==='target'?p:today;const prev=key==='target'?path.map(r=>({x:54+224*(1+(days(String(r[0]))-cut)/(365.25*3*86400000)),v:Number(r[1])})):[];const all=[anchor,...prev.map(r=>r.v),...c.flatMap(a=>a.map(b=>b[key])).filter((v):v is number=>v!==null)];const high=Math.max(0,...all),low=Math.min(0,...all);const y=(v:number)=>190-(v-low)/(high-low||1)*150;const x=(n:number)=>key==='target'?278+n*94:62+n*166;const lines=c.map(a=>[anchor,...a.map(b=>b[key])].map((v,j)=>({x:x(j),y:v===null?null:y(v),v})));return {anchor,prev,high,low,x,y,lines,key,levels:[high,low<0?0:high/2,low]}};
+const yearly=d.annual as {date:string;r:number;eps?:number;fcf:number|null;gm:number|null;oc?:number;cap?:number;id:string}[];
+const annualNames=['營收（百萬美元）','稀釋 EPS（美元）','毛利率（%）','簡式 FCF（百萬美元）'];
+const annualFields=['r','eps','gm','fcf'] as const;const full=yearly.length;
+const charts=annualFields.map((key,j)=>{const vs=yearly.map(v=>v[key]??null);const mx=Math.max(0,...vs.map(v=>v??0)),mn=Math.min(0,...vs.map(v=>v??0));const y=(v:number)=>18+100*(mx-v)/(mx-mn||1);return {name:annualNames[j],zero:y(0),valid:vs.some(v=>v!==null),bars:vs.map((v,i)=>({x:20+360*i/Math.max(1,full-1),v,top:y(v??0),date:yearly[i]!.date.slice(2,7).replace('-','/')}))}});const phases:Record<string,string>={MU:'記憶體循環：先擴張、再回落。若高階記憶體長約能穩住售價，保守路徑可能過低。',SNDK:'NAND 供給回升會壓低報價。先看每位元成本與售價是否同步下滑。',NVDA:'假設加速器出貨持續成長，但毛利回落。若訂單轉現金變慢，要下修估值。',SMCI:'低毛利伺服器仰賴周轉。若應收與存貨跑贏出貨，帳面盈餘可能不能變成現金。',LULU:'假設先衰退再復甦。北美同店與折扣若不改善，回購也未必能救回 EPS。',FTNT:'硬體換機後，服務續約必須接棒。若產品降溫、訂閱又未加速，成長假設偏高。',MSFT:'雲端規模擴大能否吸收 AI 設備折舊？若毛利率下降快於費用率，模型需下修。',ZS:'獨立經營試算，未納入與 CRWD 的換股條件，不作併購套利依據。',CRWD:'獨立經營試算，不含換股稀釋和整合效益。',FISV:'當期營業損失可能扭曲起點，須先完成一次性項目調節。'};
+---
+<section class:list={['fw',{mini}]} data-fwd={ticker}>
+{mini && <a class="shortcut" href={`${root}/trends/${ticker.toLowerCase()}/#forecast`}><b>三年推估 › {d.score===null?'不列分數':`風險調整分 ${f(d.score,1)}`}</b><br/>EPS　{base.map(v=>f(v.eps)).join(' → ')}<br/>{end.pv===null?'不套本益比 · 只列營運情境':`基準現值 ${cash(end.pv)} · 年化 ${pct(end.ret)}`}<br/><small>開啟三年估值圖、算式與風險 →</small></a>}
+{!mini && <div class="full">
+<header><b>{ticker}　／　2026.12.24 收盤 {cash(p)}</b><a href={`${root}/data/forward3.csv`}>下載情境表</a></header>
+<h2 id="forecast">三年後的獲利，支撐得起今天的價格嗎？</h2>
+<p>以 {d.source} 為財報起點的條件試算。2027–29 代表自估值日起一、二、三年的年化情境，不是會計年度指引或券商共識。</p>
+{['SPCX','CBRS','LAES'].includes(ticker)&&<p class="flag">{ticker==='LAES'?'僅有較舊年報，未更新後續融資與稀釋。':'起點以單季營收乘四，非滾動四季。'} 只作敏感度示範。</p>}
+<h3>① 圖｜從獲利走到股價</h3><div class="legend">{names.map((n,i)=><b style={`color:${colors[i]}`}>● {n}</b>)}<small>虛線為假設，並非機率區間</small></div>
+<div class="plots">{(use?[series('eps'),series('target')]:[series('eps')]).map(s=><figure><figcaption>{s.key==='eps'?'EPS（每股盈餘，美元）':'股價與估值帶（美元／股）'}</figcaption><svg viewBox="0 0 606 230" role="img" aria-label={s.key==='eps'?'未來三年每股盈餘情境':'近三年月收盤與三年價格情境'}>
+{s.levels.map(z=><g><line x1="58" x2="570" y1={s.y(z)} y2={s.y(z)} stroke="#c0cfdc"/><text x="54" text-anchor="end" y={s.y(z)+5}>{f(z,Math.abs(z)>=100?0:1)}</text></g>)}
+{s.key==='target'&&end.pv!==null&&<g><line x1="58" x2="566" y1={s.y(end.pv*.8)} y2={s.y(end.pv*.8)} stroke="#067150" stroke-dasharray="2 4" stroke-width="2"/><text x="64" y="16">今日八折觀察價 {cash(end.pv*.8)}</text></g>}
+{s.key==='target'&&<g><text x="65" y="215">{String(path[0]![0]).slice(0,7)}</text>{s.prev.map((point,j)=>j>0&&point.x-s.prev[j-1]!.x<10&&<line x1={s.prev[j-1]!.x} y1={s.y(s.prev[j-1]!.v)} x2={point.x} y2={s.y(point.v)} stroke="#192b3c" stroke-width="2.4"/>)}<line x1={s.x(0)} x2={s.x(0)} y1="24" y2="196" stroke="#748399" stroke-dasharray="4 5"/></g>}
+{s.lines[0]!.map((_o,j)=>j>0&&s.key==='target'&&[0,1].map(k=>{const pts=[s.lines[k]![j-1]!,s.lines[k]![j]!,s.lines[k+1]![j]!,s.lines[k+1]![j-1]!];return pts.every(v=>v.y!==null)&&<polygon points={pts.map(v=>`${v.x},${v.y}`).join(' ')} fill={k?'#ffebdf':'#d3e8fe'} opacity=".8"/>}))}
+{s.lines.map((points,k)=>points.map((point,j)=>{const last=points[j-1];return point.y!==null&&<g>{last&&last.y!==null&&<line x1={last.x} y1={last.y} x2={point.x} y2={point.y} stroke={colors[k]} stroke-width="2.7" stroke-dasharray="6 3"/>}<circle cx={point.x} cy={point.y} r="4.3" fill={j?colors[k]:'#17283d'}><title>{names[k]} {2026+j}：{f(point.v)}</title></circle></g>}))}
+{['起點',...yr].map((n,j)=><text x={s.x(j)} text-anchor="middle" y="215">{n}</text>)}</svg>
+<small>{s.key==='eps'?'起點為淨利 ÷ 股數代理值，後續為模型 EPS。':'黑線為可配對月收盤；綠線是保守估值，不是買入訊號。虧損年留白。'}</small></figure>)}</div>
+<h3>② 表｜先算 EPS，再乘倍數</h3>
+{c.map((a,k)=><details open={k===1}><summary style={`color:${colors[k]}`}>{names[k]}　{use?`第三年 ${cash(a[2]!.target)} → 今日 ${cash(a[2]!.pv)}`:'營運推演'}</summary>
+<div class="scroll"><table><thead><tr><th>年度情境</th>{yr.map(y=><th>{y}E</th>)}</tr></thead><tbody>{(['g','r','gm','opm','op','pre','ni','sh','eps','imp','m','target','pv','ret'] as const).map((field,j)=><tr><th>{['營收成長 %','營收','毛利率 %','營益率 %','營業利益','稅前利益','淨利','股數','EPS 美元','現價隱含 P/E','出口 P/E','當年末估值','折回今日','年化報酬 %'][j]}</th>{a.map(z=><td>{f(z[field])}</td>)}</tr>)}</tbody></table></div>
+<small>金額與股數為百萬美元、百萬股，價格為美元。各年折現是不同持有期間，不能相加。— 表示缺資料或不適用。</small>
+{a.map((z,j)=><details><summary>{yr[j]} 年 · 展開完整代入</summary><div class="formula">
+營收：{line(j?a[j-1]!.r:d.rev)} × (1 + {f(z.g)}%) ≈ {line(z.r)}<br/>
+{z.gm!==null&&<>毛利：{line(z.r)} × {f(z.gm,3)}% ≈ {line(z.r*z.gm/100)}；隱含營業費用率 {f(z.gm-z.opm,3)}%<br/></>}
+營業利益：{line(z.r)} × {f(z.opm,3)}% ≈ {line(z.op)}<br/>稅前：{line(z.op)} ＋ {line(z.r)} × ({d.other}%) ≈ {line(z.pre)}<br/>淨利：{line(z.pre)} − {line(Math.max(0,z.pre)*d.tax/100)} 所得稅 ≈ {line(z.ni)}<br/>
+股數：{line(d.sh)} × (1 + {d.dil-(k-1)*.5}%)<sup>{j+1}</sup> ≈ {line(z.sh)}<br/>每股盈餘：{line(z.ni)} ÷ {line(z.sh)} ≈ {f(z.eps,5)}<br/>
+{z.imp!==null&&<>現價隱含本益比：{p} ÷ {f(z.eps,5)} ≈ {f(z.imp)} 倍<br/></>}
+{z.m!==null&&z.target!==null?<>年末估值：{f(z.eps,5)} × {f(z.m)} ≈ {cash(z.target)}<br/>現值：{line(z.target)} ÷ (1 + {d.dr}%)<sup>{j+1}</sup> ≈ {cash(z.pv)}<br/>年化：({line(z.target)} ÷ {p}) 的 1/{j+1} 次方 − 1 ≈ {pct(z.ret)}</>:'不使用本益比推估股價。'}
+</div></details>)}</details>)}
+<h3>③ 文字｜市場門檻與風險</h3>
+{use&&end.pv!==null&&d.req!==null?<><p>要求年化 {d.dr}%，第三年給 {d.pe} 倍，所需 EPS＝{p} × (1 + {d.dr}%)³ ÷ {d.pe} ≈ <b>{f(d.req,3)}</b>。基準推估為 <b>{f(end.eps,3)}</b>，{end.eps>=d.req?'達到':'未達'}門檻。</p><p>基準現值 {cash(end.pv)}，距收盤 {pct((end.pv/p-1)*100)}；再打八折為 {cash(end.pv*.8)}。保守情境年化 {pct(bear.ret)}。不含中途股利。</p></>:<p>缺少穩定獲利或完整股本依據。這裡列出營運假設，不以負數或高度不確定的 EPS 強算目標價。</p>}
+<p class="flag">{phases[ticker]||check.why}</p>
+<p>{d.score===null?'不排名：基期營業虧損、換股事件或估值證據不足。':`風險調整分＝基準年化 ${f(end.ret)} − 門檻 ${d.dr} − 0.5 × 保守年化虧損幅度 ${f(Math.max(0,-bear.ret!))} ≈ ${f(d.score)} 分。`}</p>
+<details><summary>模型假設、敏感度與限制</summary>基期營益率 {pct(d.op0)}，基準三年收入增幅依次為 {base.map(v=>pct(v.g)).join('、')}。營益率按直線過渡至 {pct(end.opm)}；毛利率有資料才呈現，費用率由差額反推。淨業外按營收 {d.other}%，獲利課稅 {d.tax}%，虧損不認稅盾。年股數變動 {d.dil}%。保守／樂觀將每年成長率下／上調 {d.wide} 個百分點、末年營益率下／上調 {f(d.wide*.6,1)} 個百分點，年稀釋反向變動 0.5 個百分點，正盈餘適用倍數下／上調 20%。折現率按風險等級 A／B／C／D 設為 10／12／15／18%，本股為 {d.risk}。各股成長、利潤率與倍數為研究假設，不是歷史中位數或機構共識。分數為篩選規則，未經回測，不是機率加權報酬。</details>
+<details><summary>十年財年變化｜營收、稀釋 EPS、毛利率與自由現金流</summary>
+<p>最近 {full} 個可用完整財年，按期末日期列示。FCF ＝ 營運現金流 − 設備或生產性資產支出。各公司資本化軟體、租賃可能另列。歷史每股盈餘已按申報後拆併股調整。</p>
+<div class="plots">{charts.map(graph=><figure>
+<figcaption>{graph.name}</figcaption>
+{graph.valid ? <svg viewBox="0 0 400 152">
+<line x1="4" x2="395" y1={graph.zero} y2={graph.zero} stroke="#8ba1ae"/>
+{graph.bars.map(bar=><g>
+{bar.v!==null && <rect x={bar.x-11} y={Math.min(bar.top,graph.zero)} width="22" height={Math.abs(bar.top-graph.zero)} fill={bar.top>graph.zero?'#ae3e2b':'#2871a6'}><title>{f(bar.v)}</title></rect>}
+<text x={bar.x} text-anchor="middle" y="142">{bar.date}</text></g>)}
+</svg> : <p>無可比年度資料。</p>}
+</figure>)}</div>
+<div class="scroll"><table><thead><tr><th>期末</th><th>營收</th><th>EPS</th><th>毛利率</th><th>FCF</th></tr></thead><tbody>{yearly.map(v=><tr><td>{v.date}</td><td>{f(v.r)}</td><td>{f(v.eps)}</td><td>{pct(v.gm)}</td><td>{f(v.fcf)}</td></tr>)}</tbody></table></div><a href={`${root}/data/annual10.csv`}>下載原始欄位與申報編號</a></details>
+</div>}
+</section>
+<style>.fw{min-width:0;background:white;padding:22px;border:1px solid #d9e1e9;border-radius:14px;color:#1c3449;margin:0 0 18px;overflow-wrap:anywhere;font:16px/1.7 system-ui;font-variant-numeric:tabular-nums}.fw.mini{padding:13px 17px;border-radius:0;margin:0;background:#eff6ff}.shortcut{display:block;text-decoration:none}.fw header,.legend{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}.fw a,.fw summary{color:#135398;cursor:pointer}.fw h2,.fw h3{font-size:21px;line-height:1.5;margin:22px 0 10px}.fw figure{margin:12px 0;background:#f6f9fc;padding:11px;border-radius:10px;min-width:0}.fw svg{display:block;width:100%}.fw text{font:14px system-ui;fill:#344c63}.fw details svg text{font-size:11px}.fw figcaption,.fw summary{font-weight:650}.fw small{color:#4f6376}.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.fw details{border-top:1px solid #d8e4ef;padding:11px 0}.fw details details{font-size:15px}.scroll{max-width:100%;overflow-x:auto}.fw table{width:100%;border-collapse:collapse;white-space:nowrap}.fw th,.fw td{font-size:15px;text-align:right;padding:7px 10px;border-bottom:1px solid #e4eaf0}.fw th:first-child,.fw td:first-child{text-align:left}.fw tr:nth-child(9),.fw tr:nth-child(13){background:#eaf3fd;font-weight:bold}.formula,.flag{padding:12px;background:#f1f6fa;border-left:3px solid #4582b4;margin:10px 0}@media(max-width:760px){.plots{display:block}.fw{padding:12px;font-size:15px}.fw td,.fw th{font-size:13px;padding:6px 4px}.fw h2,.fw h3{font-size:18px}}</style>

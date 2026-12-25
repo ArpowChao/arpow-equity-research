@@ -25,7 +25,7 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
   <section class="shell hero">
     <div>
       <div class="eyebrow">證據 → 試算 → 買方判斷</div>
-      <h1>現在算便宜嗎？<br><span>先看十年估值。</span></h1>
+      <h1>三年後能賺多少？<br><span>從獲利推回股價。</span></h1>
       <p>先比較每期營收與營益率，再逐筆拆開算式。最後用股價反推，三年後每股要賺多少。</p>
       <p><a class="link" href={`${base}learn/`}>新手從這裡開始：用一份財報練習 ↗</a>　<a class="link" href="#stock-cards">全站分類與個股卡片 ↓</a>　<a class="link" href={`${base}methodology/buyside-v2-playbook`}>v2 買方五模組標準 ↗</a></p>
     </div>
@@ -38,7 +38,7 @@ const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 
   <section class="shell section" id="stock-cards">
     <h2>全站研究優先順序｜{ranking.length} 家公司</h2>
-    <p>2026 年 12 月 24 日美股收盤，美元。人工按既有研究的獲利品質、估值風險與資料完整度排序，組內優先研究的排前面。綠色表示相對優先，不是已到買點。舊估值未全面重算，分類不隨即時報價變動。</p>
+    <p>2026 年 12 月 24 日美股收盤，美元。三年情境篩選分＝基準年化報酬率 − 要求報酬率 − 保守情境年化虧損幅度的一半。分數非負且價格不高於基準現值八折才列優先；低於 −10 分列風險偏高，其餘待觀察。無分數者另列待觀察，不代表低風險。組內按分數排序，非交易建議。</p>
     <div class="picker" role="group" aria-label="篩選個股"><button aria-pressed="true" data-pick="all">全部 {ranking.length}</button>{labels.map((l,i)=><button style={`--tone:${colors[i]}`} data-pick={i} aria-pressed="false">{l} {sizes[i]}</button>)}</div>
     <p><a class="link" href={`${base}data/priority-20261224.csv`}>下載全站分類與收盤來源</a>　<a class="link" href={`${base}comparisons/cyber10-20261225/`}>資安十股最新比較</a></p>
     <details><summary>怎麼看分類與舊估值？</summary><p>上方分類帶列出同日收盤與篩選理由。下方各卡保留原研究日期的試算；若有新申報先待查，不將舊模型直接當成今日合理價。申報日期來自 SEC 索引，6-K 不一定是財報。{gapLabel}＝{gapFormula}，綠色正值、紅色負值。× 乘、÷ 除、≈ 約等於。併購排除名單不列為候選。</p></details>
