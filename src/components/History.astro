@@ -1,0 +1,45 @@
+---
+import hist from '../data/history.json';
+import tr from '../data/trend.json';
+interface Props {ticker:string;mini?:boolean}
+const {ticker,mini=false}=Astro.props;
+const h=hist[ticker as keyof typeof hist] as (number|string|null)[][];const last=h.at(-1)!;const price=Number(last[1]),sh=Number(last[4]);const base=import.meta.env.BASE_URL.replace(/\/$/,'');const special=['LAES','SPCX','CBRS'].includes(ticker);
+const fmt=(v:number|null,n=2)=>v===null?'—':v.toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n});
+const ix=(r:typeof last)=>{const s=String(r[0]);return (Number(s.slice(0,4))-2017)*12+Number(s.slice(5,7))-1};
+const metrics=[7,8].map(k=>{
+ const current=last[k] as number|null,arr=h.slice(0,-1).map(r=>r[k]).filter((v):v is number=>typeof v==='number'&&v>0).sort((a,b)=>a-b);const n=arr.length;
+ const quant=(p:number)=>{const x=(n-1)*p,b=Math.floor(x);return arr[b]!+(x-b)*(arr[Math.ceil(x)]!-arr[b]!)};
+ const count=arr.filter(x=>current!==null&&x<=current).length;const valid=current!==null&&n>=36&&!special;const pct=valid?count*100/n:null;
+ const qs=valid?[quant(.2),quant(.5),quant(.8)]:[];const top=Math.max(1,current||0,n>3?quant(.95):Math.max(0,...arr))*1.13;
+ const xx=(j:number)=>43+358*j/119,yy=(v:number)=>155-124*Math.min(v/top,1);const pts=h.map(r=>({x:xx(ix(r)),y:yy(Number(r[k])),value:r[k] as number|null,i:ix(r),date:String(r[0])}));
+ const title=k===7?'P/E（本益比）':'P/S（股價營收比）';const tag=current===null?'不適用':!valid?'資料不足':pct!<=20?'歷史低檔':pct!>=80?'歷史高檔':'中間區間';return {k,title,tag,qs,n,count,pct,current,pts,xx,yy,top,unit:Number(last[k===7?6:5])/sh};
+});
+const historyMargins=[...new Map(h.slice(0,-1).filter(r=>r[2]!==last[2]&&r[6]!==null).map(r=>[r[2],Number(r[6])/Number(r[5])])).values()].sort((a,b)=>a-b);
+const mid=Math.floor(historyMargins.length/2);const norm=historyMargins.length>0?(historyMargins[mid]!+historyMargins[Math.floor((historyMargins.length-1)/2)]!)/2:0;
+const unit=Number(last[5])/sh;const mult=metrics[0]!.qs[1]??0;
+const pe=metrics[0]!.pct,ps=metrics[1]!.pct;const note=ps===null?'歷史資料不足，暫不判斷貴或便宜。':pe===null?'本益比缺乏可比樣本。營收倍數只反映市場為每元營收付多少錢，不代表能獲利。':pe<=20&&ps<=20?'兩項都在歷史低檔。先檢查競爭力和現金流是否惡化，再判斷折價是不是機會。':pe>=80&&ps>=80?'兩項都在歷史高檔。要維持溢價，需要更快的成長或更高的獲利率。':Math.abs(pe-ps)>=30?(pe<ps?'按獲利看比按營收看便宜。先用中週期利潤率重算，排除一次性利益或獲利高峰。':'按獲利看比按營收看貴。檢查成本與一次性費用，別預設利潤率一定反彈。'):'兩項沒有同時落在低檔；請對照下方營業利益率與成長趨勢。';
+---
+<section class:list={['history',{mini}]} data-hist={ticker}>
+<div class="headline"><b>{ticker} ｜ 歷史估值</b><small>2026-12-24　${fmt(price)}</small></div>
+{mini?<><div class="brief">{metrics.map(m=><div><small>{m.title}　{m.current===null?'—':fmt(m.current)+' 倍'}</small><b class:list={{low:m.pct!==null&&m.pct<=20,high:m.pct!==null&&m.pct>=80}}>{m.pct===null?m.tag:`第 ${fmt(m.pct,1)} 百分位`}</b></div>)}</div><a href={`${base}/trends/${ticker.toLowerCase()}/#history`}>看十年估值走勢與換算價格 →</a></>:<>
+<h2 id="history">① 圖｜現在買，比過去貴嗎？</h2>
+<p>2017 年 1 月至 2026 年 12 月，實際可用 {h.length}／120 個月。起點 {String(h[0]![0]).slice(0,7)}。點線為中位數，藍帶是第 20～80 百分位，橘點為高於圖頂的極值，缺月不連線。</p>
+{special&&<p class="warn">{ticker==='LAES'?'僅使用年度收入及年末股數，未反映年後增資；不作現值判斷。':'上市後可比資料不足，僅列單季乘四示意，不是近十二月實績。'}</p>}
+<div class="plots">{metrics.map(m=><figure><figcaption>{m.title}　{m.current===null?'無正盈餘':fmt(m.current)+' 倍'}</figcaption>
+<div class:list={['pct',{low:m.pct!==null&&m.pct<=20,high:m.pct!==null&&m.pct>=80}]}>{m.tag} {m.pct===null?'':`· 第 ${fmt(m.pct,1)} 百分位`}</div>
+{m.pts.some(o=>o.value!==null)?<svg viewBox="0 0 424 190" role="img" aria-label={m.title+' 月底倍數走勢'}>
+{m.qs.length>0&&<><rect x="43" y={m.yy(m.qs[2]!)} height={m.yy(m.qs[0]!)-m.yy(m.qs[2]!)} width="358" fill="#d8eaff"/><line x1="43" x2="401" y1={m.yy(m.qs[1]!)} y2={m.yy(m.qs[1]!)} stroke="#395b83" stroke-dasharray="4 3"/></>}
+{[0,.5,1].map(a=><><text x="39" text-anchor="end" y={m.yy(m.top*a)+4}>{fmt(m.top*a,m.top>20?0:1)}</text><line x1="43" x2="401" y1={m.yy(m.top*a)} y2={m.yy(m.top*a)} stroke="#bacadc" stroke-width=".7"/></>)}
+{[0,36,72,119].map(j=><text x={m.xx(j)} y="178" text-anchor="middle">{2017+Math.floor(j/12)}</text>)}
+{m.pts.map((o,j)=>{const prev=m.pts[j-1];return o.value!==null&&<>{prev&&prev.value!==null&&prev.i+1===o.i&&<line x1={prev.x} x2={o.x} y1={prev.y} y2={o.y} stroke="#165ca3" stroke-width="2"/>}<circle cx={o.x} cy={o.y} r={o.i===119?4.5:o.value>m.top?3:1.6} fill={o.value>m.top?'#c35b16':'#155895'}><title>{o.date} · {fmt(o.value)} 倍</title></circle></>})}</svg>:<p>沒有可用的正盈餘月份，不繪製負本益比。</p>}
+<small>歷史樣本 {m.n} 個月，不含本月。</small></figure>)}</div>
+<h3>② 表｜如果回到過去的倍數，對應多少錢？</h3>
+<p>財報期末 {last[2]}，計算使用的最晚申報日 {last[3]}。金額與股數均以百萬計。維持目前每股獲利或營收不變，並非預測。</p>
+{metrics.map(m=><div class="box"><b>{m.title}</b><p>{m.k===7?'淨利':'營收'} {fmt(Number(last[m.k===7?6:5]),3)} ÷ 股數 {fmt(sh,3)} ≈ 每股 ${fmt(m.unit,4)}<br/>{m.current!==null?`$${fmt(price)} ÷ $${fmt(m.unit,4)} ≈ ${fmt(m.current)} 倍`:'虧損或缺少淨利，不計本益比。'}</p>
+{m.pct!==null?<><table><thead><tr><th>歷史位置</th><th>倍數</th><th>對應股價</th></tr></thead><tbody>{m.qs.map((q,j)=><tr><td>{['低檔 P20','中位 P50','高檔 P80'][j]}</td><td>{fmt(q)}×</td><td>${fmt(m.unit*q)}</td></tr>)}</tbody></table><p>中位價：${fmt(m.unit,4)} × {fmt(m.qs[1]!,4)} ≈ ${fmt(m.unit*m.qs[1]!)}<br/>歷史分位：{m.count} 個月不高於當前 ÷ {m.n} 個有效月 × 100% ≈ {fmt(m.pct,1)}%</p></>:<p>本期不適用、資料過舊或未滿 36 個可比歷史月，不給價格帶。</p>}</div>)}
+<h3>③ 文字｜如何解讀</h3><p>{note}</p>
+{historyMargins.length>=12 && norm>0 && mult>0 && <div class="box"><b>如果淨利率回到歷史中位數呢？</b><p>本期淨利率 {fmt(100*Number(last[6])/Number(last[5]))}%，對照過去 {historyMargins.length} 個不同財報期的中位數 {fmt(norm*100)}%（含虧損，剔除當期）。</p><p>每股營收 ${fmt(unit,4)} × {fmt(norm*100,3)}% ≈ 每股獲利 ${fmt(unit*norm,4)}<br/>再乘歷史中位本益比 {fmt(mult,3)} 倍 ≈ ${fmt(unit*norm*mult)}，相對收盤 {fmt((unit*norm*mult/price-1)*100,1)}%。</p><small>固定營收與股數不變的壓力試算；利潤率與倍數未必同時回到中位數，不能當作目標價。</small></div>}<details><summary>資料、公式與限制 · 逐月明細</summary><p>每月最後交易日收盤，末月截至 12/24。Yahoo 收盤已按拆股調整，不以含股息的調整收盤計價。SEC 只採交易日以前已申報的數字。近十二月額＝最近年度＋本年累計−去年同期累計，年末直接用全年。倍數採股價 × 最近一期加權稀釋股數（無則基本或期末股數；GOOGL 用期末，LAES 用年度申報股數），再除以淨利或營收。股數按申報後拆併股校正。這是估算，不是網站報價商的精確 TTM EPS；增發、併購及稅益會影響可比性。分位門檻使用排序後線性插值，≤20% 低、≥80% 高。短於十年及資料中斷時僅看有效月，沒有回填。</p><a href={`${base}/data/history-20261224.csv`}>下載全站逐月資料與申報編號</a> · <a href={`https://data.sec.gov/api/xbrl/companyfacts/CIK${String(tr[ticker as keyof typeof tr].cik).padStart(10,'0')}.json`}>SEC</a> · <a href={`https://query1.finance.yahoo.com/v8/finance/chart/${ticker}?interval=1d&range=10y&events=splits`}>Yahoo 歷史行情</a>
+<table><thead><tr><th>日期</th><th>收盤</th><th>P/E</th><th>P/S</th></tr></thead><tbody>{[...h].reverse().map(v=><tr><td>{v[0]}</td><td>{fmt(Number(v[1]))}</td><td>{fmt(v[7] as number|null)}</td><td>{fmt(Number(v[8]))}</td></tr>)}</tbody></table></details>
+</>}
+</section>
+<style>.history{padding:22px;background:white;color:#19324b;border:1px solid #dbe4ed;border-radius:14px;font:16px/1.6 system-ui;font-variant-numeric:tabular-nums;margin:0 0 20px;overflow-wrap:anywhere}.history.mini{padding:14px;margin:0;border-radius:0}.headline,.brief{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.brief{margin:9px 0}.brief b{display:block}.history h2,.history h3{font-size:21px;margin:24px 0 12px;line-height:1.35}.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.history figure,.box{background:#f5f8fc;padding:13px;margin:10px 0;border-radius:12px}.history svg{width:100%;display:block}.history text{font:12px system-ui;fill:#445c77}.history figcaption{font-weight:700}.pct{font-weight:650}.low{color:#08724f}.high,.warn{color:#ab3529}.history small{color:#455c72}.history a,.history summary{color:#115491;cursor:pointer}.history table{width:100%;border-collapse:collapse}.history td,.history th{padding:6px 2px;text-align:right;border-bottom:1px solid #d3dfeb}.history td:first-child,.history th:first-child{text-align:left}@media(max-width:740px){.plots{display:block}.history{padding:11px;font-size:15px}.history table{font-size:13px}.history figure{padding:7px}.history text{font-size:13px}}</style>

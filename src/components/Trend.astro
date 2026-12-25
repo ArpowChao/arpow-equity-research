@@ -1,4 +1,5 @@
 ---
+import History from './History.astro';
 import data from '../data/trend.json';
 import rank from '../data/all-priority.json';
 interface Props {ticker:string;mini?:boolean}
@@ -15,6 +16,7 @@ const fields:Record<string,string>={rev:'營收',gp:'毛利',op:'營業利益',n
 
 const base=import.meta.env.BASE_URL.replace(/\/$/,'');const digits=last.rev<100?6:3;
 ---
+<History ticker={ticker} mini={mini}/>
 <div class:list={['trends',{mini}]} data-trend={ticker}>
 <header><b>{ticker} · {year?'年度':'單季'}實績</b><small>截至 {last.end} ｜ 美元</small></header>
 <h3>① 圖　營收與獲利有沒有同步？</h3>
