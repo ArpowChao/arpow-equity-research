@@ -1,0 +1,25 @@
+---
+const {mini=false}=Astro.props;
+const p=290.16,k=p/14.92,eps=[12.85,14.92,18.28];const f=(x:number)=>x.toFixed(2);
+const sec='https://www.sec.gov/Archives/edgar/data/1652044/';
+---
+<section class="gs" data-googl-stress>
+<strong>GOOGL ｜ 搜尋還在成長，為何現金不夠蓋機房？</strong>
+<p>獨立壓力測試 · 2026/12/28 正規盤 ${p}，非全站 12/24 比價日。FY2027 GAAP EPS（每股盈餘）低估值 $12.85 × 17.08 倍 ≈ <b style="color:#b73329">$219.48（−24.4%）</b>。只下修盈餘則約 $249.90。不是目標價或底部。</p>
+{mini?<a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/research/googl/`}>看現金流、估值矩陣及反證 →</a>:<>
+<h3>① 每季蓋機房等資本投資後，還剩多少？</h3>
+<p>FCF（自由現金流）｜億美元，灰線是零；下方另有全期估值圖。</p>
+{[245.51,101.16,-58.55,-90.65].map((x,i)=><div class="bar"><span>{['25 Q4','26 Q1','26 Q2','26 Q3'][i]}</span><div><i style={`background:${x>0?'#078568':'#b73329'};left:${30+Math.min(0,x)*.28}%;width:${Math.abs(x)*.28}%`}></i></div><b>{x}</b></div>)}
+<h3>② 先看本業，再做價格壓測</h3>
+<table><thead><tr><th>億美元</th><th>25 Q3</th><th>26 Q3</th></tr></thead><tbody>{[['搜尋及其他',565.67,633.5],['YouTube 廣告',102.61,112.07],['雲端營收',151.57,307.09],['雲端營業利益',35.94,111.21],['集團營業利益',312.28,405.76],['OCF（營運現金流）',484.14,422.90],['CapEx（資本支出）',239.53,513.55],['FCF（兩者相減）',244.61,-90.65]].map(row=><tr>{row.map(v=><td>{v}</td>)}</tr>)}</tbody></table>
+<p>2026 前九月：1,271.49 − 1,319.53 ＝ −48.04 億。近四季：1,795.51 − 1,598.04 ＝ 197.47 億。以 A 股價格近似全部股權，197.47 ÷（290.16 × 122.94 億股）≈ 0.55%。股數取九月底，非即時市值。</p>
+<table><thead><tr><th>2027 盈餘</th><th>EPS</th><th>原倍數</th><th>17.08 倍</th></tr></thead><tbody>{eps.map((e,i)=><tr><td>{['最低','平均','最高'][i]}</td><td>{f(e)}</td><td>{f(k*e)}</td><td>{f(e*17.08)}</td></tr>)}</tbody></table>
+<p>每股美元。Yahoo Finance 12/28 美東盤後查得 53 位分析師的 GAAP 分布，供應商未列逐筆時間。原倍數＝290.16 ÷ 14.92 ≈ 19.45 倍，未四捨五入計算。平均欄還原市價，不是獨立估值。17.08 是本站 2017–2025 月末歷史低值（2022/12：88.23 × 12,971 ÷ 66,990），股數與淨利以百萬計。歷史為過去四季、預估為未來年度，套用只模擬壓力，並非同口徑分位或折現價。未核實 2028、2029 同口徑預測，不外推。</p>
+<h3>③ 哪些變化會讓悲觀情境成立？</h3>
+<p>搜尋靠點擊量與單價賺廣告費。兩者年增 8% 和 4%，尚未看到崩跌。若兩者同步轉弱，注意 AI 回答成本能否靠廣告填補。YouTube 廣告仍增長，但不足以單獨抵銷雲端獲利回落。</p>
+<p>Cloud（雲端）貢獻 (111.21 − 35.94) ÷ (405.76 − 312.28) ≈ 80.5% 的營業利益增量。若營收不變、利潤率回到去年同期，單季將少賺 111.21 − 307.09 × 35.94 ÷ 151.57 ≈ 38.39 億，集團營益率降到 28.8%。並非預測。雲端待履約金額 5,608 億不等於現金，別忽略設備折舊與履約成本。</p>
+<p>股權證券損失使本季 EPS 減少 $0.55，單項還原 $2.12 + $0.55 ＝ $2.67。前三季股權證券反有 1,272.82 億稅前收益。前三季未回購，單季稀釋股數由 122.03 增至 123.68 億。若搜尋量價維持、雲端利潤率守穩且自由現金流持續轉正，雙重下修的理由就減弱。</p>
+<p>來源：<a href={sec+'000165204426000084/goog-20260930.htm'}>10-Q</a> · <a href={sec+'000165204426000080/googexhibit991q32026.htm'}>公司季報與現金流</a> · <a href="https://finance.yahoo.com/quote/GOOGL/analysis/">分析師分布</a> · <a href="https://finance.yahoo.com/quote/GOOGL/history/">股價</a></p>
+</>}
+</section>
+<style>.gs{background:#f3f8fc;border-left:4px solid #256794;padding:16px;margin:14px 0;line-height:1.7;overflow-wrap:anywhere;color:#193449;font-variant-numeric:tabular-nums}.gs a{color:#125c95;text-decoration:underline}.gs h3{margin-top:24px}.bar{display:grid;grid-template-columns:55px 1fr 68px;text-align:right;gap:8px;font-size:14px}.bar div{position:relative;background:linear-gradient(90deg,transparent 29.6%,#90a8b5 29.6% 30%,transparent 30%)}.bar i{position:absolute;top:20%;height:60%}.gs table{width:100%;min-width:0;font-size:clamp(12px,3vw,16px);background:white;border-collapse:collapse}.gs td,.gs th{padding:6px 3px;text-align:right;border-bottom:1px solid #d2e2ec;white-space:normal}.gs td:first-child,.gs th:first-child{text-align:left}</style>
